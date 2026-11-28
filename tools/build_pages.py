@@ -366,14 +366,21 @@ def home_static(data, path="index.html"):
     if peak:
         n, c, e = peak
         line += f" Largest crowd in the last 30 days: {E(data[c]['country'])}, {n:,} people ({E(long_date(e['date']))})."
-    tiles = []
-    for c in watch:
+    # plain list rows, in the same layout as the live list (it replaces them as soon as the page loads)
+    tiles = ['<div class="row head" aria-hidden="true"><span>#</span><span>Country</span><span>Protest days</span>'
+             '<span>Largest crowd</span><span>Why</span><span>Latest protest</span><span>Next date</span></div>']
+    for k, c in enumerate(watch, 1):
         x = data[c]; ev = sorted(x.get("events") or [], key=lambda e: e["date"], reverse=True)
-        k = len(recent[c]); last = ev[0] if ev else None
-        tiles.append(f'<article class="cty" data-c="{c}"><span class="r"><h3><a href="c/{c.lower()}/">Protests in {"the " if c in EN_THE else ""}{E(x["country"])}</a></h3></span>'
-                     f'<p class="lastline"><b>{k} protest day{"s" if k != 1 else ""} in 30 days.</b>'
-                     + (f' Latest, {E(long_date(last["date"]))}: {E(last["title"])}.' if last else "")
-                     + (f' Why: {E(", ".join(reasons(x)[:3]))}.' if reasons(x) else "") + "</p></article>")
+        n = len(recent[c]); last = ev[0] if ev else None
+        pk = max((e for e in recent[c] if size(e)), key=size, default=None)
+        nxt = f'Next {long_date(x["nextDate"])}' if x.get("nextDate") and x["nextDate"] >= ref else ""
+        tiles.append(f'<div class="row{" hot" if n >= 3 else ""}" data-c="{c}"><span class="no">{k}</span>'
+                     f'<a class="ctry" href="c/{c.lower()}/" title="Protests in {"the " if c in EN_THE else ""}{E(x["country"])}">{E(x["country"])}</a>'
+                     f'<span class="dd"><b>{n}</b></span>'
+                     f'<span class="crowd"><b>{f"{size(pk):,}" if pk else "n/a"}</b><small>{E(long_date(pk["date"])) if pk else ""}</small></span>'
+                     f'<span class="rwhy">{E(", ".join(reasons(x)[:2]))}</span>'
+                     f'<span class="last">{E(last["title"]) if last else ""}<small>{E(long_date(last["date"])) if last else ""}</small></span>'
+                     f'<span class="nx">{E(nxt)}</span></div>')
     quiet = sorted(c for c, x in data.items() if x.get("tier") != "watch")
     quiet_html = '<small class="k">Screened, no national protest</small><div>' + " ".join(
         f'<a href="c/{c.lower()}/">{E(data[c]["country"])}</a>' for c in quiet) + "</div>"
