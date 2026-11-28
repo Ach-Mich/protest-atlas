@@ -32,6 +32,7 @@ The first stops with an error if a rule below is broken. Fix the file and run it
 | Field | Rule |
 |---|---|
 | `date`, `title`, `cause`, `src` | Always. At least one source per day. |
+| `form` | Always. `strike` = a work stoppage with no march or rally reported; `street` = a march, rally or blockade with no strike; `both` = a strike with a march or rally. For `strike` days, `off`/`orgc` count people on strike, and the site never shows them as a crowd. |
 | `off`, `orgc` | Official/police count and organisers' count, as numbers. Use `null` when not reported. Never estimate or copy one into the other. |
 | `arrests`, `deaths`, `policeInj`, `protInj` | Numbers or `null`. |
 | `arrestsNote`, `extra`, `warn` | Short context. **Never name people who were arrested or injured**, unless they are public officials. Write "two coordinators were held", not their names. |

@@ -82,6 +82,8 @@ def check(data):
                 err(f"event {e.get('title')!r} has no valid date")
             if not e.get("title"):
                 err(f"event on {e.get('date')} has no title")
+            if e.get("form") not in ("strike", "street", "both"):
+                err(f"event {e.get('date')} field form should be strike, street or both, got {e.get('form')!r}")
             for f in NUM_FIELDS:
                 v = e.get(f)
                 if v is not None and not isinstance(v, (int, float)):

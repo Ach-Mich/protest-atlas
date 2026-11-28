@@ -211,7 +211,7 @@ def share_page(code, x, site, lang="en"):
                  why="Pourquoi ils manifestent :", nowhy="pas de revendication claire signalée pour l'instant.", next="Prochaine mobilisation, {d}.",
                  who="Qui manifeste, et ce qu'ils demandent", pressure="Pression sur le gouvernement", days="Journées de mobilisation",
                  demand="Revendication", response="Réponse", gov="Gouvernement", police="Maintien de l'ordre", heavy="Dur",
-                 off="officiel", org="organisateurs", arr="interpellations", noturn="Participation non communiquée", src="Sources :",
+                 off="officiel", org="organisateurs", arr="interpellations", noturn="Participation non communiquée", nomarch="Pas de manifestation signalée", fstrike="Grève", fboth="Grève et manifestation", onstrike="en grève", src="Sources :",
                  cta=f"Voir {name} sur l'atlas", all="Tous les pays", other="English", foot="Protest Atlas est un projet indépendant.",
                  about="À propos", corr="Signaler une erreur", note="Les résumés et titres viennent de nos sources et restent en anglais pour l'instant.")
     else:
@@ -221,7 +221,7 @@ def share_page(code, x, site, lang="en"):
                  why="Why they protest:", nowhy="no clear demands reported so far.", next="Next protest, {d}.",
                  who="Who is protesting, and what they want", pressure="Pressure on government", days="Protest days",
                  demand="Demand", response="Response", gov="Government", police="Policing", heavy="Heavy",
-                 off="official", org="organisers", arr="arrests", noturn="Turnout not reported", src="Sources:",
+                 off="official", org="organisers", arr="arrests", noturn="Turnout not reported", nomarch="No march reported", fstrike="Strike", fboth="Strike and march", onstrike="on strike", src="Sources:",
                  cta=f"See {x['country']} on the live atlas", all="All countries", other="Français", foot="Protest Atlas is an independent project.",
                  about="About", corr="Send a correction", note="")
     src = lambda s_: ('<p class="srcs">' + T["src"] + " " + ", ".join(f'<a href="{E(u)}" rel="noopener">{E(t)}</a>' for t, u in s_) + "</p>") if s_ else ""
@@ -255,8 +255,11 @@ def share_page(code, x, site, lang="en"):
     if ev:
         body.append(f"<h2>{T['days']}</h2>")
         for e in ev:
-            figs = [f"{N(n)} {l}" for n, l in ((e.get("off"), T["off"]), (e.get("orgc"), T["org"]), (e.get("arrests"), T["arr"])) if n is not None]
-            body.append(f'<div class="day"><h3>{E(e["title"])}</h3><p class="meta">{E(D(e["date"]))}. {E(" · ".join(figs) if figs else T["noturn"])}</p>'
+            form = e.get("form") or ("both" if e.get("strike") else "street")
+            sk = form == "strike"
+            figs = [f"{N(n)} {T['onstrike'] + ' (' + l + ')' if sk and l != T['arr'] else l}" for n, l in ((e.get("off"), T["off"]), (e.get("orgc"), T["org"]), (e.get("arrests"), T["arr"])) if n is not None]
+            tag = {"strike": T["fstrike"], "both": T["fboth"]}.get(form)
+            body.append(f'<div class="day"><h3>{E(e["title"])}</h3><p class="meta">{E(D(e["date"]))}{" · <b>" + E(tag) + "</b>" if tag else ""}. {E(" · ".join(figs) if figs else (T["nomarch"] if sk else T["noturn"]))}</p>'
                         + (f'<p>{E(e["extra"])}</p>' if e.get("extra") else "") + src(e.get("src")) + "</div>")
     live = f"{root}{'?lang=fr' if fr else ''}#{code}"
     body.append(f'<p><a class="cta" href="{live}">{E(T["cta"])}</a></p>')

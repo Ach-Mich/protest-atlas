@@ -114,7 +114,7 @@ nav a:hover{color:var(--ink)}
 .rc:hover{border-color:var(--ink)}
 .rc.big{border-top-color:var(--s3)}
 .rc .when{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--mute)}
-.rc .when em{font-style:normal;font-weight:600;color:var(--clay-text)}
+.rc .when em,.ftag{font-style:normal;font-weight:600;color:var(--clay-text)}
 .rc h3{font:800 21px/1 var(--display);text-transform:uppercase}
 .rc h3 a{text-decoration:none;color:inherit}
 .rc .t{font-size:14.5px;line-height:1.4;font-weight:600;color:var(--ink);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
@@ -389,7 +389,7 @@ en:{skip:"Skip to countries",navCountries:"Countries",navWeeks:"Week by week",na
   arrests:n=>`Arrests reported over ${n} protest days`,dates:"Dates already announced",resign:"Movements calling for a resignation",
   week:(f,t)=>`This week (${f} to ${t}):`,weekIn:"protest days in",weekNone:"no national protest day reported.",
   all:"All",noCause:"No stated cause",resignCall:"Resignation call",next:d=>`Next ${d}`,
-  veryActive:n=>`Very active: ${n} protest days in 30 days`,veryTag:"Very active",daysShort:n=>n===1?"1 protest day in 30 days":`${n} protest days in 30 days`,daysTile:n=>n===1?"protest day in 30 days":"protest days in 30 days",veryLow:"very active",recentTitle:"Latest protest days",recentSub:"National protests and strikes, most recent first",arrPrev:"Previous",arrNext:"Next",strikeTag:"National strike",recentPeople:w=>`people (${w})`,pageTitle:"Protest Atlas: protests and strikes across Europe, checked daily",pageDesc:"Protest Atlas follows national protests and strikes in 38 European countries every day: who is marching, why, how many people, and the next dates already announced.",naShort:"n/a",whyLbl:"Why:",viewTiles:"Tiles",viewList:"List",colCountry:"Country",colDays:"Protest days",colCrowd:"Largest crowd",colWhy:"Why",colLast:"Latest protest",colNext:"Next date",crowdLbl:(w,d)=>`people (${w}), ${d}`,peakLbl:(w,d)=>`largest crowd in 30 days, ${d} (${w})`,peakShort:(w,d)=>`largest crowd, ${d} (${w})`,noPeak:"No crowd count in the last 30 days",noCrowd:"Turnout not reported",noCrowdShort:"Not reported",turnoutWord:"turnout",newWeek:"New this week",moreActive:"More active than the week before",quieter:"Quieter than the week before",
+  veryActive:n=>`Very active: ${n} protest days in 30 days`,veryTag:"Very active",daysShort:n=>n===1?"1 protest day in 30 days":`${n} protest days in 30 days`,daysTile:n=>n===1?"protest day in 30 days":"protest days in 30 days",veryLow:"very active",fStrike:"Strike",fBoth:"Strike and march",noMarch:"No march reported",onStrike:w=>`on strike (${w})`,recentTitle:"Latest protest days",recentSub:"National protests and strikes, most recent first",arrPrev:"Previous",arrNext:"Next",strikeTag:"National strike",recentPeople:w=>`people (${w})`,pageTitle:"Protest Atlas: protests and strikes across Europe, checked daily",pageDesc:"Protest Atlas follows national protests and strikes in 38 European countries every day: who is marching, why, how many people, and the next dates already announced.",naShort:"n/a",whyLbl:"Why:",viewTiles:"Tiles",viewList:"List",colCountry:"Country",colDays:"Protest days",colCrowd:"Largest crowd",colWhy:"Why",colLast:"Latest protest",colNext:"Next date",crowdLbl:(w,d)=>`people (${w}), ${d}`,peakLbl:(w,d)=>`largest crowd in 30 days, ${d} (${w})`,peakShort:(w,d)=>`largest crowd, ${d} (${w})`,noPeak:"No crowd count in the last 30 days",noCrowd:"Turnout not reported",noCrowdShort:"Not reported",turnoutWord:"turnout",newWeek:"New this week",moreActive:"More active than the week before",quieter:"Quieter than the week before",
   latest:d=>`Latest protest, ${d}`,people:(n,w)=>`${n} people (${w})`,noTurnout:"Turnout not reported",why:"Why",
   noneForReason:"No country on watch for this reason.",
   idx:(n,label)=>`${n} ${label?(n===1?"country":"countries")+" for "+label.toLowerCase():"countries on watch, most active first"}.`,
@@ -423,7 +423,7 @@ fr:{skip:"Aller aux pays",navCountries:"Pays",navWeeks:"Semaine par semaine",nav
   arrests:n=>`Interpellations signalées sur ${n} jours de mobilisation`,dates:"Dates déjà annoncées",resign:"Mouvements qui réclament une démission",
   week:(f,t)=>`Cette semaine (du ${f} au ${t}) :`,weekIn:"mobilisations dans ces pays :",weekNone:"aucune mobilisation nationale signalée.",
   all:"Tous",noCause:"Sans cause déclarée",resignCall:"Appel à la démission",next:d=>`Prochaine : ${d}`,
-  veryActive:n=>`Très actif : ${n} jours de mobilisation en 30 jours`,veryTag:"Très actif",daysShort:n=>n===1?"1 jour de mobilisation sur 30 jours":`${n} jours de mobilisation sur 30 jours`,daysTile:n=>n===1?"jour de mobilisation sur 30 jours":"jours de mobilisation sur 30 jours",veryLow:"très actif",recentTitle:"Dernières mobilisations",recentSub:"Manifestations et grèves nationales, des plus récentes aux plus anciennes",arrPrev:"Précédent",arrNext:"Suivant",strikeTag:"Grève nationale",recentPeople:w=>`personnes (${w})`,pageTitle:"Protest Atlas : manifestations et grèves en Europe, suivies chaque jour",pageDesc:"Protest Atlas suit chaque jour les manifestations et grèves nationales dans 38 pays européens : qui manifeste, pourquoi, combien de personnes, et les prochaines dates annoncées.",naShort:"n.c.",whyLbl:"Pourquoi :",viewTiles:"Fiches",viewList:"Liste",colCountry:"Pays",colDays:"Jours de mobilisation",colCrowd:"Plus grande foule",colWhy:"Pourquoi",colLast:"Dernière mobilisation",colNext:"Prochaine date",crowdLbl:(w,d)=>`personnes (${w}), ${d}`,peakLbl:(w,d)=>`plus grande foule sur 30 jours, ${d} (${w})`,peakShort:(w,d)=>`plus grande foule, ${d} (${w})`,noPeak:"Aucun chiffre de participation sur 30 jours",noCrowd:"Participation non communiquée",noCrowdShort:"Non communiquée",turnoutWord:"participation",newWeek:"Nouveau cette semaine",moreActive:"Plus actif que la semaine précédente",quieter:"Plus calme que la semaine précédente",
+  veryActive:n=>`Très actif : ${n} jours de mobilisation en 30 jours`,veryTag:"Très actif",daysShort:n=>n===1?"1 jour de mobilisation sur 30 jours":`${n} jours de mobilisation sur 30 jours`,daysTile:n=>n===1?"jour de mobilisation sur 30 jours":"jours de mobilisation sur 30 jours",veryLow:"très actif",fStrike:"Grève",fBoth:"Grève et manifestation",noMarch:"Pas de manifestation signalée",onStrike:w=>`en grève (${w})`,recentTitle:"Dernières mobilisations",recentSub:"Manifestations et grèves nationales, des plus récentes aux plus anciennes",arrPrev:"Précédent",arrNext:"Suivant",strikeTag:"Grève nationale",recentPeople:w=>`personnes (${w})`,pageTitle:"Protest Atlas : manifestations et grèves en Europe, suivies chaque jour",pageDesc:"Protest Atlas suit chaque jour les manifestations et grèves nationales dans 38 pays européens : qui manifeste, pourquoi, combien de personnes, et les prochaines dates annoncées.",naShort:"n.c.",whyLbl:"Pourquoi :",viewTiles:"Fiches",viewList:"Liste",colCountry:"Pays",colDays:"Jours de mobilisation",colCrowd:"Plus grande foule",colWhy:"Pourquoi",colLast:"Dernière mobilisation",colNext:"Prochaine date",crowdLbl:(w,d)=>`personnes (${w}), ${d}`,peakLbl:(w,d)=>`plus grande foule sur 30 jours, ${d} (${w})`,peakShort:(w,d)=>`plus grande foule, ${d} (${w})`,noPeak:"Aucun chiffre de participation sur 30 jours",noCrowd:"Participation non communiquée",noCrowdShort:"Non communiquée",turnoutWord:"participation",newWeek:"Nouveau cette semaine",moreActive:"Plus actif que la semaine précédente",quieter:"Plus calme que la semaine précédente",
   latest:d=>`Dernière mobilisation, ${d}`,people:(n,w)=>`${n} personnes (${w})`,noTurnout:"Participation non communiquée",why:"Pourquoi",
   noneForReason:"Aucun pays sous surveillance pour cette raison.",
   idx:(n,label)=>`${n} pays ${label?"pour « "+label.toLowerCase()+" »":"sous surveillance, les plus actifs d'abord"}.`,
@@ -484,6 +484,11 @@ const pd=s=>new Date(s+"T00:00:00Z"),iso=t=>new Date(t).toISOString().slice(0,10
 const fmtN=n=>n==null?"—":n.toLocaleString(LOC());
 const fmtD=(s,o={day:"numeric",month:"short"})=>pd(s).toLocaleDateString(LOC(),{...o,timeZone:"UTC"});
 const size=e=>Math.max(e.orgc||0,e.off||0)||null;
+// what kind of day it was: "strike" (work stopped, no march reported), "street" (people in the streets) or "both"
+const formOf=e=>e.form||(e.strike?"both":"street");
+const crowdSize=e=>formOf(e)==="strike"?null:size(e);          // strikers are not a crowd in the street
+const countLine=e=>{const k=formOf(e)==="strike";return size(e)?(k?fmtN(size(e))+" "+L[LANG].onStrike(whose(e)):L[LANG].people(fmtN(size(e)),whose(e))):T(k?"noMarch":"noTurnout")};
+const formTag=e=>{const f=formOf(e);return f==="strike"?`<em class="ftag">${T("fStrike")}</em>`:f==="both"?`<em class="ftag">${T("fBoth")}</em>`:""};
 const whose=e=>e.orgc&&e.orgc>=(e.off||0)?T("organisers"):T("official");
 const step=n=>n==null?0:n>=5e5?4:n>=1e5?3:n>=1e4?2:1;
 const short=n=>n>=1e6?(n/1e6).toFixed(1).replace(".0","")+"M":n>=1e3?Math.round(n/1e3)+"k":String(n);
@@ -505,7 +510,7 @@ const srcHTML=src=>(src||[]).length?`<div class="src">${src.map(([t,u])=>`<a hre
 
 function renderStats(){
   const r=Object.keys(D).flatMap(c=>(D[c].events||[]).map(e=>({...e,c}))).filter(e=>{const i=col(e.date);return i>=0&&i<PAST});
-  const p=r.reduce((m,e)=>(size(e)||0)>(size(m)||0)?e:m,{});
+  const p=r.reduce((m,e)=>(crowdSize(e)||0)>(crowdSize(m)||0)?e:m,{});
   const arrests=r.reduce((s,e)=>s+(e.arrests||0),0);
   const dates=Object.keys(D).filter(hasNext).length;
   const resign=Object.values(D).filter(x=>x.pressure?.demand==="resignation").length;
@@ -524,11 +529,11 @@ function renderRecent(){
   all.sort((a,b)=>b.e.date.localeCompare(a.e.date)||((size(b.e)||0)-(size(a.e)||0)));
   const list=all.slice(0,12);
   $("#recentStrip").innerHTML=list.map(({c,e})=>{const n=size(e),why=reasons(c)[0];
-    return `<article class="rc${n>=100000?" big":""}" data-c="${c}"><span class="when"><span>${fmtD(e.date,{weekday:"short",day:"numeric",month:"short"})}</span>${e.strike?`<em>${T("strikeTag")}</em>`:""}</span>
+    return `<article class="rc${n>=100000?" big":""}" data-c="${c}"><span class="when"><span>${fmtD(e.date,{weekday:"short",day:"numeric",month:"short"})}</span>${formTag(e)}</span>
       <h3><a href="c/${c.toLowerCase()}/" data-c="${c}">${esc(cname(c))}</a></h3>
       <p class="t">${esc(e.title)}</p>
       ${why?`<p class="w">${esc(why)}</p>`:""}
-      <div class="n">${n?`<b title="${fmtN(n)}">${bigN(n)}</b><small>${L[LANG].recentPeople(whose(e))}</small>`:`<b class="na">${T("noTurnout")}</b>`}</div></article>`}).join("");
+      <div class="n">${n?`<b title="${fmtN(n)}">${bigN(n)}</b><small>${formOf(e)==="strike"?L[LANG].onStrike(whose(e)):L[LANG].recentPeople(whose(e))}</small>`:`<b class="na">${formOf(e)==="strike"?T("noMarch"):T("noTurnout")}</b>`}</div></article>`}).join("");
   updateArrows();
 }
 let arrowsWired=false;
@@ -555,7 +560,7 @@ function renderFilters(){
 
 const bigN=n=>n>=1e6?new Intl.NumberFormat(LANG==="fr"?"fr-FR":"en-GB",{notation:"compact",maximumFractionDigits:1}).format(n):fmtN(n);
 // largest crowd in the last 30 days (official or organisers' count, whichever is higher)
-const peakOf=c=>(D[c].events||[]).filter(e=>{const i=col(e.date);return i>=0&&i<PAST&&size(e)}).sort((a,b)=>size(b)-size(a))[0];
+const peakOf=c=>(D[c].events||[]).filter(e=>{const i=col(e.date);return i>=0&&i<PAST&&crowdSize(e)}).sort((a,b)=>size(b)-size(a))[0];
 function badgeOf(c){const x=D[c];return x.pressure?.demand==="resignation"?`<span class="badge hot">${T("resignCall")}</span>`:hasNext(c)?`<span class="badge">${L[LANG].next(fmtD(x.nextDate))}</span>`:""}
 function tile(c){
   const x=D[c],last=evs(c)[0],why=reasons(c),n=recentN(c),hot=n>=HOT,pk=peakOf(c);
@@ -574,7 +579,7 @@ function rankRows(w){
         <span class="dd" title="${esc(L[LANG].daysShort(n))}"><b>${n}</b><small class="m">${L[LANG].daysTile(n)}</small></span>
         <span class="crowd"><b>${pk?bigN(size(pk)):T("naShort")}</b><small><span class="m">${T("colCrowd")}${pk?", ":""}</span>${pk?fmtD(pk.date):""}</small></span>
         <span class="rwhy">${esc(reasons(c).slice(0,2).join(", "))}</span>
-        <span class="last">${last?esc(last.title):""}<small>${last?fmtD(last.date):""}</small></span>
+        <span class="last">${last?esc(last.title):""}<small>${last?fmtD(last.date):""}${last&&formOf(last)!=="street"?" · "+formTag(last):""}</small></span>
         <span class="nx">${badgeOf(c)}</span></div>`}).join("");
 }
 
@@ -590,7 +595,7 @@ const TOP=8;let showAll=false;
 // Text read by screen readers for one calendar square
 function cellLabel(c,e){
   if(!e)return `${cname(c)}, ${fmtD(D[c].nextDate,{weekday:"long",day:"numeric",month:"long"})}: ${D[c].next||""}`;
-  return `${cname(c)}, ${fmtD(e.date,{weekday:"long",day:"numeric",month:"long"})}: ${e.title}. ${size(e)?L[LANG].people(fmtN(size(e)),whose(e)):T("noTurnout")}`;
+  return `${cname(c)}, ${fmtD(e.date,{weekday:"long",day:"numeric",month:"long"})}: ${e.title}. ${countLine(e)}`;
 }
 function renderCal(){
   const all=watch(),rows=showAll?all:all.slice(0,TOP);
@@ -670,8 +675,8 @@ function dossier(c){
   if(e.length)h+=`<div class="d-sec"><h3>${T("days")}</h3>${e.map(v=>{
     const n=[[v.off,T("official")],[v.orgc,T("organisers")],[v.arrests,T("arrestsWord")]].filter(([a])=>a!=null);
     return `<div class="day"><i class="dot" style="background:var(--s${step(size(v))})"></i><div>
-      <div class="r"><b>${esc(v.title)}</b><small class="k">${fmtD(v.date)}</small></div>
-      <p class="fig">${n.length?n.map(([a,l])=>`<strong>${fmtN(a)}</strong> ${l}`).join(" · "):T("noTurnout")}</p>
+      <div class="r"><b>${esc(v.title)}</b><small class="k">${fmtD(v.date)}${formOf(v)!=="street"?" · "+formTag(v):""}</small></div>
+      <p class="fig">${n.length?n.map(([a,l])=>`<strong>${fmtN(a)}</strong> ${formOf(v)==="strike"&&l!==T("arrestsWord")?L[LANG].onStrike(l):l}`).join(" · "):(formOf(v)==="strike"?T("noMarch"):T("noTurnout"))}</p>
       ${v.extra?`<p>${esc(v.extra)}</p>`:""}${v.warn?`<p class="warn">${esc(v.warn)}</p>`:""}${srcLine(v.src)}</div></div>`}).join("")}</div>`;
   return h+`<div style="height:40px"></div>`;
 }
@@ -720,7 +725,7 @@ function showTip(e){
   const cl=e.target.closest&&e.target.closest(".cl.on");if(!cl){tip.style.opacity=0;return}
   const x=D[cl.dataset.c];
   if(cl.dataset.n)tip.innerHTML=`<b>${esc(cname(cl.dataset.c))}, ${fmtD(x.nextDate)}</b>${esc(x.next)}`;
-  else{const v=(x.events||[]).find(y=>y.date===cl.dataset.d);tip.innerHTML=`<b>${esc(cname(cl.dataset.c))}, ${fmtD(v.date)}</b>${esc(v.title)}<br>${size(v)?L[LANG].people(fmtN(size(v)),whose(v)):T("noTurnout")}`}
+  else{const v=(x.events||[]).find(y=>y.date===cl.dataset.d);tip.innerHTML=`<b>${esc(cname(cl.dataset.c))}, ${fmtD(v.date)}</b>${esc(v.title)}<br>${countLine(v)}`}
   const r=cl.getBoundingClientRect();tip.style.left=Math.max(8,Math.min(r.left,innerWidth-270))+"px";tip.style.top=(r.bottom+8)+"px";tip.style.opacity=1;
 }
 document.addEventListener("mouseover",showTip);

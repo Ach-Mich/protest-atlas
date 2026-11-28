@@ -36,7 +36,8 @@
           ]
         ],
         "title": "National student protest in Tirana",
-        "warn": "Arrest figure is the State Police's as reported by the press (Euronews Albania); no turnout or injury figures reported."
+        "warn": "Arrest figure is the State Police's as reported by the press (Euronews Albania); no turnout or injury figures reported.",
+        "form": "street"
       },
       {
         "arrests": 6,
@@ -63,7 +64,8 @@
           ]
         ],
         "title": "Student protest at the education ministry",
-        "warn": "Single outlet."
+        "warn": "Single outlet.",
+        "form": "street"
       },
       {
         "arrests": null,
@@ -84,7 +86,8 @@
             "https://it.euronews.com/2026/10/24/albania-proteste-e-tensioni-a-tirana-opposizione-e-studenti-uniti-contro-edi-rama"
           ]
         ],
-        "title": "Opposition and student rallies in Tirana"
+        "title": "Opposition and student rallies in Tirana",
+        "form": "street"
       },
       {
         "arrests": 167,
@@ -115,7 +118,8 @@
             "https://www.dazeddigital.com/life-culture/article/71193/1/gen-z-protests-paris-france-albania-belgium-italy-chile-riots"
           ]
         ],
-        "title": "Fifth day of protests in Tirana"
+        "title": "Fifth day of protests in Tirana",
+        "form": "street"
       },
       {
         "arrests": null,
@@ -136,7 +140,8 @@
             "https://www.businessday.co.za/world/europe/2026-10-14-buildings-ablaze-in-albanian-capital-as-violent-student-protests-erupt/"
           ]
         ],
-        "title": "Student protests turn violent in Tirana"
+        "title": "Student protests turn violent in Tirana",
+        "form": "street"
       }
     ],
     "groups": [
@@ -284,7 +289,8 @@
           ]
         ],
         "title": "Youth strike: rallies in 14 cities, largest in Vienna",
-        "warn": "No official count; arrest figures approximate"
+        "warn": "No official count; arrest figures approximate",
+        "form": "both"
       },
       {
         "arrests": null,
@@ -313,7 +319,8 @@
             "https://www.aa.com.tr/en/europe/thousands-protest-in-vienna-over-education-budget-cuts/4097907"
           ]
         ],
-        "title": "Demonstration for university funding"
+        "title": "Demonstration for university funding",
+        "form": "street"
       }
     ],
     "groups": [
@@ -423,7 +430,8 @@
           ]
         ],
         "title": "National demonstration in Brussels",
-        "warn": "Arrest toll provisional (police)."
+        "warn": "Arrest toll provisional (police).",
+        "form": "street"
       },
       {
         "arrests": null,
@@ -450,7 +458,8 @@
           ]
         ],
         "title": "Student march in Brussels against education cuts",
-        "warn": "No police or organisers' count found."
+        "warn": "No police or organisers' count found.",
+        "form": "street"
       },
       {
         "arrests": null,
@@ -472,7 +481,8 @@
           ]
         ],
         "title": "Public-services strike day",
-        "warn": "Source is a notice published before the strike; turnout not reported"
+        "warn": "Source is a notice published before the strike; turnout not reported",
+        "form": "strike"
       },
       {
         "arrests": 110,
@@ -499,7 +509,8 @@
           ]
         ],
         "strike": true,
-        "title": "National demonstration in Brussels"
+        "title": "National demonstration in Brussels",
+        "form": "both"
       },
       {
         "arrests": null,
@@ -520,7 +531,8 @@
             "https://www.lalibre.be/belgique/2026/05/12/direct-greve-nationale-les-syndicats-belges-defient-a-nouveau-le-gouvernement-dans-la-rue-ce-mardi-GAV2HHGNRBBBDJHRIBJTDLUNGA/"
           ]
         ],
-        "title": "National strike"
+        "title": "National strike",
+        "form": "both"
       },
       {
         "arrests": 50,
@@ -543,7 +555,8 @@
             "https://www.lavenir.net/actu/belgique/politique/2026/03/12/80-000-manifestants-50-arrestations-et-linflexibilite-de-bart-de-wever-ce-quil-faut-retenir-de-la-manifestation-nationale-AYGH2RHAU5B5BOPQCEYNMXVTYM/"
           ]
         ],
-        "title": "National demonstration"
+        "title": "National demonstration",
+        "form": "street"
       }
     ],
     "groups": [
@@ -757,7 +770,8 @@
             "https://sofiaglobe.com/2026/10/20/large-turnout-in-bulgaria-for-protest-against-foreign-policy-of-radev-and-yotova/"
           ]
         ],
-        "title": "Rally outside the Presidency in Sofia"
+        "title": "Rally outside the Presidency in Sofia",
+        "form": "street"
       }
     ],
     "groups": [
@@ -844,7 +858,8 @@
           ]
         ],
         "title": "Nationwide youth strike with demonstrations in about ten cities",
-        "warn": "No national official count; total is the organisers' figure"
+        "warn": "No national official count; total is the organisers' figure",
+        "form": "both"
       },
       {
         "arrests": null,
@@ -867,7 +882,8 @@
           ]
         ],
         "title": "Pro-Palestinian march in Lausanne (about 1,000 in Zurich the same day)",
-        "warn": "Single source so far (Wikipedia list); regional demonstrations in two cities"
+        "warn": "Single source so far (Wikipedia list); regional demonstrations in two cities",
+        "form": "street"
       },
       {
         "arrests": null,
@@ -894,7 +910,8 @@
           ]
         ],
         "title": "Climate protests in Bern (several thousand), Basel (about 4,000) and other cities",
-        "warn": "Dates differ between sources; no official count"
+        "warn": "Dates differ between sources; no official count",
+        "form": "street"
       },
       {
         "arrests": null,
@@ -917,7 +934,8 @@
           ]
         ],
         "title": "Climate protests in Lausanne and Geneva (thousands)",
-        "warn": "No official count; the organisers describe it as a start"
+        "warn": "No official count; the organisers describe it as a start",
+        "form": "street"
       }
     ],
     "groups": [
@@ -991,7 +1009,8 @@
             "https://cyprus-mail.com/2026/11/05/education-support-staff-march-to-presidential-palace-over-employment-rights"
           ]
         ],
-        "title": "Education support staff march to the presidential palace"
+        "title": "Education support staff march to the presidential palace",
+        "form": "street"
       }
     ],
     "next": "No new date announced in our sources yet.",
@@ -1034,7 +1053,8 @@
           ]
         ],
         "title": "Milion chvilek rally on Letná plain, Prague",
-        "warn": "No official count (police do not publish attendance figures)."
+        "warn": "No official count (police do not publish attendance figures).",
+        "form": "street"
       },
       {
         "arrests": null,
@@ -1059,7 +1079,8 @@
             "https://seznamzpravy.cz/clanek/domaci-demonstrace-praha-milion-chvilek-poplatky-ct-rozhlas-online-318702"
           ]
         ],
-        "title": "Rally in Prague's Old Town Square"
+        "title": "Rally in Prague's Old Town Square",
+        "form": "street"
       },
       {
         "arrests": null,
@@ -1085,7 +1106,8 @@
           ]
         ],
         "title": "Public media strike",
-        "warn": "Announced strike; outcome not yet checked."
+        "warn": "Announced strike; outcome not yet checked.",
+        "form": "both"
       }
     ],
     "groups": [
@@ -1190,7 +1212,8 @@
           ]
         ],
         "title": "Nationwide school strike and youth protests against conscription",
-        "warn": "Figures via dpa (WEB.DE) and Berliner Zeitung; no national official count"
+        "warn": "Figures via dpa (WEB.DE) and Berliner Zeitung; no national official count",
+        "form": "both"
       },
       {
         "arrests": 20,
@@ -1214,7 +1237,8 @@
           ]
         ],
         "title": "\"Gen Z regelt\" march in Berlin",
-        "warn": "Single source so far (dpa report via Volksstimme); police figures as quoted."
+        "warn": "Single source so far (dpa report via Volksstimme); police figures as quoted.",
+        "form": "street"
       },
       {
         "arrests": null,
@@ -1235,7 +1259,8 @@
             "https://abcnews.com/International/wireStory/france-heads-weekend-protests-youth-led-rallies-sweep-137729925"
           ]
         ],
-        "title": "\"Gen Z regelt\" youth rallies"
+        "title": "\"Gen Z regelt\" youth rallies",
+        "form": "street"
       },
       {
         "arrests": null,
@@ -1259,7 +1284,8 @@
           ]
         ],
         "title": "Pro-Palestine march in Berlin near the Chancellery",
-        "warn": "Single source so far"
+        "warn": "Single source so far",
+        "form": "street"
       }
     ],
     "groups": [
@@ -1375,7 +1401,8 @@
             "https://www.euronews.com/2026/11/04/danish-youth-join-european-wide-protests-against-education-cuts"
           ]
         ],
-        "title": "Nationwide student strike and march in Copenhagen"
+        "title": "Nationwide student strike and march in Copenhagen",
+        "form": "both"
       }
     ],
     "groups": [
@@ -1479,7 +1506,8 @@
             "https://www.thelocal.es/20261102/spains-train-drivers-call-more-strike-days-following-crash"
           ]
         ],
-        "title": "Train drivers' 24-hour strike"
+        "title": "Train drivers' 24-hour strike",
+        "form": "strike"
       },
       {
         "arrests": null,
@@ -1505,7 +1533,8 @@
             "https://ground.news/article/clashes-in-madrid-after-train-crash"
           ]
         ],
-        "title": "Protest at the Transport Ministry after the Urda crash"
+        "title": "Protest at the Transport Ministry after the Urda crash",
+        "form": "street"
       },
       {
         "arrests": null,
@@ -1529,7 +1558,8 @@
           ]
         ],
         "title": "Housing protest in Barcelona turns violent",
-        "warn": "Single source so far (video report)"
+        "warn": "Single source so far (video report)",
+        "form": "street"
       },
       {
         "arrests": null,
@@ -1559,7 +1589,8 @@
             "https://cyprus-mail.com/2026/10/03/tens-of-thousands-protest-across-spain-over-housing-crisis"
           ]
         ],
-        "title": "Housing protests in Madrid and about 50 other Spanish cities"
+        "title": "Housing protests in Madrid and about 50 other Spanish cities",
+        "form": "street"
       },
       {
         "arrests": null,
@@ -1582,7 +1613,8 @@
           ]
         ],
         "title": "Housing protests, road blockades and camp-outs in 23 cities",
-        "warn": "No official count; single source so far"
+        "warn": "No official count; single source so far",
+        "form": "street"
       },
       {
         "arrests": 72,
@@ -1619,7 +1651,8 @@
         ],
         "strike": true,
         "title": "24-hour general strike over housing and wages, with marches in about 100 cities",
-        "warn": "Official crowd and arrest figures as quoted by the press (no Interior Ministry release found; checked: que.es, elDiario.es live blog); arrest total compiled by elDiario.es from three police forces."
+        "warn": "Official crowd and arrest figures as quoted by the press (no Interior Ministry release found; checked: que.es, elDiario.es live blog); arrest total compiled by elDiario.es from three police forces.",
+        "form": "both"
       },
       {
         "arrests": null,
@@ -1649,7 +1682,8 @@
           ]
         ],
         "title": "24-hour rail strike over safety across the network",
-        "warn": "No official participation figure found; impact reported by eldiario.es from Madrid Atocha and Renfe statements."
+        "warn": "No official participation figure found; impact reported by eldiario.es from Madrid Atocha and Renfe statements.",
+        "form": "strike"
       }
     ],
     "groups": [
@@ -1796,7 +1830,8 @@
           ]
         ],
         "title": "Gilets jaunes \"Acte V\" and youth marches",
-        "warn": "Evening tallies quoted by franceinfo; ministry release not found (checked: interieur.gouv.fr communiqués and actualités pages refuse automated readers)."
+        "warn": "Evening tallies quoted by franceinfo; ministry release not found (checked: interieur.gouv.fr communiqués and actualités pages refuse automated readers).",
+        "form": "street"
       },
       {
         "arrests": null,
@@ -1822,7 +1857,8 @@
           ]
         ],
         "title": "Education strike day: students, high-school pupils and teachers march",
-        "warn": "No nationwide Interior Ministry count found (checked: franceinfo live, web searches on 13 Nov; interieur.gouv.fr listings returned HTTP 403 on 10 and 13 Nov); Paris police and Toulouse prefecture figures only; arrests not reported."
+        "warn": "No nationwide Interior Ministry count found (checked: franceinfo live, web searches on 13 Nov; interieur.gouv.fr listings returned HTTP 403 on 10 and 13 Nov); Paris police and Toulouse prefecture figures only; arrests not reported.",
+        "form": "both"
       },
       {
         "arrests": 360,
@@ -1853,7 +1889,8 @@
           ]
         ],
         "title": "Gilets jaunes \"Acte IV\" and youth march",
-        "warn": "Evening tallies; injury figures not yet reported."
+        "warn": "Evening tallies; injury figures not yet reported.",
+        "form": "street"
       },
       {
         "arrests": 448,
@@ -1889,7 +1926,8 @@
         ],
         "strike": true,
         "title": "Interprofessional strike and demonstrations",
-        "warn": "Ministry figures are provisional (18:00 tally, 'to be consolidated'); no consolidated official figure found (checked: France 24, interieur.gouv.fr listings HTTP 403). Organisers' count is the unions' own."
+        "warn": "Ministry figures are provisional (18:00 tally, 'to be consolidated'); no consolidated official figure found (checked: France 24, interieur.gouv.fr listings HTTP 403). Organisers' count is the unions' own.",
+        "form": "both"
       },
       {
         "arrests": 565,
@@ -1915,7 +1953,8 @@
             "https://www.interieur.gouv.fr/actualites/communiques-de-presse/bilan-de-journee-de-mobilisation-du-31-octobre-2026-et-de-soiree-dhalloween"
           ]
         ],
-        "title": "Act III against the high cost of living"
+        "title": "Act III against the high cost of living",
+        "form": "street"
       },
       {
         "arrests": 1435,
@@ -1945,7 +1984,8 @@
             "https://www.interieur.gouv.fr/actualites/communiques-de-presse/bilan-de-journee-de-mobilisation-nationale-du-24-octobre-2026"
           ]
         ],
-        "title": "Second national day of mobilisation"
+        "title": "Second national day of mobilisation",
+        "form": "street"
       },
       {
         "arrests": 2628,
@@ -1984,7 +2024,8 @@
             "https://www.interieur.gouv.fr/actualites/communiques-de-presse/bilan-de-journee-de-mobilisation-du-31-octobre-2026-et-de-soiree-dhalloween"
           ]
         ],
-        "title": "\"Convergence des colères\": youth, gilets jaunes and unions join"
+        "title": "\"Convergence des colères\": youth, gilets jaunes and unions join",
+        "form": "street"
       },
       {
         "arrests": 488,
@@ -2012,7 +2053,8 @@
             "https://www.parismatch.be/actualites/monde/2026/10/06/mouvement-lyceen-en-france-plus-de-250000-manifestants-dans-les-rues-la-mobilisation-appelee-a-se-poursuivre-EOPSKOPQAVAJBHRVJAMTH5CY5M/"
           ]
         ],
-        "title": "National day of high-school and student demonstrations (\"Acte III\")"
+        "title": "National day of high-school and student demonstrations (\"Acte III\")",
+        "form": "street"
       },
       {
         "arrests": null,
@@ -2039,7 +2081,8 @@
           ]
         ],
         "title": "High-school blockades: about 400 lycées closed",
-        "warn": "Figures from press reports; no consolidated ministry release found"
+        "warn": "Figures from press reports; no consolidated ministry release found",
+        "form": "street"
       },
       {
         "arrests": 440,
@@ -2070,7 +2113,8 @@
             "https://acteurspublics.fr/articles/la-greve-dans-la-fonction-publique-reste-limitee-avec-une-mobilisation-plus-forte-au-sein-de-letat-que-dans-les-autres-versants/"
           ]
         ],
-        "title": "Public-service strike and demonstrations over pay (first joint call by all eight public-sector unions since 2018)"
+        "title": "Public-service strike and demonstrations over pay (first joint call by all eight public-sector unions since 2018)",
+        "form": "both"
       },
       {
         "arrests": null,
@@ -2099,7 +2143,8 @@
           ]
         ],
         "title": "High-school blockades start in Créteil and spread across Île-de-France",
-        "warn": "Start date and counts vary between sources"
+        "warn": "Start date and counts vary between sources",
+        "form": "street"
       },
       {
         "arrests": null,
@@ -2130,7 +2175,8 @@
         ],
         "strike": true,
         "title": "Public-sector strike day with marches across France",
-        "warn": "Interior Ministry figures as quoted by Euronews, AFP (via Al Jazeera) and Sud Radio; ministry release not found (checked: interieur.gouv.fr communiqués de presse, HTTP 403 on 20 Nov). No arrest figure reported."
+        "warn": "Interior Ministry figures as quoted by Euronews, AFP (via Al Jazeera) and Sud Radio; ministry release not found (checked: interieur.gouv.fr communiqués de presse, HTTP 403 on 20 Nov). No arrest figure reported.",
+        "form": "both"
       },
       {
         "arrests": null,
@@ -2156,7 +2202,8 @@
             "https://www.sortiraparis.com/en/news/in-paris/articles/358466-student-protest-in-paris-on-november-26-what-do-we-know"
           ]
         ],
-        "title": "Higher-education and student march in Paris"
+        "title": "Higher-education and student march in Paris",
+        "form": "street"
       }
     ],
     "groups": [
@@ -2447,7 +2494,8 @@
             "https://www.itv.com/news/2026-10-10/thousands-of-pro-palestine-protesters-march-through-central-london"
           ]
         ],
-        "title": "Pro-Palestine march in central London"
+        "title": "Pro-Palestine march in central London",
+        "form": "street"
       }
     ],
     "groups": [
@@ -2527,7 +2575,8 @@
           ]
         ],
         "title": "Students and teachers rally for public education",
-        "warn": "Press sources only; no official count found."
+        "warn": "Press sources only; no official count found.",
+        "form": "street"
       },
       {
         "arrests": null,
@@ -2553,7 +2602,8 @@
           ]
         ],
         "title": "Strikes and protests in 50+ towns",
-        "warn": "Turnout from a single partisan source."
+        "warn": "Turnout from a single partisan source.",
+        "form": "both"
       },
       {
         "arrests": null,
@@ -2576,7 +2626,8 @@
           ]
         ],
         "title": "Students camp in Syntagma Square overnight over rents and student housing",
-        "warn": "Single source (photo caption); no turnout reported"
+        "warn": "Single source (photo caption); no turnout reported",
+        "form": "street"
       },
       {
         "arrests": null,
@@ -2615,7 +2666,8 @@
         ],
         "strike": true,
         "title": "24-hour nationwide public-sector strike with rallies in 60+ cities",
-        "warn": "Official count covers Athens only."
+        "warn": "Official count covers Athens only.",
+        "form": "both"
       }
     ],
     "groups": [
@@ -2730,7 +2782,8 @@
           ]
         ],
         "title": "Youth strike: class boycott and gatherings in about a dozen cities",
-        "warn": "No participant count in our sources"
+        "warn": "No participant count in our sources",
+        "form": "both"
       }
     ],
     "groups": [
@@ -2864,7 +2917,8 @@
           ]
         ],
         "strike": true,
-        "title": "National 24-hour public sector strike"
+        "title": "National 24-hour public sector strike",
+        "form": "strike"
       }
     ],
     "groups": [
@@ -2975,7 +3029,8 @@
         ],
         "strike": true,
         "title": "CGIL general strike with marches in more than 100 cities",
-        "warn": "No questura count found; turnout and adhesion are CGIL figures"
+        "warn": "No questura count found; turnout and adhesion are CGIL figures",
+        "form": "both"
       },
       {
         "arrests": null,
@@ -3003,7 +3058,8 @@
         ],
         "strike": true,
         "title": "USB general strike with student marches in Milan, Rome and other cities",
-        "warn": "Student figures from a school-news site; no official count"
+        "warn": "Student figures from a school-news site; no official count",
+        "form": "both"
       },
       {
         "arrests": null,
@@ -3024,7 +3080,8 @@
             "https://www.ansa.it/sito/notizie/politica/2026/10/17/cgil-in-piazza-siamo-100mila-il-20-novembre-sciopero-generale_c4547ea9-f018-4e78-adda-67ad7af8e7d0.html"
           ]
         ],
-        "title": "CGIL national demonstration in Rome"
+        "title": "CGIL national demonstration in Rome",
+        "form": "street"
       },
       {
         "arrests": null,
@@ -3046,7 +3103,8 @@
             "https://www.dazeddigital.com/life-culture/article/71193/1/gen-z-protests-paris-france-albania-belgium-italy-chile-riots"
           ]
         ],
-        "title": "Cost-of-living marches"
+        "title": "Cost-of-living marches",
+        "form": "street"
       },
       {
         "arrests": null,
@@ -3069,7 +3127,8 @@
           ]
         ],
         "title": "Pro-Palestine demonstrations in more than 50 Italian cities, march from the Colosseum to Sapienza in Rome",
-        "warn": "No turnout figures in our sources"
+        "warn": "No turnout figures in our sources",
+        "form": "street"
       },
       {
         "arrests": null,
@@ -3092,7 +3151,8 @@
           ]
         ],
         "title": "Students, ANPI, CGIL and parties march from Liceo Einstein to the Statale in Milan",
-        "warn": "No turnout figure in our sources"
+        "warn": "No turnout figure in our sources",
+        "form": "street"
       }
     ],
     "groups": [
@@ -3236,7 +3296,8 @@
           ]
         ],
         "title": "Indefinite national teachers' strike begins",
-        "warn": "Single source so far (tier C, citing the union)."
+        "warn": "Single source so far (tier C, citing the union).",
+        "form": "strike"
       }
     ],
     "groups": [
@@ -3368,7 +3429,8 @@
             "https://www.rodi.nl/denhaag/112-nieuws/122859/34-aanhoudingen-na-onrust-door-gen-z-oproep-in-den-haag"
           ]
         ],
-        "title": "\"Gen Z\" youth protest in The Hague"
+        "title": "\"Gen Z\" youth protest in The Hague",
+        "form": "street"
       },
       {
         "arrests": null,
@@ -3391,7 +3453,8 @@
           ]
         ],
         "title": "ANWB staff strike and union rally in The Hague",
-        "warn": "Single source so far (local broadcaster Rodi)"
+        "warn": "Single source so far (local broadcaster Rodi)",
+        "form": "both"
       },
       {
         "arrests": null,
@@ -3421,7 +3484,8 @@
           ]
         ],
         "title": "Two-day nationwide strike in regional public transport",
-        "warn": "Regional public broadcaster and trade press only; no NOS or NL Times report of the day found."
+        "warn": "Regional public broadcaster and trade press only; no NOS or NL Times report of the day found.",
+        "form": "strike"
       }
     ],
     "groups": [
@@ -3515,7 +3579,8 @@
           ]
         ],
         "title": "Nationwide political strike for Posten with rallies at 40 locations",
-        "warn": "Source is a pre-event notice; turnout not found"
+        "warn": "Source is a pre-event notice; turnout not found",
+        "form": "both"
       }
     ],
     "groups": [
@@ -3585,7 +3650,8 @@
             "https://www.euronews.com/2026/10/22/women-protest-across-poland-over-stalled-abortion-law-reforms"
           ]
         ],
-        "title": "Abortion-rights protests in 26 cities"
+        "title": "Abortion-rights protests in 26 cities",
+        "form": "street"
       }
     ],
     "groups": [
@@ -3666,7 +3732,8 @@
             "https://www.dn.pt/sociedade/greve-dos-maquinistas-da-cp-leva-supresso-de-21-dos-comboios-at-s-1900"
           ]
         ],
-        "title": "Train drivers' strike at CP (23-27 November)"
+        "title": "Train drivers' strike at CP (23-27 November)",
+        "form": "strike"
       },
       {
         "arrests": null,
@@ -3692,7 +3759,8 @@
             "https://cgtp.pt/informacao/comunicacao-sindical/22933-cgtp-in-realiza-manifestacao-nacional-memoravel-e-inesquecivel"
           ]
         ],
-        "title": "CGTP national demonstration in Lisbon"
+        "title": "CGTP national demonstration in Lisbon",
+        "form": "street"
       },
       {
         "arrests": null,
@@ -3719,7 +3787,8 @@
         ],
         "strike": true,
         "title": "National public administration strike",
-        "warn": "Adhesion figures from unions; no official count"
+        "warn": "Adhesion figures from unions; no official count",
+        "form": "strike"
       },
       {
         "arrests": null,
@@ -3741,7 +3810,8 @@
           ]
         ],
         "title": "National Day of Struggle for Housing",
-        "warn": "Source is a pre-event notice; turnout not found"
+        "warn": "Source is a pre-event notice; turnout not found",
+        "form": "street"
       },
       {
         "arrests": null,
@@ -3762,7 +3832,8 @@
             "https://abcnews.com/International/wireStory/france-heads-weekend-protests-youth-led-rallies-sweep-137729925"
           ]
         ],
-        "title": "Second housing march"
+        "title": "Second housing march",
+        "form": "street"
       },
       {
         "arrests": null,
@@ -3783,7 +3854,8 @@
             "https://www.dazeddigital.com/life-culture/article/71193/1/gen-z-protests-paris-france-albania-belgium-italy-chile-riots"
           ]
         ],
-        "title": "Housing march in Lisbon"
+        "title": "Housing march in Lisbon",
+        "form": "street"
       },
       {
         "arrests": null,
@@ -3810,7 +3882,8 @@
           ]
         ],
         "title": "CGTP national demonstrations in Lisbon, Porto and Coimbra",
-        "warn": "Source is a pre-event notice; turnout not found"
+        "warn": "Source is a pre-event notice; turnout not found",
+        "form": "street"
       }
     ],
     "groups": [
@@ -4071,7 +4144,8 @@
           ]
         ],
         "title": "\"17 November for Change\" opposition rallies on the Velvet Revolution anniversary",
-        "warn": "No official count; Bratislava figure from organisers."
+        "warn": "No official count; Bratislava figure from organisers.",
+        "form": "street"
       }
     ],
     "groups": [
@@ -4185,7 +4259,8 @@
             "https://kyivindependent.com/anger-over-kyivs-winter-preparations-fuels-calls-for-mayor-klitschko-to-resign/"
           ]
         ],
-        "title": "Rally against Kyiv's mayor"
+        "title": "Rally against Kyiv's mayor",
+        "form": "street"
       }
     ],
     "next": "No new date announced in our sources yet.",
@@ -4241,7 +4316,8 @@
           ]
         ],
         "title": "Protest in Pristina; police used tear gas and water cannon",
-        "warn": "Single source so far (Euronews video report)"
+        "warn": "Single source so far (Euronews video report)",
+        "form": "street"
       }
     ],
     "groups": [],
