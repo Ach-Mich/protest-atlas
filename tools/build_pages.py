@@ -361,11 +361,13 @@ def home_static(data, path="index.html"):
     recent = {c: [e for e in data[c].get("events") or [] if 0 <= age(e["date"]) < 30] for c in watch}
     watch.sort(key=lambda c: max([e["date"] for e in data[c].get("events") or []] or [""]), reverse=True)   # most recent first...
     watch.sort(key=lambda c: -len(recent[c]))                                                             # ...then most active first
-    week = [data[c]["country"] for c in watch if any(0 <= age(e["date"]) < 7 for e in recent[c])]
-    peak = max(((size(e), c, e) for c in watch for e in recent[c] if size(e)), default=None, key=lambda t: t[0])
+    nat = lambda e: e.get("reach") != "local"
+    week = [data[c]["country"] for c in watch if any(nat(e) and 0 <= age(e["date"]) < 7 for e in recent[c])]
+    crowd = lambda e: 0 if e.get("form") == "strike" else size(e)          # people on strike are not a crowd
+    peak = max(((crowd(e), c, e) for c in watch for e in recent[c] if crowd(e)), default=None, key=lambda t: t[0])
     start = R - timedelta(days=6)
-    line = f"<b>This week ({start.day} {start.strftime('%b')} to {R.day} {R.strftime('%b')}):</b> "
-    line += ("protest days in " + ", ".join(E(n) for n in week) + "." if week else "no national protest day.")
+    line = ("National protest days in " + ", ".join(E(n) for n in week) + "." if week
+            else "No national protest day reported in the last 7 days.")
     if peak:
         n, c, e = peak
         line += f" Largest crowd in the last 30 days: {E(data[c]['country'])}, {n:,} people ({E(long_date(e['date']))})."

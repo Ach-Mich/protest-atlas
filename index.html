@@ -75,53 +75,70 @@ nav a:hover{color:var(--ink)}
 .lang:hover{border-color:var(--ink)}
 .key em{font-style:normal}
 .datanote{display:block;margin-top:10px;font-size:14px;color:var(--mute)}
-.hero .scope{color:var(--ink);font-weight:700;text-decoration:underline;text-decoration-color:var(--s3);text-decoration-thickness:3px;text-underline-offset:4px}
-.scope-note{display:block;margin-top:12px;padding-left:0;font-size:15px;line-height:1.5;color:var(--ink)}
+.hero .scope{color:#fff;font-weight:700;text-decoration:underline;text-decoration-color:var(--s3);text-decoration-thickness:3px;text-underline-offset:4px}
+.scope-note{display:block;margin-top:12px;padding-left:0;font-size:15px;line-height:1.5;color:#AEB7BF}
 .datanote:empty{display:none}
 .menu{display:none;font-size:14px;font-weight:600;padding:7px 10px;border:1px solid var(--ink)}
 
 /* hero + indicators */
-.hero{padding:44px 0 0;display:grid;grid-template-columns:1fr 1.15fr;gap:0;align-items:end;overflow-x:clip}
-.htext{position:relative;z-index:1;padding-bottom:36px}
+html,body{overflow-x:clip}
+.hero{--night:#161B20;position:relative;margin:0 calc(50% - 50vw) 64px;background:var(--night);color:#fff;overflow:hidden}
+.htext{position:relative;z-index:1;width:min(100% - 56px,1184px);margin:0 auto;padding:78px 0 72px}
 .htext p{margin-top:26px}
-.hphoto{margin:-44px 0 0 -8%;align-self:stretch;display:flex;pointer-events:none}
-.hphoto img{display:block;width:100%;height:100%;min-height:0;object-fit:cover;object-position:right bottom}
+.hphoto{position:absolute;top:0;bottom:0;right:0;width:min(64%,980px);margin:0;pointer-events:none}
+.hphoto img{display:block;width:100%;height:100%;object-fit:cover;object-position:left center}
+.hphoto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--night) 0,rgba(22,27,32,0) 32%),linear-gradient(0deg,rgba(22,27,32,.35),rgba(22,27,32,0) 40%)}
 .hero h1{font:var(--h1w,900) var(--h1s,clamp(60px,9vw,128px))/.86 var(--display);letter-spacing:var(--h1t,-.01em);text-transform:var(--h1case,uppercase)}
 .hero h1 span{color:var(--hl,inherit)}
-.hero p{font-size:17px;line-height:1.55;color:var(--soft);max-width:39ch}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0 0 60px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.stat{padding:22px 24px 20px;border-left:1px solid var(--line)}
-.stat:first-child{border-left:0;padding-left:0}
-.stat:first-child b{color:var(--s3)}
-.weekline{margin:-36px 0 56px;font-size:15px;color:var(--soft)}
+.hero h1{color:#fff}
+.hero p{font-size:17px;line-height:1.55;color:#D7DCE0;max-width:39ch}
+.weekline{margin:-4px 0 18px;font-size:14.5px;color:var(--soft)}
 .weekline b{color:var(--ink)}
 .weekline button{text-decoration:underline;text-underline-offset:3px}
-.stat b{display:block;font:800 42px/1 var(--display);letter-spacing:-.01em;margin-bottom:8px}
-.stat span{font-size:13px;color:var(--mute)}
 
 /* section heads + filters */
 /* latest protest days: a strip you scroll sideways (swipe on phones, arrows on desktop) */
 .recent{margin:0 0 64px}
+.europe{margin:0 0 64px;padding-top:28px;border-top:1px solid var(--line)}
+.eu{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
+.eumap{width:100%;height:auto;display:block;-webkit-mask-image:linear-gradient(90deg,#000 86%,transparent),linear-gradient(180deg,transparent,#000 12%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,#000 86%,transparent),linear-gradient(180deg,transparent,#000 12%);mask-composite:intersect}
+.eumap .ctx{fill:#EEEBE5}
+.eumap path[data-c],.eumap circle[data-c]{cursor:pointer;stroke:var(--sand);stroke-width:2.5}
+.eumap .l0{fill:#D9D5CC}.eumap .l1{fill:var(--s2)}.eumap .l2{fill:var(--s3)}
+.eumap [data-c]:hover{stroke:var(--ink);stroke-width:5}
+.eulist{list-style:none;margin:0;padding:0 0 0 28px;border-left:1px solid var(--line);columns:2;column-gap:28px}
+.eulist li{break-inside:avoid}
+.eulist button{display:flex;align-items:center;gap:10px;width:100%;padding:4px 0;font-size:15px;text-align:left;color:var(--soft)}
+.eulist button:hover{color:var(--ink);text-decoration:underline}
+.eulist .l2,.eulist .l1{color:var(--ink);font-weight:600}
+.dot{flex:none;width:10px;height:10px;border-radius:50%;background:#D9D5CC}
+.l1 .dot,.ek .l1{background:var(--s2)}.l2 .dot,.ek .l2{background:var(--s3)}
+.ek{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px;font-size:13px;color:var(--mute)}
+.ek span{display:inline-flex;align-items:center;gap:6px}
+.ek em{font-style:normal}
+@media (max-width:760px){.eu{grid-template-columns:1fr;gap:20px}.eulist{padding-left:0;border-left:0;column-gap:16px}.eulist button{font-size:14.5px}}
 .recent .bh small{margin-right:auto}
 .arrows{display:inline-flex;gap:6px}
 .arr{width:38px;height:34px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:17px;line-height:1;cursor:pointer}
 .arr:hover{border-color:var(--ink)}
 .arr:disabled{opacity:.35;cursor:default}
+.arrows[hidden]{display:none}
 .strip{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px) / 4);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding:2px 0 6px}
 .strip::-webkit-scrollbar{display:none}
 .strip:focus-visible{outline:2px solid var(--plum);outline-offset:4px}
-.rc{scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--ink);padding:16px 18px;display:flex;flex-direction:column;gap:8px;cursor:pointer;min-width:0}
+.rc{scroll-snap-align:start;background:var(--card);border:1px solid var(--line);padding:20px 20px 18px;display:flex;flex-direction:column;gap:6px;cursor:pointer;min-width:0}
 .rc:hover{border-color:var(--ink)}
-.rc.big{border-top-color:var(--s3)}
-.rc .when{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--mute)}
+.rc .when{font-size:14px;color:var(--mute)}
+.rc .badge{align-self:flex-start;margin:6px 0 4px;background:var(--s3);color:#fff;font-size:12.5px;font-weight:600;line-height:1;padding:5px 8px}
+.rc .badge.st{background:var(--ink)}
 .rc .when em,.ftag{font-style:normal;font-weight:600;color:var(--clay-text)}
-.rc h3{font:800 21px/1 var(--display);text-transform:uppercase}
+.rc h3{font:700 22px/1.1 var(--display)}
 .rc h3 a{text-decoration:none;color:inherit}
-.rc .t{font-size:14.5px;line-height:1.4;font-weight:600;color:var(--ink);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.rc .n{margin-top:auto;padding-top:8px;border-top:1px solid var(--line)}
-.rc .n b{display:block;font:800 26px/1 var(--display);letter-spacing:-.01em}
+.rc .t{font-size:14px;line-height:1.4;color:var(--soft);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rc .n{margin-top:auto;padding-top:14px}
+.rc .n b{display:block;font:700 36px/1 var(--display);letter-spacing:-.01em;color:var(--s3)}
 .rc .n small{display:block;font-size:12.5px;color:var(--mute);margin-top:3px}
-.rc .n .na{font-size:15px;font-weight:600;color:var(--mute)}
+.rc .n .na{font-size:20px;font-weight:600;color:var(--mute)}
 .rc .w{font-size:13px;color:var(--mute);line-height:1.35}
 @media (max-width:960px){.strip{grid-auto-columns:calc((100% - 16px) / 2.3)}}
 @media (max-width:640px){.strip{grid-auto-columns:78%}}
@@ -283,17 +300,15 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;font-size:13px;color
 
 @media (max-width:960px){
   .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .stat:nth-child(3){border-left:0;padding-left:0}
-  .stat:nth-child(n+3){border-top:1px solid var(--line)}
   .method{grid-template-columns:1fr}
-  .hero{grid-template-columns:1fr;gap:16px;padding-top:32px}
-  .htext{padding-bottom:0}
-  .hphoto{margin:4px -16px 0;display:block}
-  .hphoto img{height:auto;object-fit:contain}
+  .hphoto{width:100%;opacity:.75}
+  .hphoto img{object-position:62% center}
+  .hphoto::after{background:linear-gradient(90deg,rgba(22,27,32,.85),rgba(22,27,32,.35)),linear-gradient(0deg,var(--night),rgba(22,27,32,0) 45%)}
+  .htext{padding:56px 0 48px}
 }
 @media (max-width:640px){
   .wrap{padding:0 16px}
+  .htext{width:calc(100% - 32px)}
   nav{display:none;position:absolute;top:62px;left:0;right:0;flex-direction:column;gap:0;background:var(--sand);border-bottom:2px solid var(--ink);padding:6px 16px 12px;z-index:30}
   nav.open{display:flex}
   nav a{padding:10px 0;font-size:17px;border-bottom:1px solid var(--line)}
@@ -302,7 +317,6 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;font-size:13px;color
   .logo{gap:7px}
   .bar{gap:12px}
   .grid{grid-template-columns:minmax(0,1fr)}
-  .stat b{font-size:30px}
   .d-head,.d-hero,.d-sec{padding-left:16px;padding-right:16px}
     .pr{grid-template-columns:80px 1fr}
   .loc{width:108px;height:94px}
@@ -314,7 +328,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;font-size:13px;color
 <a class="skip" href="#countries" data-i18n="skip">Skip to countries</a>
 <header id="hdr"><div class="wrap bar">
   <a class="logo" href="#top"><svg class="mark" viewBox="22 14 48 72" aria-hidden="true"><rect x="22" y="14" width="22" height="72" fill="#1F2A33"/><path d="M44 14a26 26 0 0 1 0 52z" fill="#E85D24"/></svg>Protest Atlas</a>
-  <nav id="nav" aria-label="Sections"><a href="#countries" data-i18n="navCountries">Countries</a><a href="#weeks" data-i18n="navWeeks">Week by week</a><a href="#method" data-i18n="navMethod">Method</a><a href="about.html" data-i18n="navAbout">About</a><a href="rss.html">RSS</a></nav>
+  <nav id="nav" aria-label="Sections"><a href="#recent" data-i18n="navWeek">This week</a><a href="#europe" data-i18n="navMap">Map</a><a href="#countries" data-i18n="navCountries">Countries</a><a href="#weeks" data-i18n="navWeeks">Week by week</a><a href="#method" data-i18n="navMethod">Method</a><a href="about.html" data-i18n="navAbout">About</a><a href="rss.html">RSS</a></nav>
   <div class="tools">
     <input id="find" type="search" list="countryList" placeholder="Find a country" aria-label="Find a country" autocomplete="off" data-i18n-ph="find">
     <datalist id="countryList"></datalist>
@@ -332,15 +346,23 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;font-size:13px;color
     <p><span data-i18n-html="lede">Every morning we screen 38 European countries for <strong class="scope">national protests and strikes</strong>, and brief who is marching, why, how many, and what comes next.</span> <span class="scope-note" data-i18n="scopeNote">Only nationwide action counts: a large march in the capital, coordinated protests in several cities, or a national strike. Local disputes and small gatherings are left out.</span> <span class="datanote" data-i18n="dataNote"></span></p>
     </div>
     <figure class="hphoto">
-      <img src="images/crowd-photo.jpg?v=4" srcset="images/crowd-photo-sm.jpg?v=4 900w, images/crowd-photo.jpg?v=4 1800w" sizes="(max-width:760px) 100vw, 60vw" width="1800" height="1188" alt="Protesters seen from behind, one holding up a blank placard, in front of an orange circle and a city building" fetchpriority="high">
+      <img src="images/street-dark.jpg?v=1" width="624" height="398" alt="Protesters seen from behind in a city street, one holding up a blank placard" fetchpriority="high">
     </figure>
   </section>
-  <section class="stats" id="stats" aria-label="Key figures"></section>
-  <p class="weekline" id="weekline"><!--static:week--><b>This week (22 Nov to 28 Nov):</b> protest days in France, Portugal, Netherlands, Greece, Belgium. Largest crowd in the last 30 days: France, 1,600,000 people (Thursday 5 November).<!--/static:week--></p>
   <section class="recent" id="recent" aria-labelledby="recentTitle">
-    <div class="bh"><h2 id="recentTitle" data-i18n="recentTitle">Latest protest days</h2><small data-i18n="recentSub">National protests and strikes, most recent first</small>
-      <div class="arrows"><button class="arr" data-scroll="-1" data-i18n-aria="arrPrev" aria-label="Previous">&larr;</button><button class="arr" data-scroll="1" data-i18n-aria="arrNext" aria-label="Next">&rarr;</button></div></div>
+    <div class="bh"><h2 id="recentTitle">This week</h2>
+      <div class="arrows" id="arrows"><button class="arr" data-scroll="-1" data-i18n-aria="arrPrev" aria-label="Previous">&larr;</button><button class="arr" data-scroll="1" data-i18n-aria="arrNext" aria-label="Next">&rarr;</button></div></div>
+    <p class="weekline" id="weekline"><!--static:week-->National protest days in Portugal, Netherlands, Greece, Belgium. Largest crowd in the last 30 days: France, 1,600,000 people (Thursday 5 November).<!--/static:week--></p>
     <div class="strip" id="recentStrip" tabindex="0" aria-label="Latest protest days"></div>
+  </section>
+
+  <section class="europe" id="europe" aria-labelledby="euTitle">
+    <div class="bh"><h2 id="euTitle" data-i18n="euTitle">Across Europe</h2></div>
+    <div class="eu">
+      <svg class="eumap" id="euMap" viewBox="120 300 1880 1634" role="img" aria-labelledby="euTitle"></svg>
+      <ul class="eulist" id="euList"></ul>
+    </div>
+    <p class="ek"><span><i class="dot l2"></i><em data-i18n="euWeek">National protest this week</em></span><span><i class="dot l1"></i><em data-i18n="eu30">In the last 30 days</em></span><span><i class="dot"></i><em data-i18n="euNone">None in 30 days</em></span></p>
   </section>
 
   <section id="countries">
@@ -375,7 +397,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;font-size:13px;color
 <script>
 // ---------- Interface language (English / French). Briefing texts from the data stay in English. ----------
 const L={
-en:{skip:"Skip to countries",navCountries:"Countries",navWeeks:"Week by week",navMethod:"Method",navAbout:"About",rssFollow:"Follow by RSS",find:"Find a country",
+en:{skip:"Skip to countries",navWeek:"This week",weekInCap:"National protest days in",weekNoneCap:"No national protest day reported in the last 7 days.",navMap:"Map",euTitle:"Across Europe",euWeek:"National protest this week",eu30:"In the last 30 days",euNone:"None in 30 days",weekTitle:r=>`This week · ${r}`,latestTitle:"Latest protest days",fStreet:"Demonstration",noCount:"No count yet",navCountries:"Countries",navWeeks:"Week by week",navMethod:"Method",navAbout:"About",rssFollow:"Follow by RSS",find:"Find a country",
   h1:"Who's on<br>the <span>street</span>",
   lede:"Every morning we screen 38 European countries for <strong class=\"scope\">national protests and strikes</strong>, and brief who is marching, why, how many, and what comes next.",scopeNote:"Only nationwide action counts: a large march in the capital, coordinated protests in several cities, or a national strike. Local disputes and small gatherings are left out.",
   dataNote:"",
@@ -409,7 +431,7 @@ en:{skip:"Skip to countries",navCountries:"Countries",navWeeks:"Week by week",na
   group:{unions:"Unions",students:"Students",citizens:"Citizens",sector:"Sector workers",opposition:"Opposition","far-right":"Far right",professions:"Professions"},
   demandV:{policy:"Policy change",programme:"Change of programme",resignation:"Resignation"},
   respV:{none:"No response yet",talks:"Talks offered",crisis:"Government crisis"}},
-fr:{skip:"Aller aux pays",navCountries:"Pays",navWeeks:"Semaine par semaine",navMethod:"Méthode",navAbout:"À propos",rssFollow:"Suivre par RSS",find:"Chercher un pays",
+fr:{skip:"Aller aux pays",navWeek:"Cette semaine",weekInCap:"Mobilisations nationales :",weekNoneCap:"Aucune mobilisation nationale signalée ces 7 derniers jours.",navMap:"Carte",euTitle:"Partout en Europe",euWeek:"Mobilisation nationale cette semaine",eu30:"Ces 30 derniers jours",euNone:"Aucune en 30 jours",weekTitle:r=>`Cette semaine · ${r}`,latestTitle:"Dernières mobilisations",fStreet:"Manifestation",noCount:"Pas encore de chiffre",navCountries:"Pays",navWeeks:"Semaine par semaine",navMethod:"Méthode",navAbout:"À propos",rssFollow:"Suivre par RSS",find:"Chercher un pays",
   h1:"Qui est dans<br>la <span>rue</span>",
   lede:"Chaque matin, nous passons en revue 38 pays européens pour repérer les <strong class=\"scope\">manifestations et grèves nationales</strong> : qui manifeste, pourquoi, combien, et ce qui vient ensuite.",scopeNote:"Seules les mobilisations d'ampleur nationale comptent : une grande marche dans la capitale, des manifestations coordonnées dans plusieurs villes ou une grève nationale. Les conflits locaux et les petits rassemblements ne sont pas pris en compte.",
   dataNote:"Les résumés, motifs et titres viennent de nos sources et restent en anglais pour l'instant.",
@@ -508,33 +530,39 @@ const watch=()=>Object.keys(D).filter(c=>D[c].tier==="watch").sort((a,b)=>recent
 const reasons=c=>(D[c].reasons||[]).length?D[c].reasons:(D[c].themes||[]).map(t=>TH[t]);
 const srcHTML=src=>(src||[]).length?`<div class="src">${src.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">↗ ${esc(t)}</a>`).join("")}</div>`:"";
 
-function renderStats(){
-  const r=Object.keys(D).flatMap(c=>(D[c].events||[]).map(e=>({...e,c}))).filter(e=>{const i=col(e.date);return i>=0&&i<PAST});
-  const p=r.reduce((m,e)=>(crowdSize(e)||0)>(crowdSize(m)||0)?e:m,{});
-  const arrests=r.reduce((s,e)=>s+(e.arrests||0),0);
-  const dates=Object.keys(D).filter(hasNext).length;
-  const resign=Object.values(D).filter(x=>x.pressure?.demand==="resignation").length;
-  const orgs=p.c&&p.orgc&&p.orgc>=(p.off||0);
-  const peakNote=p.c?L[LANG].peak(esc(cname(p.c)),fmtD(p.date),whose(p),orgs&&p.off?fmtN(p.off):""):T("peakNone");
-  $("#stats").innerHTML=[[fmtN(size(p)),peakNote],[fmtN(arrests),L[LANG].arrests(r.length)],[dates,T("dates")],[resign,T("resign")]]
-    .map(([b,s])=>`<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("");
-}
 
 const NONE="_none";
 const inFilter=(c,f)=>!f||(f===NONE?!(D[c].themes||[]).length:(D[c].themes||[]).includes(f));
 function renderRecent(){
-  // the most recent national protest days across all countries (no local events, nothing in the future)
+  // national protest days of the last 7 days (none local, nothing in the future); if there are none, the 4 most recent
   const all=[];
   for(const c of Object.keys(D))for(const e of D[c].events||[])if(e.reach!=="local"&&col(e.date)<=PAST-1)all.push({c,e});
   all.sort((a,b)=>b.e.date.localeCompare(a.e.date)||((size(b.e)||0)-(size(a.e)||0)));
-  const list=all.slice(0,12);
-  $("#recentStrip").innerHTML=list.map(({c,e})=>{const n=size(e),why=reasons(c)[0];
-    return `<article class="rc${n>=100000?" big":""}" data-c="${c}"><span class="when"><span>${fmtD(e.date,{weekday:"short",day:"numeric",month:"short"})}</span>${formTag(e)}</span>
+  const wk=all.filter(({e})=>col(e.date)>=PAST-7),list=wk.length?wk:all.slice(0,4);
+  let range="";try{range=new Intl.DateTimeFormat(LOC(),{day:"numeric",month:"short",timeZone:"UTC"}).formatRange(new Date(+REF-6*DAY),new Date(+REF))}catch(_){}
+  $("#recentTitle").textContent=wk.length?L[LANG].weekTitle(range):T("latestTitle");
+  $("#recentStrip").innerHTML=list.map(({c,e})=>{const n=size(e),f=formOf(e);
+    const badge=f==="strike"?T("fStrike"):f==="both"?T("fBoth"):T("fStreet");
+    return `<article class="rc" data-c="${c}">
       <h3><a href="c/${c.toLowerCase()}/" data-c="${c}">${esc(cname(c))}</a></h3>
+      <span class="when">${fmtD(e.date,{weekday:"short",day:"numeric",month:"short"})}</span>
+      <span class="badge${f==="strike"?" st":""}">${badge}</span>
       <p class="t">${esc(e.title)}</p>
-      ${why?`<p class="w">${esc(why)}</p>`:""}
-      <div class="n">${n?`<b title="${fmtN(n)}">${bigN(n)}</b><small>${formOf(e)==="strike"?L[LANG].onStrike(whose(e)):L[LANG].recentPeople(whose(e))}</small>`:`<b class="na">${formOf(e)==="strike"?T("noMarch"):T("noTurnout")}</b>`}</div></article>`}).join("");
+      <div class="n">${n?`<b title="${fmtN(n)}">${bigN(n)}</b><small>${f==="strike"?L[LANG].onStrike(whose(e)):L[LANG].recentPeople(whose(e))}</small>`:`<b class="na">${f==="strike"?T("noMarch"):T("noCount")}</b>`}</div></article>`}).join("");
   updateArrows();
+}
+// Europe map and country list: orange = national protest day this week, light orange = in the last 30 days
+const natIn=(c,from,to)=>(D[c].events||[]).some(e=>e.reach!=="local"&&col(e.date)>=from&&col(e.date)<=to);
+const lvl=c=>!D[c]?0:natIn(c,PAST-7,PAST-1)?2:natIn(c,0,PAST-1)?1:0;
+const EU_LVL_T=["euNone","eu30","euWeek"];
+function renderEurope(){
+  $("#euList").innerHTML=Object.keys(D).sort(byName).map(c=>`<li><button class="l${lvl(c)}" data-c="${c}" aria-label="${esc(cname(c))}: ${T(EU_LVL_T[lvl(c)])}"><i class="dot"></i>${esc(cname(c))}</button></li>`).join("");
+  const svg=$("#euMap");
+  if(!EU){fetch("data/europe-map.json").then(r=>r.json()).then(d=>{EU=d;renderEurope()}).catch(()=>svg.remove());return}
+  let h=`<path class="ctx" d="${EU.ctx}"/>`;
+  for(const k in EU.C)h+=D[k]?`<path class="l${lvl(k)}" data-c="${k}" d="${EU.C[k]}"><title>${esc(cname(k))}</title></path>`:`<path class="l0" d="${EU.C[k]}"/>`;
+  for(const k in EU_DOT)if(D[k])h+=`<circle class="l${lvl(k)}" data-c="${k}" cx="${EU_DOT[k][0]}" cy="${EU_DOT[k][1]}" r="16"><title>${esc(cname(k))}</title></circle>`;
+  svg.innerHTML=h;
 }
 let arrowsWired=false;
 function updateArrows(){
@@ -542,11 +570,11 @@ function updateArrows(){
   const s=$("#recentStrip");if(!s)return;
   document.querySelector('[data-scroll="-1"]').disabled=s.scrollLeft<=4;
   document.querySelector('[data-scroll="1"]').disabled=s.scrollLeft+s.clientWidth>=s.scrollWidth-4;
+  $("#arrows").hidden=s.scrollWidth<=s.clientWidth+4;
 }
 function renderWeek(){
-  const w=watch().filter(c=>daysIn(c,PAST-7,PAST-1));
-  const from=fmtD(iso(+REF-6*DAY)),to=fmtD(iso(+REF));
-  $("#weekline").innerHTML=`<b>${L[LANG].week(from,to)}</b> `+(w.length?`${T("weekIn")} ${w.map(c=>`<button data-c="${c}">${esc(cname(c))}</button>`).join(", ")}.`:T("weekNone"));
+  const w=watch().filter(c=>natIn(c,PAST-7,PAST-1));
+  $("#weekline").innerHTML=w.length?`${T("weekInCap")} ${w.map(c=>`<button data-c="${c}">${esc(cname(c))}</button>`).join(", ")}.`:T("weekNoneCap");
 }
 function renderFind(){
   $("#countryList").innerHTML=Object.keys(D).sort(byName).map(c=>`<option value="${esc(cname(c))}">`).join("");
@@ -745,7 +773,7 @@ function start(data,backupSavedAt){
   $("#footCheck").textContent=lc?`${pd(lc.slice(0,10)).toLocaleDateString(LOC(),{weekday:"long",day:"numeric",month:"long",timeZone:"UTC"})} ${LANG==="fr"?"à":"at"} ${lc.slice(11,16)}`:"–";
   if(CORRECTIONS_URL){const a=$("#corrLink");a.href=CORRECTIONS_URL;a.target="_blank";a.rel="noopener"}
   if(backupSavedAt){const n=$("#notice");n.hidden=false;n.textContent=L[LANG].backup(fmtD(latest.slice(0,10),{day:"numeric",month:"long"}))}
-  renderStats();renderWeek();renderRecent();renderFilters();renderTiles();renderCal();renderFind();
+  renderWeek();renderRecent();renderEurope();renderFilters();renderTiles();renderCal();renderFind();
   const h=location.hash.slice(1);if(D[h])open(h);
 }
 function useBackup(err){
