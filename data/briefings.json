@@ -2583,8 +2583,8 @@
         "cause": "Pay, the 13th and 14th salaries, living costs, housing and public-sector hiring",
         "date": "2026-11-25",
         "deaths": null,
-        "extra": "Thousands rallied at Klafthmonos Square and the Propylaia in Athens and marched to parliament; rallies in more than 60 cities including Thessaloniki, Patras, Heraklion and Larissa. Metro, electric railway and tram ran only 09:00-18:00; ferries disrupted; flights affected at 15 regional airports. No incidents reported; no official or organisers' count.",
-        "off": null,
+        "extra": "About 15,000 demonstrated in Athens by the police count (Reuters); thousands more in other cities. Rallies at Klafthmonos Square and the Propylaia, march to parliament; rallies in more than 60 cities including Thessaloniki, Patras, Heraklion and Larissa. Metro, electric railway and tram ran only 09:00-18:00; ferries halted; flights affected at regional airports. No incidents reported; no organisers' count.",
+        "off": 15000,
         "org": "ADEDY, with hospital, teachers' and seafarers' unions, rail and metro staff, labour centres and private-sector federations",
         "orgc": null,
         "paris": null,
@@ -2592,6 +2592,10 @@
         "protInj": null,
         "reach": "national",
         "src": [
+          [
+            "Reuters, 25 Nov 2026 (Greek police figure)",
+            "https://www.reuters.com/world/greeks-strike-over-wages-public-services-2026-11-25/"
+          ],
           [
             "athens24.gr, 25 Nov 2026",
             "https://www.athens24.gr/news/apergia-adedy-oloklirythikan-oi-sygkentryseis-kai-i-poreia-pros-ti-voyli-stin-athina.html"
@@ -2607,7 +2611,7 @@
         ],
         "strike": true,
         "title": "24-hour nationwide public-sector strike with rallies in 60+ cities",
-        "warn": "Press sources only (no wire or public-broadcaster report of the day found); no official count found."
+        "warn": "Official count covers Athens only."
       }
     ],
     "groups": [
@@ -2696,7 +2700,7 @@
       "education"
     ],
     "tier": "watch",
-    "updatedAt": "2026-11-27T06:49:44+01:00"
+    "updatedAt": "2026-11-28T16:41:11+01:00"
   },
   "HR": {
     "checkedAt": "2026-11-27T06:49:44+01:00",
