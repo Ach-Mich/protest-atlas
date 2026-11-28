@@ -62,7 +62,7 @@ small.k{font-size:12.5px;color:var(--mute)}
 header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--sand) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid transparent;transition:border-color .2s}
 header.scrolled{border-bottom-color:var(--edge)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:20px;height:62px}
-.logo{font:900 22px/1 var(--display);text-transform:uppercase;letter-spacing:-.01em;text-decoration:none;display:inline-flex;align-items:center;gap:9px}
+.logo{font:700 22px/1 var(--display);text-transform:none;letter-spacing:-.01em;text-decoration:none;display:inline-flex;align-items:center;gap:9px}
 .logo .mark{width:15px;height:22px;flex:none}
 nav{display:flex;gap:24px;font-size:14px}
 nav a{text-decoration:none;color:var(--soft)}
@@ -74,7 +74,7 @@ nav a:hover{color:var(--ink)}
 .lang{font-size:14px;font-weight:700;padding:7px 10px;border:1px solid var(--line);background:var(--card)}
 .lang:hover{border-color:var(--ink)}
 .key em{font-style:normal}
-.datanote{display:block;margin-top:10px;font-size:14px;color:var(--mute)}
+.datanote{display:block;margin:-10px 0 18px;font-size:13px;color:var(--mute)}
 .hero .scope{color:#fff;font-weight:700;text-decoration:underline;text-decoration-color:var(--s3);text-decoration-thickness:3px;text-underline-offset:4px}
 .scope-note{display:block;margin-top:12px;padding-left:0;font-size:15px;line-height:1.5;color:#AEB7BF}
 .datanote:empty{display:none}
@@ -83,15 +83,15 @@ nav a:hover{color:var(--ink)}
 /* hero + indicators */
 html,body{overflow-x:clip}
 .hero{--night:#161B20;position:relative;margin:0 calc(50% - 50vw) 64px;background:var(--night);color:#fff;overflow:hidden}
-.htext{position:relative;z-index:1;width:min(100% - 56px,1184px);margin:0 auto;padding:78px 0 72px}
+.htext{position:relative;z-index:1;width:min(100% - 56px,1184px);margin:0 auto;padding:104px 0 96px}
 .htext p{margin-top:26px}
-.hphoto{position:absolute;top:0;bottom:0;right:0;width:min(64%,980px);margin:0;pointer-events:none}
+.hphoto{position:absolute;top:0;bottom:0;right:0;width:min(72%,1100px);margin:0;pointer-events:none}
 .hphoto img{display:block;width:100%;height:100%;object-fit:cover;object-position:left center}
-.hphoto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--night) 0,rgba(22,27,32,0) 32%),linear-gradient(0deg,rgba(22,27,32,.35),rgba(22,27,32,0) 40%)}
+.hphoto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--night) 0,rgba(22,27,32,0) 18%)}
 .hero h1{font:var(--h1w,900) var(--h1s,clamp(60px,9vw,128px))/.86 var(--display);letter-spacing:var(--h1t,-.01em);text-transform:var(--h1case,uppercase)}
 .hero h1 span{color:var(--hl,inherit)}
 .hero h1{color:#fff}
-.hero p{font-size:17px;line-height:1.55;color:#D7DCE0;max-width:39ch}
+.hero p{font-size:19px;line-height:1.45;color:#E4E8EB;max-width:32ch}
 .weekline{margin:-4px 0 18px;font-size:14.5px;color:var(--soft)}
 .weekline b{color:var(--ink)}
 .weekline button{text-decoration:underline;text-underline-offset:3px}
@@ -301,9 +301,9 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;font-size:13px;color
 @media (max-width:960px){
   .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .method{grid-template-columns:1fr}
-  .hphoto{width:100%;opacity:.75}
+  .hphoto{width:100%;opacity:1}
   .hphoto img{object-position:62% center}
-  .hphoto::after{background:linear-gradient(90deg,rgba(22,27,32,.85),rgba(22,27,32,.35)),linear-gradient(0deg,var(--night),rgba(22,27,32,0) 45%)}
+  .hphoto::after{background:linear-gradient(90deg,rgba(22,27,32,.62),rgba(22,27,32,.12))}
   .htext{padding:56px 0 48px}
 }
 @media (max-width:640px){
@@ -313,8 +313,8 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;font-size:13px;color
   nav.open{display:flex}
   nav a{padding:10px 0;font-size:17px;border-bottom:1px solid var(--line)}
   .menu{display:block}
-  #find{width:100px;min-width:0}
-  .logo{gap:7px}
+  #find{width:86px;min-width:0}
+  .logo{gap:7px;white-space:nowrap;font-size:19px}
   .bar{gap:12px}
   .grid{grid-template-columns:minmax(0,1fr)}
   .d-head,.d-hero,.d-sec{padding-left:16px;padding-right:16px}
@@ -343,16 +343,17 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;font-size:13px;color
   <section class="hero">
     <div class="htext">
     <h1 data-i18n-html="h1">Who's on<br>the <span>street</span></h1>
-    <p><span data-i18n-html="lede">Every morning we screen 38 European countries for <strong class="scope">national protests and strikes</strong>, and brief who is marching, why, how many, and what comes next.</span> <span class="scope-note" data-i18n="scopeNote">Only nationwide action counts: a large march in the capital, coordinated protests in several cities, or a national strike. Local disputes and small gatherings are left out.</span> <span class="datanote" data-i18n="dataNote"></span></p>
+    <p><span data-i18n-html="lede"><strong class="scope">National protests and strikes</strong> across 38 European countries, updated every morning.</span></p>
     </div>
     <figure class="hphoto">
-      <img src="images/street-dark.jpg?v=1" width="624" height="398" alt="Protesters seen from behind in a city street, one holding up a blank placard" fetchpriority="high">
+      <img src="images/street-dark.jpg?v=2" width="624" height="398" alt="Protesters seen from behind in a city street, one holding up a blank placard" fetchpriority="high">
     </figure>
   </section>
   <section class="recent" id="recent" aria-labelledby="recentTitle">
     <div class="bh"><h2 id="recentTitle">This week</h2>
       <div class="arrows" id="arrows"><button class="arr" data-scroll="-1" data-i18n-aria="arrPrev" aria-label="Previous">&larr;</button><button class="arr" data-scroll="1" data-i18n-aria="arrNext" aria-label="Next">&rarr;</button></div></div>
     <p class="weekline" id="weekline"><!--static:week-->National protest days in Portugal, Netherlands, Greece, Belgium. Largest crowd in the last 30 days: France, 1,600,000 people (Thursday 5 November).<!--/static:week--></p>
+    <p class="datanote" data-i18n="dataNote"></p>
     <div class="strip" id="recentStrip" tabindex="0" aria-label="Latest protest days"></div>
   </section>
 
@@ -399,7 +400,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;font-size:13px;color
 const L={
 en:{skip:"Skip to countries",navWeek:"This week",weekInCap:"National protest days in",weekNoneCap:"No national protest day reported in the last 7 days.",navMap:"Map",euTitle:"Across Europe",euWeek:"National protest this week",eu30:"In the last 30 days",euNone:"None in 30 days",weekTitle:r=>`This week · ${r}`,latestTitle:"Latest protest days",fStreet:"Demonstration",noCount:"No count yet",navCountries:"Countries",navWeeks:"Week by week",navMethod:"Method",navAbout:"About",rssFollow:"Follow by RSS",find:"Find a country",
   h1:"Who's on<br>the <span>street</span>",
-  lede:"Every morning we screen 38 European countries for <strong class=\"scope\">national protests and strikes</strong>, and brief who is marching, why, how many, and what comes next.",scopeNote:"Only nationwide action counts: a large march in the capital, coordinated protests in several cities, or a national strike. Local disputes and small gatherings are left out.",
+  lede:"<strong class=\"scope\">National protests and strikes</strong> across 38 European countries, updated every morning.",scopeNote:"Only nationwide action counts: a large march in the capital, coordinated protests in several cities, or a national strike. Local disputes and small gatherings are left out.",
   dataNote:"",
   k1:"Under 10k",k2:"10k–100k",k3:"100k–500k",k4:"500k+",k0:"Size not reported",kNext:"Announced date",
   howTitle:"How this works",
@@ -433,7 +434,7 @@ en:{skip:"Skip to countries",navWeek:"This week",weekInCap:"National protest day
   respV:{none:"No response yet",talks:"Talks offered",crisis:"Government crisis"}},
 fr:{skip:"Aller aux pays",navWeek:"Cette semaine",weekInCap:"Mobilisations nationales :",weekNoneCap:"Aucune mobilisation nationale signalée ces 7 derniers jours.",navMap:"Carte",euTitle:"Partout en Europe",euWeek:"Mobilisation nationale cette semaine",eu30:"Ces 30 derniers jours",euNone:"Aucune en 30 jours",weekTitle:r=>`Cette semaine · ${r}`,latestTitle:"Dernières mobilisations",fStreet:"Manifestation",noCount:"Pas encore de chiffre",navCountries:"Pays",navWeeks:"Semaine par semaine",navMethod:"Méthode",navAbout:"À propos",rssFollow:"Suivre par RSS",find:"Chercher un pays",
   h1:"Qui est dans<br>la <span>rue</span>",
-  lede:"Chaque matin, nous passons en revue 38 pays européens pour repérer les <strong class=\"scope\">manifestations et grèves nationales</strong> : qui manifeste, pourquoi, combien, et ce qui vient ensuite.",scopeNote:"Seules les mobilisations d'ampleur nationale comptent : une grande marche dans la capitale, des manifestations coordonnées dans plusieurs villes ou une grève nationale. Les conflits locaux et les petits rassemblements ne sont pas pris en compte.",
+  lede:"<strong class=\"scope\">Manifestations et grèves nationales</strong> dans 38 pays européens, mises à jour chaque matin.",scopeNote:"Seules les mobilisations d'ampleur nationale comptent : une grande marche dans la capitale, des manifestations coordonnées dans plusieurs villes ou une grève nationale. Les conflits locaux et les petits rassemblements ne sont pas pris en compte.",
   dataNote:"Les résumés, motifs et titres viennent de nos sources et restent en anglais pour l'instant.",
   k1:"Moins de 10 000",k2:"10 000 à 100 000",k3:"100 000 à 500 000",k4:"Plus de 500 000",k0:"Taille non communiquée",kNext:"Date annoncée",
   howTitle:"Comment ça marche",
