@@ -33,7 +33,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<meta name="theme-color" content="#FCFAF6">
+<meta name="theme-color" content="#FEFDFA">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://protestatlas.org/#website", "url": "https://protestatlas.org/", "name": "Protest Atlas", "alternateName": "protestatlas.org", "description": "Daily watch of national protests and strikes in 38 European countries.", "inLanguage": ["en", "fr"], "publisher": {"@id": "https://protestatlas.org/#org"}}, {"@type": "Organization", "@id": "https://protestatlas.org/#org", "name": "Protest Atlas", "url": "https://protestatlas.org/", "logo": {"@type": "ImageObject", "url": "https://protestatlas.org/icons/icon-512.png", "width": 512, "height": 512}, "description": "Independent, non-commercial project based in Belgium that follows protests and strikes across Europe."}, {"@type": "WebPage", "@id": "https://protestatlas.org/#page", "url": "https://protestatlas.org/", "name": "Protest Atlas: protests and strikes across Europe, checked daily", "description": "Protest Atlas follows national protests and strikes in 38 European countries every day: who is marching, why, how many people, and the next dates already announced.", "isPartOf": {"@id": "https://protestatlas.org/#website"}, "inLanguage": "en", "primaryImageOfPage": {"@type": "ImageObject", "url": "https://protestatlas.org/card.png"}}]}</script>
 <link rel="alternate" type="application/rss+xml" title="Protest Atlas" href="feed.xml">
 <link rel="preload" href="fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -41,7 +41,7 @@
 <style>
 :root{
   /* Bauhaus (default): warm off-white, black text, red / yellow / blue only where they carry meaning */
-  --sand:#FCFAF6; --card:#FFFDF8; --tint:#EFEBE2; --ink:#1F2A33; --soft:#3A4650; --mute:#5B6770; --line:#DDD7CB; --edge:#1F2A33;
+  --sand:#FEFDFA; --card:#FFFFFF; --tint:#EFEBE2; --ink:#1F2A33; --soft:#3A4650; --mute:#5B6770; --line:#DDD7CB; --edge:#1F2A33;
   --plum:#18695F; --plum-soft:#DCEFEC; --sage:#1F2A33; --sage-soft:#F6E0D2;
   --s0:#C9C4B8; --s1:#FBDCC8; --s2:#F7A072; --s3:#E85D24; --s4:#1F2A33; --clay-text:#B8461A;
   --font:Jost,"Futura",sans-serif; --display:Jost,"Futura",sans-serif; --stretch:100%; --szhi:#fff;
@@ -332,7 +332,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;font-size:13px;color
     <p><span data-i18n-html="lede">Every morning we screen 38 European countries for <strong class="scope">national protests and strikes</strong>, and brief who is marching, why, how many, and what comes next.</span> <span class="scope-note" data-i18n="scopeNote">Only nationwide action counts: a large march in the capital, coordinated protests in several cities, or a national strike. Local disputes and small gatherings are left out.</span> <span class="datanote" data-i18n="dataNote"></span></p>
     </div>
     <figure class="hphoto">
-      <img src="images/crowd-photo.jpg?v=2" srcset="images/crowd-photo-sm.jpg?v=2 900w, images/crowd-photo.jpg?v=2 1800w" sizes="(max-width:760px) 100vw, 60vw" width="1800" height="1188" alt="Protesters seen from behind, one holding up a blank placard, in front of an orange circle and a city building" fetchpriority="high">
+      <img src="images/crowd-photo.jpg?v=3" srcset="images/crowd-photo-sm.jpg?v=3 900w, images/crowd-photo.jpg?v=3 1800w" sizes="(max-width:760px) 100vw, 60vw" width="1800" height="1188" alt="Protesters seen from behind, one holding up a blank placard, in front of an orange circle and a city building" fetchpriority="high">
     </figure>
   </section>
   <section class="stats" id="stats" aria-label="Key figures"></section>
@@ -818,7 +818,7 @@ function apply(id){
 }
 if(q.has("styles")){
   const bar=document.createElement("div");bar.className="stylebar";bar.setAttribute("role","toolbar");bar.setAttribute("aria-label","Preview styles");
-  bar.innerHTML=Object.entries(STYLES).map(([id,st])=>{const v=id==="bauhaus"?["#FCFAF6","#E85D24","#18695F","#1F2A33"]:[st.v["--sand"],st.v["--s3"],st.v["--plum"],st.v["--sage"]];
+  bar.innerHTML=Object.entries(STYLES).map(([id,st])=>{const v=id==="bauhaus"?["#FEFDFA","#E85D24","#18695F","#1F2A33"]:[st.v["--sand"],st.v["--s3"],st.v["--plum"],st.v["--sage"]];
     return `<button data-s="${id}"><span class="sw">${v.map(c=>`<i style="background:${c}"></i>`).join("")}</span>${st.name}</button>`}).join("");
   bar.addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(b)apply(b.dataset.s)});
   document.body.appendChild(bar);
