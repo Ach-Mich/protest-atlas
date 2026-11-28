@@ -118,7 +118,7 @@ def shoot(html_text, out_png):
 DEMAND = {"policy": "Policy change", "programme": "Change of programme", "resignation": "Resignation"}
 RESP = {"none": "No response yet", "talks": "Talks offered", "crisis": "Government crisis"}
 PAGE_CSS = """*{box-sizing:border-box;margin:0;padding:0}
-body{background:#FFFEFC;color:#1F2A33;font:400 17px/1.6 Jost,Futura,"Avenir Next",sans-serif}
+body{background:#FFFFFF;color:#1F2A33;font:400 17px/1.6 Jost,Futura,"Avenir Next",sans-serif}
 a{color:inherit;text-underline-offset:3px}
 .wrap{max-width:780px;margin:0 auto;padding:0 20px}
 header{border-bottom:1px solid #DDD7CB}header .wrap{display:flex;justify-content:space-between;align-items:center;height:60px;max-width:1240px}
