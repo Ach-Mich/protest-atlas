@@ -4,8 +4,8 @@
   "description": "National protests and strikes across 38 European countries, checked every day.",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#FFFEFC",
-  "theme_color": "#FFFEFC",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
   "icons": [
     { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
