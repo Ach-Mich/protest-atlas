@@ -75,23 +75,24 @@ nav a:hover{color:var(--ink)}
 .lang:hover{border-color:var(--ink)}
 .key em{font-style:normal}
 .datanote{display:block;margin:-10px 0 18px;font-size:13px;color:var(--mute)}
-.hero .scope{color:#fff;font-weight:700;text-decoration:underline;text-decoration-color:var(--s3);text-decoration-thickness:3px;text-underline-offset:4px}
+.hero .scope{color:#fff;font-weight:700;text-decoration:none}
 .scope-note{display:block;margin-top:12px;padding-left:0;font-size:15px;line-height:1.5;color:#AEB7BF}
 .datanote:empty{display:none}
 .menu{display:none;font-size:14px;font-weight:600;padding:7px 10px;border:1px solid var(--ink)}
 
 /* hero + indicators */
 html,body{overflow-x:clip}
-.hero{--night:#161B20;position:relative;margin:0 calc(50% - 50vw) 64px;background:var(--night);color:#fff;overflow:hidden}
+.hero{--night:#161B20;position:relative;margin:0 calc(50% - 50vw) 64px;background:var(--night);color:#fff;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:-40px;z-index:-2;background:url(images/street-dark.jpg?v=3) 70% 40%/cover;filter:blur(26px) brightness(1.25)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(22,27,32,.32),rgba(22,27,32,.08) 50%,rgba(22,27,32,0))}
 .htext{position:relative;z-index:1;width:min(100% - 56px,1184px);margin:0 auto;padding:104px 0 96px}
 .htext p{margin-top:26px}
-.hphoto{position:absolute;top:0;bottom:0;right:0;width:min(72%,1100px);margin:0;pointer-events:none}
+.hphoto{position:absolute;top:0;bottom:0;right:0;z-index:-1;width:min(72%,1100px);margin:0;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 26%);mask-image:linear-gradient(90deg,transparent,#000 26%)}
 .hphoto img{display:block;width:100%;height:100%;object-fit:cover;object-position:left center}
-.hphoto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--night) 0,rgba(22,27,32,0) 18%)}
 .hero h1{font:var(--h1w,900) var(--h1s,clamp(60px,9vw,128px))/.86 var(--display);letter-spacing:var(--h1t,-.01em);text-transform:var(--h1case,uppercase)}
 .hero h1 span{color:var(--hl,inherit)}
-.hero h1{color:#fff}
-.hero p{font-size:19px;line-height:1.45;color:#E4E8EB;max-width:32ch}
+.hero h1{color:#fff;text-transform:none;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.hero p{font-size:19px;line-height:1.45;color:#F1F3F5;max-width:32ch;text-shadow:0 1px 12px rgba(0,0,0,.45)}
 .weekline{margin:-4px 0 18px;font-size:14.5px;color:var(--soft)}
 .weekline b{color:var(--ink)}
 .weekline button{text-decoration:underline;text-underline-offset:3px}
@@ -301,9 +302,9 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;font-size:13px;color
 @media (max-width:960px){
   .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .method{grid-template-columns:1fr}
-  .hphoto{width:100%;opacity:1}
+  .hphoto{width:100%;-webkit-mask-image:none;mask-image:none}
   .hphoto img{object-position:62% center}
-  .hphoto::after{background:linear-gradient(90deg,rgba(22,27,32,.62),rgba(22,27,32,.12))}
+  .hero::after{background:linear-gradient(90deg,rgba(22,27,32,.5),rgba(22,27,32,.15))}
   .htext{padding:56px 0 48px}
 }
 @media (max-width:640px){
@@ -346,7 +347,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;font-size:13px;color
     <p><span data-i18n-html="lede"><strong class="scope">National protests and strikes</strong> across 38 European countries, updated every morning.</span></p>
     </div>
     <figure class="hphoto">
-      <img src="images/street-dark.jpg?v=2" width="624" height="398" alt="Protesters seen from behind in a city street, one holding up a blank placard" fetchpriority="high">
+      <img src="images/street-dark.jpg?v=3" width="624" height="398" alt="Protesters seen from behind in a city street, one holding up a blank placard" fetchpriority="high">
     </figure>
   </section>
   <section class="recent" id="recent" aria-labelledby="recentTitle">
