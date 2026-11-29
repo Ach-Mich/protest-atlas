@@ -213,7 +213,7 @@ def share_page(code, x, site, lang="en"):
                  demand="Revendication", response="Réponse", gov="Gouvernement", police="Maintien de l'ordre", heavy="Dur",
                  off="officiel", org="organisateurs", arr="interpellations", noturn="Participation non communiquée", nomarch="Pas de manifestation signalée", fstrike="Grève", fboth="Grève et manifestation", onstrike="en grève", src="Sources :",
                  cta=f"Voir {name} sur l'atlas", all="Tous les pays", other="English", foot="Protest Atlas est un projet indépendant.",
-                 about="À propos", corr="Signaler une erreur", note="Les résumés et titres viennent de nos sources et restent en anglais pour l'instant.")
+                 about="À propos", corr="Formulaire de contact", note="Les résumés et titres viennent de nos sources et restent en anglais pour l'instant.")
     else:
         title = f"Protests {where}: who is marching and why | Protest Atlas"
         desc = description(x)
@@ -223,7 +223,7 @@ def share_page(code, x, site, lang="en"):
                  demand="Demand", response="Response", gov="Government", police="Policing", heavy="Heavy",
                  off="official", org="organisers", arr="arrests", noturn="Turnout not reported", nomarch="No march reported", fstrike="Strike", fboth="Strike and march", onstrike="on strike", src="Sources:",
                  cta=f"See {x['country']} on the live atlas", all="All countries", other="Français", foot="Protest Atlas is an independent project.",
-                 about="About", corr="Send a correction", note="")
+                 about="About", corr="Contact form", note="")
     src = lambda s_: ('<p class="srcs">' + T["src"] + " " + ", ".join(f'<a href="{E(u)}" rel="noopener">{E(t)}</a>' for t, u in s_) + "</p>") if s_ else ""
     body = []
     if x.get("checkedAt"):
@@ -309,7 +309,7 @@ header nav{{display:flex;gap:18px;font-size:15px}}</style>
 <main class="wrap"><h1><small>{E(kicker)}</small>{E(name)}</h1>
 {chr(10).join(body)}
 </main>
-<footer><div class="wrap">{T['foot']} <a href="{root}about.html{'?lang=fr' if fr else ''}">{T['about']}</a> · <a href="{root}about.html{'?lang=fr' if fr else ''}#corrections{'-fr' if fr else ''}">{T['corr']}</a></div></footer>
+<footer><div class="wrap">{T['foot']} <a href="{root}about.html{'?lang=fr' if fr else ''}">{T['about']}</a> · <a href="{root}contact.html?{'lang=fr&amp;' if fr else ''}c={code}">{T['corr']}</a></div></footer>
 </body></html>
 """
 
@@ -451,7 +451,7 @@ def main():
         today = datetime.now(timezone.utc).date().isoformat()
         latest = max((x.get("checkedAt") or "")[:10] for x in data.values()) or today
         rows = []
-        for path in ("/", "/about.html", "/rss.html"):          # main pages, each with its French version
+        for path in ("/", "/about.html", "/rss.html", "/contact.html"):          # main pages, each with its French version
             en, fr = f"{base}{path}", f"{base}{path}?lang=fr"
             alt = (f'<xhtml:link rel="alternate" hreflang="en" href="{E(en)}"/>'
                    f'<xhtml:link rel="alternate" hreflang="fr" href="{E(fr)}"/>'
