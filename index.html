@@ -388,7 +388,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;font-size:13px;color
 
   <footer>
     <p><span data-i18n-html="footIntro"><b>Protest Atlas</b> is an independent project.</span> <span data-i18n="footChecked">Data last checked</span> <span id="footCheck">–</span>. <span data-i18n="footSources">Sources are linked in each country briefing.</span></p>
-    <p class="flinks"><a href="about.html" data-i18n="navAbout">About</a><a href="#method" data-i18n="howTitle">How this works</a><a href="about.html#corrections" id="corrLink" data-i18n="corr">Send a correction</a><a href="rss.html" data-i18n="rssFollow">Follow by RSS</a><a href="map.html" data-i18n="mapView">Map view</a></p>
+    <p class="flinks"><a href="about.html" data-i18n="navAbout">About</a><a href="#method" data-i18n="howTitle">How this works</a><a href="contact.html" id="corrLink" data-i18n="corr">Contact form</a><a href="rss.html" data-i18n="rssFollow">Follow by RSS</a><a href="map.html" data-i18n="mapView">Map view</a></p>
   </footer>
 </main>
 <div class="tip" id="tip" role="tooltip"></div>
@@ -407,7 +407,7 @@ en:{skip:"Skip to countries",navWeek:"This week",weekInCap:"National protest day
   howTitle:"How this works",
   howText:"Every morning we check news agencies, public broadcasters and official statements in 38 countries. A country goes on watch once a national protest or strike is reported. Turnout is always given twice, the official count and the organisers' count, with every source linked. Many protest days have no published figure at all, especially strikes and smaller marches: then the page says \"Turnout not reported\" rather than guess. \"Very active\" and pressure on government are our own readings, built with fixed rules, not official measures.",
   footIntro:"<b>Protest Atlas</b> is an independent project.",footChecked:"Data last checked",footSources:"Sources are linked in each country briefing.",
-  corr:"Send a correction",mapView:"Map view",langOther:"FR",langOtherName:"Français",
+  corr:"Contact form",mapView:"Map view",langOther:"FR",langOtherName:"Français",
   organisers:"organisers",official:"official",
   peak:(c,d,w,off)=>`Largest crowd in 30 days · ${c}, ${d} (${w}${off?"; "+off+" official":""})`,peakNone:"Largest crowd in 30 days",
   arrests:n=>`Arrests reported over ${n} protest days`,dates:"Dates already announced",resign:"Movements calling for a resignation",
@@ -441,7 +441,7 @@ fr:{skip:"Aller aux pays",navWeek:"Cette semaine",weekInCap:"Mobilisations natio
   howTitle:"Comment ça marche",
   howText:"Chaque matin, nous consultons les agences de presse, les médias publics et les communiqués officiels de 38 pays. Un pays passe sous surveillance dès qu'une manifestation ou une grève nationale est signalée. La participation est toujours donnée deux fois, le chiffre officiel et celui des organisateurs, avec chaque source en lien. Beaucoup de journées n'ont aucun chiffre publié, surtout les grèves et les petites marches : la page indique alors « Participation non communiquée » plutôt que de deviner. « Très actif » et la pression sur le gouvernement sont nos propres lectures, établies selon des règles fixes, pas des mesures officielles.",
   footIntro:"<b>Protest Atlas</b> est un projet indépendant.",footChecked:"Données vérifiées le",footSources:"Les sources sont en lien dans chaque fiche pays.",
-  corr:"Signaler une erreur",mapView:"Vue carte",langOther:"EN",langOtherName:"English",
+  corr:"Formulaire de contact",mapView:"Vue carte",langOther:"EN",langOtherName:"English",
   organisers:"organisateurs",official:"chiffre officiel",
   peak:(c,d,w,off)=>`Plus grande foule en 30 jours · ${c}, ${d} (${w}${off?" ; "+off+" selon les autorités":""})`,peakNone:"Plus grande foule en 30 jours",
   arrests:n=>`Interpellations signalées sur ${n} jours de mobilisation`,dates:"Dates déjà annoncées",resign:"Mouvements qui réclament une démission",
@@ -492,7 +492,7 @@ function applyStatic(){
   const b=document.getElementById("langBtn");b.textContent=T("langOther");b.lang=LANG==="fr"?"en":"fr";b.title=T("langOtherName");b.setAttribute("aria-label",T("langOtherName"));
 }
 // Paste your corrections form link here (Google Form, Tally…). While empty, "Send a correction" goes to the About page.
-const CORRECTIONS_URL="https://docs.google.com/forms/d/e/1FAIpQLSfSF5ZE8HHTLQw7INba5bbociTVHNosyReizALYrBKqi1ztWg/viewform";
+const CORRECTIONS_URL="contact.html";
 // Privacy-friendly visit counts (GoatCounter: no cookies, no personal data). Off while empty.
 // To turn on: create a free site at goatcounter.com, then paste e.g. "https://yourcode.goatcounter.com/count".
 const ANALYTICS_URL="https://protestatlas.goatcounter.com/count";
@@ -773,7 +773,7 @@ function start(data,backupSavedAt){
   $("#asof").textContent="Data from "+fmtD(latest.slice(0,10),{day:"numeric",month:"long"});
   const lc=Object.values(D).map(x=>x.checkedAt||"").sort().pop();
   $("#footCheck").textContent=lc?`${pd(lc.slice(0,10)).toLocaleDateString(LOC(),{weekday:"long",day:"numeric",month:"long",timeZone:"UTC"})} ${LANG==="fr"?"à":"at"} ${lc.slice(11,16)}`:"–";
-  if(CORRECTIONS_URL){const a=$("#corrLink");a.href=CORRECTIONS_URL;a.target="_blank";a.rel="noopener"}
+  if(CORRECTIONS_URL){const a=$("#corrLink");a.href=CORRECTIONS_URL+(LANG==="fr"?"?lang=fr":"")}
   if(backupSavedAt){const n=$("#notice");n.hidden=false;n.textContent=L[LANG].backup(fmtD(latest.slice(0,10),{day:"numeric",month:"long"}))}
   renderWeek();renderRecent();renderEurope();renderFilters();renderTiles();renderCal();renderFind();
   const h=location.hash.slice(1);if(D[h])open(h);

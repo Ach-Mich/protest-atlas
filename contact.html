@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact form | Protest Atlas</title>
+<meta name="description" content="Write to Protest Atlas: report a mistake or a missing protest, send a source, or ask a question.">
+<link rel="canonical" href="https://protestatlas.org/contact.html">
+<link rel="alternate" hreflang="en" href="https://protestatlas.org/contact.html">
+<link rel="alternate" hreflang="fr" href="https://protestatlas.org/contact.html?lang=fr">
+<link rel="alternate" hreflang="x-default" href="https://protestatlas.org/contact.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Protest Atlas">
+<meta property="og:url" content="https://protestatlas.org/contact.html">
+<meta property="og:title" content="Contact Protest Atlas">
+<meta property="og:description" content="Report a mistake or a missing protest, send a source, or ask a question.">
+<meta property="og:image" content="https://protestatlas.org/card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Protest Atlas: who's on the street in Europe">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Contact Protest Atlas">
+<meta name="twitter:description" content="Report a mistake or a missing protest, send a source, or ask a question.">
+<meta name="twitter:image" content="https://protestatlas.org/card.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/icons/icon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/icons/icon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/icons/icon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/icons/icon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preload" href="fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{--sand:#FFFFFF;--card:#FFFFFF;--ink:#1F2A33;--soft:#3A4650;--mute:#5B6770;--line:#DDD7CB;--blue:#E85D24;--teal:#18695F;--font:Jost,"Futura",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--sand);color:var(--ink);font:400 17px/1.65 var(--font);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line)}
+.bar{max-width:1240px;margin:0 auto;padding:0 24px;height:62px;display:flex;align-items:center;justify-content:space-between}
+.logo{font:900 20px/1 var(--font);text-transform:uppercase;text-decoration:none;display:inline-flex;align-items:center;gap:9px}
+.logo .mark{width:15px;height:22px;flex:none}
+.bar a.back{font-size:15px;color:var(--soft)}
+.htools{display:flex;gap:14px;align-items:center}
+.lang{font:inherit;font-size:14px;font-weight:700;padding:6px 10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.lang:hover{border-color:var(--ink)}
+h1{font:700 clamp(44px,7vw,76px)/1 var(--font);letter-spacing:-.03em;text-transform:lowercase;margin:48px 0 18px}
+h1 span{color:var(--blue)}
+.intro{font-size:21px;line-height:1.5;color:var(--soft);margin-bottom:40px}
+h2{font:700 24px/1.2 var(--font);text-transform:uppercase;border-top:3px solid var(--ink);padding-top:12px;margin:44px 0 12px}
+p{margin-bottom:14px;color:var(--soft)}
+dl{display:grid;grid-template-columns:170px 1fr;gap:10px 20px;margin-bottom:14px}
+dt{font-weight:700}
+dd{color:var(--soft)}
+ul{margin:0 0 14px 20px;color:var(--soft)}
+li{margin-bottom:6px}
+.cta{display:inline-block;margin-top:4px;font-weight:700;border-bottom:3px solid var(--ink);text-decoration:none;padding-bottom:1px}
+footer{border-top:1px solid var(--line);margin-top:60px;padding:20px 0 40px;font-size:14px;color:var(--mute)}
+@media (max-width:600px){dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:10px}}
+
+.intro{margin-bottom:28px}
+form{display:grid;gap:22px;margin:0 0 10px}
+.f label{display:block;font-weight:700;margin-bottom:6px}
+.f small{display:block;color:var(--mute);font-size:14px;margin:-4px 0 8px}
+.f small.opt{display:inline;margin:0 0 0 6px;font-weight:400}
+input,select,textarea{width:100%;font:inherit;font-size:17px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:0;padding:11px 13px;-webkit-appearance:none;appearance:none}
+select{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:40px}
+textarea{min-height:150px;resize:vertical;line-height:1.5}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.send{justify-self:start;font:700 17px/1 var(--font);color:#fff;background:var(--blue);border:0;padding:15px 26px;cursor:pointer}
+.send:hover{background:#C94B17}
+.send:disabled{opacity:.6;cursor:default}
+.privacy-note{font-size:14px;color:var(--mute)}
+.msg{border-left:4px solid var(--blue);background:#FFF5EF;padding:18px 20px;margin:0 0 20px}
+.msg h2{border:0;padding:0;margin:0 0 6px;font-size:22px;text-transform:none}
+.msg p{margin:0}
+.err{border-left-color:var(--ink);background:#F4F4F2}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><div class="bar"><a class="logo" href="index.html"><svg class="mark" viewBox="22 14 48 72" aria-hidden="true"><rect x="22" y="14" width="22" height="72" fill="#1F2A33"/><path d="M44 14a26 26 0 0 1 0 52z" fill="#E85D24"/></svg>Protest Atlas</a><span class="htools"><a class="back" href="index.html" data-en="Back to the watch" data-fr="Retour au suivi">Back to the watch</a><button class="lang" id="langBtn" lang="fr">FR</button></span></div></header>
+<main class="wrap">
+  <h1 data-en="contact <span>form</span>" data-fr="formulaire de <span>contact</span>">contact <span>form</span></h1>
+  <p class="intro" data-en="Spotted a mistake, a missing protest or a figure that has changed? Have a question about the site? Write to us here." data-fr="Une erreur, une mobilisation oubliée, un chiffre qui a changé ? Une question sur le site ? Écrivez-nous ici.">Spotted a mistake, a missing protest or a figure that has changed? Have a question about the site? Write to us here.</p>
+
+  <div class="msg" id="done" role="status" tabindex="-1" hidden>
+    <h2 data-en="Thank you, your message has been sent." data-fr="Merci, votre message a bien été envoyé.">Thank you, your message has been sent.</h2>
+    <p data-en="We read every message. Corrections are checked and made in the next update." data-fr="Nous lisons chaque message. Les corrections sont vérifiées et intégrées à la prochaine mise à jour.">We read every message. Corrections are checked and made in the next update.</p>
+  </div>
+  <div class="msg err" id="fail" role="alert" hidden>
+    <p data-en="Your message could not be sent. Please check your connection and try again." data-fr="Votre message n'a pas pu être envoyé. Vérifiez votre connexion et réessayez.">Your message could not be sent. Please check your connection and try again.</p>
+  </div>
+
+  <form id="form" novalidate>
+    <div class="f">
+      <label for="country" data-en="What is it about?" data-fr="De quoi s'agit-il ?">What is it about?</label>
+      <select id="country" name="entry.2074513468" required>
+          <option value="General (not about one country)" data-en="General question" data-fr="Question générale">General question</option>
+          <option value="Albania" data-c="AL" data-en="Albania" data-fr="Albanie">Albania</option>
+          <option value="Austria" data-c="AT" data-en="Austria" data-fr="Autriche">Austria</option>
+          <option value="Belgium" data-c="BE" data-en="Belgium" data-fr="Belgique">Belgium</option>
+          <option value="Bosnia &amp; Herzegovina" data-c="BA" data-en="Bosnia &amp; Herzegovina" data-fr="Bosnie-Herzégovine">Bosnia &amp; Herzegovina</option>
+          <option value="Bulgaria" data-c="BG" data-en="Bulgaria" data-fr="Bulgarie">Bulgaria</option>
+          <option value="Croatia" data-c="HR" data-en="Croatia" data-fr="Croatie">Croatia</option>
+          <option value="Cyprus" data-c="CY" data-en="Cyprus" data-fr="Chypre">Cyprus</option>
+          <option value="Czechia" data-c="CZ" data-en="Czechia" data-fr="Tchéquie">Czechia</option>
+          <option value="Denmark" data-c="DK" data-en="Denmark" data-fr="Danemark">Denmark</option>
+          <option value="Estonia" data-c="EE" data-en="Estonia" data-fr="Estonie">Estonia</option>
+          <option value="Finland" data-c="FI" data-en="Finland" data-fr="Finlande">Finland</option>
+          <option value="France" data-c="FR" data-en="France" data-fr="France">France</option>
+          <option value="Germany" data-c="DE" data-en="Germany" data-fr="Allemagne">Germany</option>
+          <option value="Greece" data-c="GR" data-en="Greece" data-fr="Grèce">Greece</option>
+          <option value="Hungary" data-c="HU" data-en="Hungary" data-fr="Hongrie">Hungary</option>
+          <option value="Iceland" data-c="IS" data-en="Iceland" data-fr="Islande">Iceland</option>
+          <option value="Ireland" data-c="IE" data-en="Ireland" data-fr="Irlande">Ireland</option>
+          <option value="Italy" data-c="IT" data-en="Italy" data-fr="Italie">Italy</option>
+          <option value="Kosovo" data-c="XK" data-en="Kosovo" data-fr="Kosovo">Kosovo</option>
+          <option value="Latvia" data-c="LV" data-en="Latvia" data-fr="Lettonie">Latvia</option>
+          <option value="Lithuania" data-c="LT" data-en="Lithuania" data-fr="Lituanie">Lithuania</option>
+          <option value="Moldova" data-c="MD" data-en="Moldova" data-fr="Moldavie">Moldova</option>
+          <option value="Montenegro" data-c="ME" data-en="Montenegro" data-fr="Monténégro">Montenegro</option>
+          <option value="Netherlands" data-c="NL" data-en="Netherlands" data-fr="Pays-Bas">Netherlands</option>
+          <option value="North Macedonia" data-c="MK" data-en="North Macedonia" data-fr="Macédoine du Nord">North Macedonia</option>
+          <option value="Norway" data-c="NO" data-en="Norway" data-fr="Norvège">Norway</option>
+          <option value="Poland" data-c="PL" data-en="Poland" data-fr="Pologne">Poland</option>
+          <option value="Portugal" data-c="PT" data-en="Portugal" data-fr="Portugal">Portugal</option>
+          <option value="Romania" data-c="RO" data-en="Romania" data-fr="Roumanie">Romania</option>
+          <option value="Serbia" data-c="RS" data-en="Serbia" data-fr="Serbie">Serbia</option>
+          <option value="Slovakia" data-c="SK" data-en="Slovakia" data-fr="Slovaquie">Slovakia</option>
+          <option value="Slovenia" data-c="SI" data-en="Slovenia" data-fr="Slovénie">Slovenia</option>
+          <option value="Spain" data-c="ES" data-en="Spain" data-fr="Espagne">Spain</option>
+          <option value="Sweden" data-c="SE" data-en="Sweden" data-fr="Suède">Sweden</option>
+          <option value="Switzerland" data-c="CH" data-en="Switzerland" data-fr="Suisse">Switzerland</option>
+          <option value="Türkiye" data-c="TR" data-en="Türkiye" data-fr="Turquie">Türkiye</option>
+          <option value="Ukraine" data-c="UA" data-en="Ukraine" data-fr="Ukraine">Ukraine</option>
+          <option value="United Kingdom" data-c="GB" data-en="United Kingdom" data-fr="Royaume-Uni">United Kingdom</option>
+      </select>
+    </div>
+    <div class="f">
+      <label for="message" data-en="Your message" data-fr="Votre message">Your message</label>
+      <small id="messageHint" data-en="What is wrong, out of date or missing, or your question." data-fr="Ce qui est faux, dépassé ou manquant, ou votre question.">What is wrong, out of date or missing, or your question.</small>
+      <textarea id="message" name="entry.291842288" required aria-describedby="messageHint"></textarea>
+    </div>
+    <div class="f">
+      <label for="fix"><span data-en="What should it say instead?" data-fr="Que faudrait-il indiquer à la place ?">What should it say instead?</span><small class="opt" data-en="optional" data-fr="facultatif">optional</small></label>
+      <textarea id="fix" name="entry.1463957416" style="min-height:90px"></textarea>
+    </div>
+    <div class="f">
+      <label for="source"><span data-en="Source link" data-fr="Lien vers une source">Source link</span><small class="opt" data-en="optional" data-fr="facultatif">optional</small></label>
+      <input id="source" name="entry.964366946" type="url" inputmode="url" placeholder="https://">
+    </div>
+    <div class="f">
+      <label for="email"><span data-en="Your email, if you would like a reply" data-fr="Votre e-mail, si vous souhaitez une réponse">Your email, if you would like a reply</span><small class="opt" data-en="optional" data-fr="facultatif">optional</small></label>
+      <input id="email" name="entry.785444239" type="email" autocomplete="email">
+    </div>
+    <div class="hp" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+    <button class="send" id="send" type="submit" data-en="Send" data-fr="Envoyer">Send</button>
+    <p class="privacy-note" data-en="Your message is stored in a private Google Sheet that only the editor can read. Your email is used only to reply to you." data-fr="Votre message est conservé dans une feuille Google privée que seul l'éditeur peut lire. Votre e-mail sert uniquement à vous répondre.">Your message is stored in a private Google Sheet that only the editor can read. Your email is used only to reply to you.</p>
+  </form>
+</main>
+<footer><div class="wrap"><span data-en="Protest Atlas is an independent project." data-fr="Protest Atlas est un projet indépendant.">Protest Atlas is an independent project.</span> <a href="about.html" data-en="About" data-fr="À propos">About</a> · <a href="index.html" data-en="Back to the watch" data-fr="Retour au suivi">Back to the watch</a></div></footer>
+<script>
+// Answers go to the existing Google Form (responses sheet + email alerts stay as they are).
+// If a question is added, removed or renamed in that form, update the entry.NNN names above:
+// open the form, run JSON.stringify(FB_PUBLIC_LOAD_DATA_[1][1].map(q=>[q[1],q[4][0][0]])) in the console.
+const FORM_POST="https://docs.google.com/forms/d/e/1FAIpQLSfSF5ZE8HHTLQw7INba5bbociTVHNosyReizALYrBKqi1ztWg/formResponse";
+const ANALYTICS_URL="https://protestatlas.goatcounter.com/count";
+if(ANALYTICS_URL){const g=document.createElement("script");g.async=true;g.src="https://gc.zgo.at/count.js";g.dataset.goatcounter=ANALYTICS_URL;document.head.appendChild(g)}
+const $=s=>document.querySelector(s);
+const TXT={en:{req:"Please write your message.",mail:"This email address does not look right.",url:"Please paste a full link, starting with https://",sending:"Sending…",title:"Contact form | Protest Atlas",desc:"Write to Protest Atlas: report a mistake or a missing protest, send a source, or ask a question."},
+           fr:{req:"Merci d'écrire votre message.",mail:"Cette adresse e-mail ne semble pas correcte.",url:"Collez un lien complet, commençant par https://",sending:"Envoi…",title:"Formulaire de contact | Protest Atlas",desc:"Écrire à Protest Atlas : signaler une erreur ou une mobilisation oubliée, envoyer une source ou poser une question."}};
+// Same language choice as the other pages (?lang=, then saved choice, then English).
+function pickLang(){const q=new URLSearchParams(location.search).get("lang");if(q==="fr"||q==="en")return q;
+  try{const s=localStorage.getItem("pa-lang");if(s==="fr"||s==="en")return s}catch(e){}
+  return "en"}
+function setLang(l,save){
+  document.documentElement.lang=l;document.title=TXT[l].title;$('meta[name="description"]').content=TXT[l].desc;
+  $('link[rel="canonical"]').href="https://protestatlas.org/contact.html"+(new URLSearchParams(location.search).get("lang")==="fr"?"?lang=fr":"");
+  document.querySelectorAll("[data-en]").forEach(el=>{if(el.tagName==="OPTION")el.textContent=el.dataset[l];else el.innerHTML=el.dataset[l]});
+  const b=document.getElementById("langBtn");if(b){b.textContent=l==="fr"?"EN":"FR";b.lang=l==="fr"?"en":"fr"}
+  if(save){try{localStorage.setItem("pa-lang",l)}catch(e){}}
+}
+let LANG=pickLang();setLang(LANG,false);
+document.getElementById("langBtn")?.addEventListener("click",()=>{LANG=LANG==="fr"?"en":"fr";setLang(LANG,true)});
+// ?c=FR picks that country (links from the country pages)
+const pre=(new URLSearchParams(location.search).get("c")||"").toUpperCase();
+if(pre){const o=document.querySelector(`#country option[data-c="${pre}"]`);if(o)o.selected=true}
+function check(){
+  const m=$("#message"),e=$("#email"),s=$("#source");
+  [m,e,s].forEach(x=>x.setCustomValidity(""));
+  if(!m.value.trim())m.setCustomValidity(TXT[LANG].req);
+  else if(e.value&&!e.checkValidity())e.setCustomValidity(TXT[LANG].mail);
+  else if(s.value&&!/^https?:\/\/\S+\.\S+/.test(s.value.trim()))s.setCustomValidity(TXT[LANG].url);
+  for(const x of [m,e,s])if(!x.checkValidity()){x.reportValidity();x.focus();return false}
+  return true;
+}
+$("#form").addEventListener("submit",async ev=>{
+  ev.preventDefault();$("#fail").hidden=true;
+  if(!check())return;
+  const btn=$("#send");btn.disabled=true;btn.textContent=TXT[LANG].sending;
+  const done=()=>{$("#form").hidden=true;$("#done").hidden=false;$("#done").focus();scrollTo({top:0})};
+  if($("#website").value)return done();          // filled only by spam robots
+  const body=new URLSearchParams();
+  for(const el of $("#form").elements)if(el.name&&el.name.startsWith("entry."))body.append(el.name,el.value.trim());
+  try{await fetch(FORM_POST,{method:"POST",mode:"no-cors",body});done()}
+  catch(_){$("#fail").hidden=false;btn.disabled=false;btn.textContent=$("#send").dataset[LANG]}
+});
+</script>
+</body>
+</html>
