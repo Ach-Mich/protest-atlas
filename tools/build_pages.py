@@ -21,6 +21,7 @@ import argparse
 import html
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -46,6 +47,7 @@ THEMES = {"cost": "Cost of living", "wages": "Wages & jobs", "housing": "Housing
           "governance": "Corruption & governance", "war": "War, conscription & foreign policy",
           "media": "Media freedom", "rights": "Rights & equality"}
 E = html.escape
+SAFE = lambda u: u.strip() if isinstance(u, str) and re.match(r"https?://", u.strip(), re.I) else "#"   # only web links
 
 
 def long_date(iso):
@@ -142,7 +144,7 @@ footer{border-top:1px solid #DDD7CB;margin-top:50px;padding:18px 0 40px;font-siz
 def src_line(src):
     if not src:
         return ""
-    return '<p class="srcs">Sources: ' + ", ".join(f'<a href="{E(u)}" rel="noopener">{E(t)}</a>' for t, u in src) + "</p>"
+    return '<p class="srcs">Sources: ' + ", ".join(f'<a href="{E(SAFE(u))}" rel="noopener">{E(t)}</a>' for t, u in src) + "</p>"
 
 
 # French names and the right preposition ("en France", "au Portugal", "aux Pays-Bas", "à Chypre")
@@ -224,7 +226,7 @@ def share_page(code, x, site, lang="en"):
                  off="official", org="organisers", arr="arrests", noturn="Turnout not reported", nomarch="No march reported", fstrike="Strike", fboth="Strike and march", onstrike="on strike", src="Sources:",
                  cta=f"See {x['country']} on the live atlas", all="All countries", other="Français", foot="Protest Atlas is an independent project.",
                  about="About", corr="Contact form", note="")
-    src = lambda s_: ('<p class="srcs">' + T["src"] + " " + ", ".join(f'<a href="{E(u)}" rel="noopener">{E(t)}</a>' for t, u in s_) + "</p>") if s_ else ""
+    src = lambda s_: ('<p class="srcs">' + T["src"] + " " + ", ".join(f'<a href="{E(SAFE(u))}" rel="noopener">{E(t)}</a>' for t, u in s_) + "</p>") if s_ else ""
     body = []
     if x.get("checkedAt"):
         body.append(f'<p class="checked">{E(T["checked"].format(d=D(x["checkedAt"]), h=x["checkedAt"][11:16]))}</p>')

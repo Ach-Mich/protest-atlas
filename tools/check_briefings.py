@@ -60,6 +60,18 @@ def is_date(s):
         return False
 
 
+def walk(o, path=""):
+    """Every string in a document, with where it sits (e.g. events[0].src[1][1])."""
+    if isinstance(o, str):
+        yield path, o
+    elif isinstance(o, dict):
+        for k, v in o.items():
+            yield from walk(v, f"{path}.{k}" if path else k)
+    elif isinstance(o, list):
+        for i, v in enumerate(o):
+            yield from walk(v, f"{path}[{i}]")
+
+
 def check(data):
     errors, warnings = [], []
     for code, x in sorted(data.items()):
@@ -67,6 +79,13 @@ def check(data):
         where = f"{code} {name}"
         err = lambda m: errors.append(f"{where}: {m}")
         warn = lambda m: warnings.append(f"{where}: {m}")
+
+        # Safety: briefings come from web research, so nothing in them may turn into code on the site.
+        for path, s in walk(x):
+            if "<" in s or ">" in s:
+                err(f"{path} contains < or > (HTML is not allowed in briefings): {s[:80]!r}")
+            if re.search(r"(^|\.)src\[\d+\]\[1\]$", path) and not re.match(r"https?://\S+$", s.strip()):
+                err(f"{path} is not a web link (must start with http:// or https://): {s[:80]!r}")
 
         if x.get("tier") not in TIERS:
             err(f"tier is {x.get('tier')!r}, expected one of {sorted(TIERS)}")

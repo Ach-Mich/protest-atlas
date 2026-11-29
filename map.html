@@ -604,7 +604,7 @@ const nf=n=>n.toLocaleString("en-GB");
 function storyHTML(P){if(!P.story)return"";const seen=new Set();
   const items=P.story.map(st=>{const tags=st.tags.map(t=>{const n=!seen.has(t);seen.add(t);return `<span class="tag${n?" new":""}">${n?"+ ":""}${t}</span>`}).join("");
     return `<li class="${st.big?"big":""}"><div class="sd">${st.date}</div><div class="st">${st.title}</div><p>${st.text}</p>${tags?`<div class="tags">${tags}</div>`:""}
-      <div class="src">${st.src.map(([t,u])=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`).join(" · ")}</div></li>`}).join("");
+      <div class="src">${st.src.map(([t,u])=>`<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">${esc(t)}</a>`).join(" · ")}</div></li>`}).join("");
   const groups=P.groups?`<div><p class="lbl" style="margin-top:4px">Who wants what</p><div class="groups">${P.groups.map(g=>`<div class="grp"><span class="since">${g.since}</span><b>${g.name}</b><ul>${g.items.map(i=>`<li>${i}</li>`).join("")}</ul></div>`).join("")}</div></div>`:"";
   return `<div style="display:flex;flex-direction:column;gap:12px"><div><p class="lbl">How it started and grew <span class="real">Press</span></p>
     <p class="note" style="margin:0 0 10px">Blue tags mark the moment a new demand joined the movement.</p><ol class="story">${items}</ol></div>${groups}</div>`}
@@ -655,7 +655,7 @@ function protestHTML(c){const P=PROT[c];
       </div>
       <div class="facts">${f.map(t=>t.startsWith("<span")?t:`<span class="fact">${t}</span>`).join("")}</div>
       ${e.extra?`<div class="note">${e.extra}</div>`:""}${e.warn?`<div><span class="warn">${e.warn}</span></div>`:""}
-      <div class="src">${e.src.map(([t,u])=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`).join(" · ")}</div></div>`};
+      <div class="src">${e.src.map(([t,u])=>`<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">${esc(t)}</a>`).join(" · ")}</div></div>`};
   const omax=older.reduce((m,e)=>Math.max(m,e.off||0,e.orgc||0),1);
   const upd=P.updatedAt?new Date(P.updatedAt).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"}):null;
   return `${upd?`<p class="note" style="margin:0">Briefing updated ${upd}${P.checkedAt&&P.checkedAt!==P.updatedAt?` · checked ${new Date(P.checkedAt).toLocaleDateString("en-GB",{day:"numeric",month:"short"})}`:""}</p>`:""}${storyHTML(P)}<div><p class="lbl">Protest days, last 30 days</p>
@@ -764,7 +764,9 @@ function renderMap(){
 }
 
 /* ---------- at-a-glance helpers ---------- */
-const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const esc=t=>String(t??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+// Source links: only http(s) addresses are kept, anything else (javascript:, data:...) becomes "#".
+const safeUrl=u=>/^https?:\/\//i.test(String(u??"").trim())?String(u).trim():"#";
 const dfmt=d=>new Date(d).toLocaleDateString("en-GB",{day:"numeric",month:"short"});
 const nfk=n=>n>=1e6?(n/1e6).toFixed(1).replace(/\.0$/,"")+"M":n>=1e3?Math.round(n/1e3)+"k":String(n);
 const ageDays=d=>(new Date()-new Date(d))/864e5;
@@ -909,7 +911,7 @@ function renderPanel(){
     h+=`<ul class="evl">${r.slice().sort((a,b)=>b.date.localeCompare(a.date)).map(e=>{const f=[];
         f.push(e.off||e.orgc?`${e.off?nfk(e.off)+" official":"no official count"}${e.orgc?" / "+nfk(e.orgc)+" organisers":""}`:"no count");
         if(e.arrests!=null)f.push(`${nf(e.arrests)} arrests`);
-        return `<li><span class="d">${dfmt(e.date)}</span><span><b>${esc(e.title)}</b><br><span class="m">${f.join(" · ")} · <a href="${e.src[0][1]}" target="_blank" rel="noopener">source</a>${e.warn?` · <span class="w">${esc(e.warn)}</span>`:""}</span></span></li>`}).join("")}</ul>
+        return `<li><span class="d">${dfmt(e.date)}</span><span><b>${esc(e.title)}</b><br><span class="m">${f.join(" · ")} · <a href="${esc(safeUrl(e.src[0][1]))}" target="_blank" rel="noopener">source</a>${e.warn?` · <span class="w">${esc(e.warn)}</span>`:""}</span></span></li>`}).join("")}</ul>
       <p class="pv-note">Police and organisers' counts often differ by 1.5–3×.</p></section>`;
   }
   const last=h;h=hSave;
@@ -1123,7 +1125,7 @@ function renderHome(){const E=document.getElementById("home");if(!E)return;
       ${P.summary?`<p>${esc(P.summary)}</p>`:""}
       ${facts.length?`<ul class="facts">${facts.map(f=>`<li>${f}</li>`).join("")}</ul>`:""}
       ${who.length?`<div class="hm-who"><span>Who</span>${who.map(w=>`<i>${esc(w)}</i>`).join("")}</div>`:""}
-      ${src.length?`<div class="src">Sources: ${src.map(([t,u])=>`<a href="${u}" target="_blank" rel="noopener">${esc(t)}</a>`).join(" · ")}</div>`:""}
+      ${src.length?`<div class="src">Sources: ${src.map(([t,u])=>`<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">${esc(t)}</a>`).join(" · ")}</div>`:""}
       <span class="hm-more">Open briefing →</span></article>`});
   h+=`<section id="hm-mv" class="hm-mv"><div class="hm-mvh"><div><p class="hm-eye">Main movements</p><h2>Who is protesting, and what they want</h2>
     <p class="hm-sub">Ordered by level and pressure on government. Figures are the latest our sources report; where only one side counted, we say so.</p></div>
@@ -1175,12 +1177,14 @@ window.addEventListener("hashchange",applyMode);applyMode();
 document.getElementById("pclose").onclick=()=>document.documentElement.classList.remove("drawer");
 document.addEventListener("keydown",e=>{if(e.key==="Escape")document.documentElement.classList.remove("drawer")});
 let lastShape=null;window.addEventListener("resize",()=>{if(!mapReady||!vb)return;const rr=wrap.getBoundingClientRect(),A=rr.width/(rr.height||1),sh=A<.95?"tall":MH*A>3600?"wide":"std";if(sh!==lastShape&&lastShape!==null){lastShape=sh;base=null;fitBase();return}lastShape=sh;if(document.documentElement.classList.contains("full"))setVB({...vb},0)});
+// Text in briefings never needs < or >: replace them so no loaded string can become HTML.
+const clean=o=>typeof o==="string"?o.replace(/</g,"‹").replace(/>/g,"›"):Array.isArray(o)?o.map(clean):o&&typeof o==="object"?Object.fromEntries(Object.entries(o).map(([k,v])=>[k,clean(v)])):o;
 // Hosted version: load the latest briefings published next to the page (data/briefings.json)
 fetch("data/briefings.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{if(!d||typeof d!=="object")return;let n=0;
-  for(const k in d){const v=d[k];if(v&&Array.isArray(v.events)){PROT[k]=v;n++}}if(n){renderPanel();renderAll()}}).catch(()=>{});
+  for(const k in d){const v=clean(d[k]);if(v&&Array.isArray(v.events)){PROT[k]=v;n++}}if(n){renderPanel();renderAll()}}).catch(()=>{});
 // Live briefings: the daily update writes one document per country to the "briefings" collection
 (async()=>{try{const db=await (window.claude&&window.claude.use?window.claude.use("db"):null);if(!db)return;
-  db.collection("briefings").onSnapshot(s=>{let n=0;s.docs.forEach(d=>{const v=d.data();if(v&&Array.isArray(v.events)){PROT[d.id]=v;n++}});if(n){renderPanel();renderAll()}},()=>{});
+  db.collection("briefings").onSnapshot(s=>{let n=0;s.docs.forEach(d=>{const v=clean(d.data());if(v&&Array.isArray(v.events)){PROT[d.id]=v;n++}});if(n){renderPanel();renderAll()}},()=>{});
 }catch(e){}})();
 /* ---------- World map (prototype) ----------
    Natural Earth borders (world-atlas 2.0.2, 1:50m) drawn with d3-geo in a Web Mercator projection (same proportions as tiled web maps).

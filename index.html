@@ -504,6 +504,8 @@ let D={},REF,filter=null;
 
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+// Source links: only http(s) addresses are kept, anything else (javascript:, data:...) becomes "#".
+const safeUrl=u=>/^https?:\/\//i.test(String(u??"").trim())?String(u).trim():"#";
 const pd=s=>new Date(s+"T00:00:00Z"),iso=t=>new Date(t).toISOString().slice(0,10);
 const fmtN=n=>n==null?"—":n.toLocaleString(LOC());
 const fmtD=(s,o={day:"numeric",month:"short"})=>pd(s).toLocaleDateString(LOC(),{...o,timeZone:"UTC"});
@@ -530,7 +532,7 @@ const recentN=c=>(D[c].events||[]).filter(e=>{const i=col(e.date);return i>=0&&i
 const hasNext=c=>D[c].nextDate&&pd(D[c].nextDate)>REF;
 const watch=()=>Object.keys(D).filter(c=>D[c].tier==="watch").sort((a,b)=>recentN(b)-recentN(a)||(evs(b)[0]?.date||"").localeCompare(evs(a)[0]?.date||"")||byName(a,b));
 const reasons=c=>(D[c].reasons||[]).length?D[c].reasons:(D[c].themes||[]).map(t=>TH[t]);
-const srcHTML=src=>(src||[]).length?`<div class="src">${src.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">↗ ${esc(t)}</a>`).join("")}</div>`:"";
+const srcHTML=src=>(src||[]).length?`<div class="src">${src.map(([t,u])=>`<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">↗ ${esc(t)}</a>`).join("")}</div>`:"";
 
 
 const NONE="_none";
@@ -710,7 +712,7 @@ function dossier(c){
       ${v.extra?`<p>${esc(v.extra)}</p>`:""}${v.warn?`<p class="warn">${esc(v.warn)}</p>`:""}${srcLine(v.src)}</div></div>`}).join("")}</div>`;
   return h+`<div style="height:40px"></div>`;
 }
-const srcLine=src=>(src||[]).length?`<p class="srcs">${T("sources")} ${src.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join(", ")}</p>`:"";
+const srcLine=src=>(src||[]).length?`<p class="srcs">${T("sources")} ${src.map(([t,u])=>`<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">${esc(t)}</a>`).join(", ")}</p>`:"";
 
 let lastFocus=null;
 function open(c){
