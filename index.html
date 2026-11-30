@@ -336,7 +336,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;font-size:13px;color
     </figure>
   </section>
   <section class="stats" id="stats" aria-label="Key figures"></section>
-  <p class="weekline" id="weekline"><!--static:week--><b>This week (22 Nov to 28 Nov):</b> protest days in France, Portugal, Netherlands, Greece, Belgium. Largest crowd in the last 30 days: Italy, 1,500,000 people (Friday 20 November).<!--/static:week--></p>
+  <p class="weekline" id="weekline"><!--static:week--><b>This week (22 Nov to 28 Nov):</b> protest days in France, Portugal, Netherlands, Greece, Belgium. Largest official count in the last 30 days: France, 575,000 people (Thursday 5 November).<!--/static:week--></p>
   <section class="recent" id="recent" aria-labelledby="recentTitle">
     <div class="bh"><h2 id="recentTitle" data-i18n="recentTitle">Latest protest days</h2><small data-i18n="recentSub">National protests and strikes, most recent first</small>
       <div class="arrows"><button class="arr" data-scroll="-1" data-i18n-aria="arrPrev" aria-label="Previous">&larr;</button><button class="arr" data-scroll="1" data-i18n-aria="arrNext" aria-label="Next">&rarr;</button></div></div>
@@ -385,7 +385,7 @@ en:{skip:"Skip to countries",navCountries:"Countries",navWeeks:"Week by week",na
   footIntro:"<b>Protest Atlas</b> is an independent project.",footChecked:"Data last checked",footSources:"Sources are linked in each country briefing.",
   corr:"Contact form",mapView:"Map view",langOther:"FR",langOtherName:"Français",
   organisers:"organisers",official:"official",
-  peak:(c,d,w,off)=>`Largest crowd in 30 days · ${c}, ${d} (${w}${off?"; "+off+" per organisers":""})`,peakNone:"Largest crowd in 30 days",
+  peak:(c,d,w,off)=>`Largest official count in 30 days · ${c}, ${d} (${w}${off?"; "+off+" per organisers":""})`,peakNone:"Largest official count in 30 days",
   arrests:n=>`Arrests reported over ${n} protest days`,dates:"Dates already announced",resign:"Movements calling for a resignation",
   week:(f,t)=>`This week (${f} to ${t}):`,weekIn:"protest days in",weekNone:"no national protest day reported.",
   all:"All",noCause:"No stated cause",resignCall:"Resignation call",next:d=>`Next ${d}`,
@@ -419,7 +419,7 @@ fr:{skip:"Aller aux pays",navCountries:"Pays",navWeeks:"Semaine par semaine",nav
   footIntro:"<b>Protest Atlas</b> est un projet indépendant.",footChecked:"Données vérifiées le",footSources:"Les sources sont en lien dans chaque fiche pays.",
   corr:"Formulaire de contact",mapView:"Vue carte",langOther:"EN",langOtherName:"English",
   organisers:"organisateurs",official:"chiffre officiel",
-  peak:(c,d,w,off)=>`Plus grande foule en 30 jours · ${c}, ${d} (${w}${off?" ; "+off+" selon les organisateurs":""})`,peakNone:"Plus grande foule en 30 jours",
+  peak:(c,d,w,off)=>`Plus forte participation officielle en 30 jours · ${c}, ${d} (${w}${off?" ; "+off+" selon les organisateurs":""})`,peakNone:"Plus forte participation officielle en 30 jours",
   arrests:n=>`Interpellations signalées sur ${n} jours de mobilisation`,dates:"Dates déjà annoncées",resign:"Mouvements qui réclament une démission",
   week:(f,t)=>`Cette semaine (du ${f} au ${t}) :`,weekIn:"mobilisations dans ces pays :",weekNone:"aucune mobilisation nationale signalée.",
   all:"Tous",noCause:"Sans cause déclarée",resignCall:"Appel à la démission",next:d=>`Prochaine : ${d}`,
@@ -512,12 +512,13 @@ const srcHTML=src=>(src||[]).length?`<div class="src">${src.map(([t,u])=>`<a hre
 
 function renderStats(){
   const r=Object.keys(D).flatMap(c=>(D[c].events||[]).map(e=>({...e,c}))).filter(e=>{const i=col(e.date);return i>=0&&i<PAST});
-  const p=r.reduce((m,e)=>(crowdSize(e)||0)>(crowdSize(m)||0)?e:m,{});
+  const offOnly=e=>crowdSize(e)&&e.off?e.off:0;   // only official counts compete for the largest crowd
+  const p=r.reduce((m,e)=>offOnly(e)>offOnly(m)?e:m,{});
   const arrests=r.reduce((s,e)=>s+(e.arrests||0),0);
   const dates=Object.keys(D).filter(hasNext).length;
   const resign=Object.values(D).filter(x=>x.pressure?.demand==="resignation").length;
   const peakNote=p.c?L[LANG].peak(esc(cname(p.c)),fmtD(p.date),whose(p),p.off&&p.orgc?fmtN(p.orgc):""):T("peakNone");
-  $("#stats").innerHTML=[[fmtN(size(p)),peakNote],[fmtN(arrests),L[LANG].arrests(r.length)],[dates,T("dates")],[resign,T("resign")]]
+  $("#stats").innerHTML=[[p.c?fmtN(p.off):"—",peakNote],[fmtN(arrests),L[LANG].arrests(r.length)],[dates,T("dates")],[resign,T("resign")]]
     .map(([b,s])=>`<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("");
 }
 

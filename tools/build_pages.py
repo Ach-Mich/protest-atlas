@@ -364,13 +364,13 @@ def home_static(data, path="index.html"):
     watch.sort(key=lambda c: max([e["date"] for e in data[c].get("events") or []] or [""]), reverse=True)   # most recent first...
     watch.sort(key=lambda c: -len(recent[c]))                                                             # ...then most active first
     week = [data[c]["country"] for c in watch if any(0 <= age(e["date"]) < 7 for e in recent[c])]
-    peak = max(((size(e), c, e) for c in watch for e in recent[c] if size(e)), default=None, key=lambda t: t[0])
+    peak = max(((e["off"], c, e) for c in watch for e in recent[c] if e.get("off")), default=None, key=lambda t: t[0])   # official counts only
     start = R - timedelta(days=6)
     line = f"<b>This week ({start.day} {start.strftime('%b')} to {R.day} {R.strftime('%b')}):</b> "
     line += ("protest days in " + ", ".join(E(n) for n in week) + "." if week else "no national protest day.")
     if peak:
         n, c, e = peak
-        line += f" Largest crowd in the last 30 days: {E(data[c]['country'])}, {n:,} people ({E(long_date(e['date']))})."
+        line += f" Largest official count in the last 30 days: {E(data[c]['country'])}, {n:,} people ({E(long_date(e['date']))})."
     # plain list rows, in the same layout as the live list (it replaces them as soon as the page loads)
     tiles = ['<div class="row head" aria-hidden="true"><span>#</span><span>Country</span><span>Protest days</span>'
              '<span>Largest crowd</span><span>Why</span><span>Latest protest</span><span>Next date</span></div>']
