@@ -63,13 +63,13 @@ def latest_event(x):
 def turnout(e):
     if not e:
         return ""
-    if e.get("orgc"):
-        s = f"{e['orgc']:,} according to organisers"
-        if e.get("off"):
-            s += f", {e['off']:,} official"
-        return s
     if e.get("off"):
-        return f"{e['off']:,} official count"
+        s = f"{e['off']:,} official count"
+        if e.get("orgc"):
+            s += f", {e['orgc']:,} according to organisers"
+        return s
+    if e.get("orgc"):
+        return f"{e['orgc']:,} according to organisers"
     return "Turnout not reported"
 
 
@@ -204,7 +204,7 @@ def share_page(code, x, site, lang="en"):
         title = f"Manifestations {where} : qui manifeste et pourquoi | Protest Atlas"
         crowd = ""
         if last:
-            n = max(last.get("orgc") or 0, last.get("off") or 0)
+            n = last.get("off") or last.get("orgc") or 0
             crowd = f", {nfr(n)} personnes" if n else ""
         desc = (f"Manifestations et grèves {where}, mises à jour chaque jour : "
                 + (f"dernière mobilisation le {long_date_fr(last['date'])}{crowd}. " if last else "aucune mobilisation nationale récente. ")
@@ -358,7 +358,7 @@ def home_static(data, path="index.html"):
     ref = max((x.get("checkedAt") or "")[:10] for x in data.values())
     R = datetime.fromisoformat(ref)
     age = lambda d: (R - datetime.fromisoformat(d[:10])).days
-    size = lambda e: max(e.get("orgc") or 0, e.get("off") or 0)
+    size = lambda e: e.get("off") or e.get("orgc") or 0   # official count first
     watch = [c for c, x in data.items() if x.get("tier") == "watch"]
     recent = {c: [e for e in data[c].get("events") or [] if 0 <= age(e["date"]) < 30] for c in watch}
     watch.sort(key=lambda c: max([e["date"] for e in data[c].get("events") or []] or [""]), reverse=True)   # most recent first...
