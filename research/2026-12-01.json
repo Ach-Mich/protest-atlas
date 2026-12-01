@@ -1,0 +1,601 @@
+{
+  "date": "2026-12-01",
+  "sweep": [
+    {
+      "q": "general strike Europe announced December 2026",
+      "lang": "en"
+    },
+    {
+      "q": "grève générale journée de mobilisation décembre 2026",
+      "lang": "fr"
+    },
+    {
+      "q": "huelga general convocada diciembre 2026",
+      "lang": "es"
+    },
+    {
+      "q": "sciopero generale 4 dicembre 2026 adesione",
+      "lang": "it"
+    },
+    {
+      "q": "Generalstreik Warnstreik bundesweit Tausende Demonstration 28. November 2026",
+      "lang": "de"
+    },
+    {
+      "q": "greve geral manifestação nacional dezembro 2026 sindicatos",
+      "lang": "pt"
+    },
+    {
+      "q": "thousands march protesters demand resignation Balkans 28 November 2026",
+      "lang": "en"
+    },
+    {
+      "q": "national strike protest Nordic Baltic Central Europe Ukraine Türkiye 29 November 2026",
+      "lang": "en"
+    }
+  ],
+  "calendars": [
+    {
+      "country": "IT",
+      "url": "https://scioperi.mit.gov.it/mit2/public/scioperi",
+      "ok": false,
+      "note": "Not opened directly (HTTP 503 on recent runs); searched instead: press calendars citing the Commissione di garanzia still list the 24-hour general strike on Friday 4 December (rail window 21:00 Thu to 21:00 Fri)."
+    },
+    {
+      "country": "IT",
+      "url": "https://www.commissionegaranziasciopero.it/",
+      "ok": false,
+      "note": "Not reachable on recent runs; 4 December strike confirmed via press search."
+    }
+  ],
+  "quick": {
+    "AL": {
+      "q": "protesta studentët Tiranë 28 nëntor 2026 policia",
+      "lang": "sq",
+      "found": "Independence Day protest 28 Nov turned violent (47 injured per Health Ministry); clashes again 29 Nov."
+    },
+    "AT": {
+      "q": "Demonstration Kundgebung Wien Streik 28. November 2026",
+      "lang": "de",
+      "found": "Nothing national; GDELT pointed to a White Ribbon men's rally in Vienna on 28 Nov (local)."
+    },
+    "BA": {
+      "q": "protest Sarajevo Banja Luka štrajk novembar 2026",
+      "lang": "bs",
+      "found": "Nothing dated late November 2026."
+    },
+    "BE": {
+      "q": "grève manifestation Belgique syndicats fin novembre 2026",
+      "lang": "fr",
+      "found": "Only the 23 Nov national demonstration (recorded) and 2025 results; 10 Dec non-profit demonstration still announced."
+    },
+    "BG": {
+      "q": "протест София 28 ноември 2026",
+      "lang": "bg",
+      "found": "Only 2025 budget protests; nothing new."
+    },
+    "CH": {
+      "q": "Kundgebung Demonstration Schweiz Bern Zürich 28. November 2026",
+      "lang": "de",
+      "found": "Nothing new after the 20 Nov youth strike."
+    },
+    "CY": {
+      "q": "διαμαρτυρία απεργία Λευκωσία Νοέμβριος 2026 συνδικάτα",
+      "lang": "el",
+      "found": "Nothing new in late November 2026."
+    },
+    "CZ": {
+      "q": "Milion chvilek 2. prosince 2026 varovná akce demonstrace",
+      "lang": "cs",
+      "found": "2 Dec nationwide warning action (signs in windows at 16:36) and debate still announced."
+    },
+    "DE": {
+      "q": "Demonstration Streik Deutschland Tausende Protest 30. November 2026",
+      "lang": "de",
+      "found": "Nothing new after 20 Nov."
+    },
+    "DK": {
+      "q": "demonstration strejke København november 2026 tusinder",
+      "lang": "da",
+      "found": "Only the 4 Nov student strike (recorded)."
+    },
+    "EE": {
+      "q": "meeleavaldus streik Tallinn november 2026",
+      "lang": "et",
+      "found": "Nothing dated November 2026."
+    },
+    "ES": {
+      "q": "manifestación huelga España 28 noviembre 2026 miles",
+      "lang": "es",
+      "found": "No protests; general election held 29 Nov."
+    },
+    "FI": {
+      "q": "mielenosoitus lakko Helsinki marraskuu 2026",
+      "lang": "fi",
+      "found": "Only a ~200-person youth protest on 14 Nov and a 25 Nov candlelight vigil (not a protest)."
+    },
+    "FR": {
+      "q": "grève 1er décembre 2026 fonction publique manifestation",
+      "lang": "fr",
+      "found": "1 Dec public-service strike day is today; 28 Nov marches against violence against women in 30+ cities."
+    },
+    "GB": {
+      "q": "protest march strike UK thousands 28 November 2026",
+      "lang": "en",
+      "found": "Nothing new in the period."
+    },
+    "GR": {
+      "q": "απεργία διαδήλωση Αθήνα Δεκέμβριος 2026",
+      "lang": "el",
+      "found": "No new strike date found for December 2026."
+    },
+    "HR": {
+      "q": "prosvjed Zagreb štrajk studeni 2026",
+      "lang": "hr",
+      "found": "Nothing new after 21 Nov; 12 Dec protests still announced."
+    },
+    "HU": {
+      "q": "tüntetés Budapest sztrájk november 2026",
+      "lang": "hu",
+      "found": "Only older years; nothing for November 2026."
+    },
+    "IE": {
+      "q": "Ireland protest strike march Dublin late November 2026",
+      "lang": "en",
+      "found": "Nothing new after the 12 Nov public-sector strike plans."
+    },
+    "IS": {
+      "q": "mótmæli verkfall Reykjavík nóvember 2026",
+      "lang": "is",
+      "found": "Only an Icelandair charter pilots' strike vote; no protest."
+    },
+    "IT": {
+      "q": "sciopero manifestazione corteo 28 novembre 2026 migliaia",
+      "lang": "it",
+      "found": "Non Una Di Meno national march in Rome on 28 Nov (about 100,000 per organisers); 4 Dec general strike confirmed."
+    },
+    "LT": {
+      "q": "mokytojų streikas protestas lapkričio 30 2026",
+      "lang": "lt",
+      "found": "Teachers' strike continues (about 1,500 teachers per union); talks failed 30 Nov; rally at the Seimas on 1 Dec."
+    },
+    "LV": {
+      "q": "protests streiks Rīga novembris 2026",
+      "lang": "lv",
+      "found": "Only small cultural-sector actions around 12 Nov (aggregator source)."
+    },
+    "MD": {
+      "q": "protest Chișinău grevă noiembrie 2026",
+      "lang": "ro",
+      "found": "Nothing for November 2026."
+    },
+    "ME": {
+      "q": "protest Podgorica štrajk novembar 2026",
+      "lang": "sr",
+      "found": "Firefighters' pay protest reported 15 Nov (place unclear); nothing national."
+    },
+    "MK": {
+      "q": "протест Скопје штрајк ноември 2026",
+      "lang": "mk",
+      "found": "Nothing for November 2026."
+    },
+    "NL": {
+      "q": "staking demonstratie Nederland 30 november 2026",
+      "lang": "nl",
+      "found": "Regional transport strikes on 3, 4, 14, 15 and 18 Dec still announced by FNV/CNV."
+    },
+    "NO": {
+      "q": "demonstrasjon streik Oslo november 2026 Posten",
+      "lang": "no",
+      "found": "Only the 16 Nov political strike (recorded)."
+    },
+    "PL": {
+      "q": "protest manifestacja strajk Warszawa listopad 2026 tysiące",
+      "lang": "pl",
+      "found": "Only the 11 Nov Independence March; nothing new."
+    },
+    "PT": {
+      "q": "greve manifestação Portugal 28 novembro 2026",
+      "lang": "pt",
+      "found": "Nothing after the 20-27 Nov strikes."
+    },
+    "RO": {
+      "q": "protest București grevă noiembrie 2026 mii",
+      "lang": "ro",
+      "found": "Small teacher protests 4 and 10 Nov; no new national action."
+    },
+    "RS": {
+      "q": "studenti protest Beograd predsednički izbori 27. decembar 2026",
+      "lang": "sr",
+      "found": "No protest; student movement named a presidential candidate for the 27 Dec ballot (GDELT lead)."
+    },
+    "SE": {
+      "q": "protest demonstration strejk Stockholm november 2026",
+      "lang": "sv",
+      "found": "Only a few hundred at a Gaza protest on 8 Nov."
+    },
+    "SI": {
+      "q": "protest stavka Ljubljana november 2026",
+      "lang": "sl",
+      "found": "No dated November 2026 result."
+    },
+    "SK": {
+      "q": "protest štrajk Bratislava november 2026 opozícia zhromaždenie",
+      "lang": "sk",
+      "found": "Only the 17 Nov rallies (recorded)."
+    },
+    "TR": {
+      "q": "DİSK Kartal mitingi 29 Kasım 2026",
+      "lang": "tr",
+      "found": "Kartal union rally held 29 Nov; Ankara rally 12 Dec announced."
+    },
+    "UA": {
+      "q": "протест мітинг Київ листопад 2026",
+      "lang": "uk",
+      "found": "Nothing for November 2026."
+    },
+    "XK": {
+      "q": "protesta Prishtinë nëntor 2026",
+      "lang": "sq",
+      "found": "Small actions on 17 and 19 Nov (EU office performance, NGO protest); nothing national."
+    }
+  },
+  "candidates": [
+    {
+      "country": "AL",
+      "date": "2026-11-28",
+      "title": "Independence Day protest in Tirana turns violent",
+      "kind": "held",
+      "reach": "national",
+      "rule": "capital, national organisers, 1 per 10,000",
+      "searches": [
+        {
+          "q": "protesta 28 nëntor Tiranë të lënduar policia e shtetit shoqëruar deputet plumb gome",
+          "lang": "sq"
+        },
+        {
+          "q": "Albania Tirana protest November 28 2026 injured arrested police said",
+          "lang": "en"
+        },
+        {
+          "q": "Tirana protest 28 November injured water cannon (profile domains)",
+          "lang": "en"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://euronews.al/47-te-lenduar-nga-protesta-ne-tirane-mes-tyre-nje-deputet-gazetare-dhe-efektive-policie/",
+          "ok": true
+        },
+        {
+          "url": "https://euronews.al/mbyllet-protesta-e-29-nentorit-plagoset-me-plumb-gome-deputeti-disa-persona-te-lenduar/",
+          "ok": true
+        },
+        {
+          "url": "https://cyprus-mail.com/2026/11/28/student-led-protest-against-government-turns-violent-in-albania",
+          "ok": true
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government",
+          "ok": true
+        },
+        {
+          "url": "https://albaniandailynews.com/news/35-injured-seek-medical-treatment-16-detained-following-violent-opposition-protest-in-tirana",
+          "ok": true
+        },
+        {
+          "url": "https://www.anews.com.tr/world/2026/11/28/8-injured-3-arrested-as-protesters-clash-with-police-in-albanian-capital",
+          "ok": true
+        },
+        {
+          "url": "https://www.independent.co.uk/news/world/europe/albania-protest-student-government-violent-b3093212.html",
+          "ok": false
+        },
+        {
+          "url": "https://www.smh.com.au/world/violent-scenes-as-protesters-clash-with-police-in-albania-20261129-p61i91.html",
+          "ok": false
+        }
+      ],
+      "outcome": "added event",
+      "answers": {
+        "what": "ok",
+        "size": "gap",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "gap",
+        "response": "ok"
+      },
+      "gaps": [
+        "No crowd count (only 'thousands')",
+        "No next date announced"
+      ]
+    },
+    {
+      "country": "AL",
+      "date": "2026-11-29",
+      "title": "Second day of clashes in Tirana",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "Tirana protest 28 November injured water cannon",
+          "lang": "en"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://euronews.al/mbyllet-protesta-e-29-nentorit-plagoset-me-plumb-gome-deputeti-disa-persona-te-lenduar/",
+          "ok": true
+        }
+      ],
+      "outcome": "added event (local: organiser and scale not stated)"
+    },
+    {
+      "country": "FR",
+      "date": "2026-11-28",
+      "title": "Marches against violence against women in 30+ cities",
+      "kind": "held",
+      "reach": "national",
+      "rule": "3+ cities, common call",
+      "searches": [
+        {
+          "q": "manifestations violences faites aux femmes 28 novembre 2026 Paris selon la police NousToutes",
+          "lang": "fr"
+        },
+        {
+          "q": "violences faites aux femmes manifestations 28 novembre 2026 France selon la police",
+          "lang": "fr"
+        },
+        {
+          "q": "\"44 500\" manifestants violences faites aux femmes ministère de l'Intérieur 28 novembre",
+          "lang": "fr"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.france24.com/fr/france/20261128-une-nouvelle-journ%C3%A9e-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes",
+          "ok": true
+        },
+        {
+          "url": "https://www.ouest-france.fr/societe/manifestation/manifestations-contre-les-violences-faites-aux-femmes-12-500-personnes-ont-defile-a-paris-selon-la-prefecture-de-police-31d9f61c-eb49-11f1-bb2d-c71dc7920c2a",
+          "ok": false
+        },
+        {
+          "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse",
+          "ok": false
+        },
+        {
+          "url": "https://www.euronews.com/2026/11/28/demonstrators-in-austria-france-and-italy-rally-to-end-violence-against-women",
+          "ok": true
+        }
+      ],
+      "outcome": "added event",
+      "answers": {
+        "what": "ok",
+        "size": "ok",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "n/a",
+        "response": "gap"
+      },
+      "gaps": [
+        "Government response to the marches not reported",
+        "Interior Ministry release not reachable (HTTP 403); figure via AFP"
+      ]
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-01",
+      "title": "Public-service strike and day of action",
+      "kind": "announced",
+      "reach": "national",
+      "rule": "strike nationwide",
+      "searches": [
+        {
+          "q": "grève 1er décembre 2026 fonction publique manifestation",
+          "lang": "fr"
+        },
+        {
+          "q": "grève générale journée de mobilisation décembre 2026",
+          "lang": "fr"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.france24.com/fr/france/20261128-une-nouvelle-journ%C3%A9e-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes",
+          "ok": true
+        }
+      ],
+      "outcome": "kept nextDate (the day is today; run before the marches; outcome to record next run)",
+      "answers": {
+        "what": "n/a",
+        "size": "n/a",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "ok",
+        "response": "ok"
+      }
+    },
+    {
+      "country": "FR",
+      "date": "2026-11-26",
+      "title": "Higher-education and student march in Paris",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [],
+      "opened": [
+        {
+          "url": "https://www.france24.com/fr/info-en-continu/20261126-mobilisation-de-la-jeunesse-les-organisations-veulent-maintenir-la-pression-malgr%C3%A9-le-recul-des-blocages",
+          "ok": true
+        }
+      ],
+      "outcome": "no change (already recorded; no new figures)"
+    },
+    {
+      "country": "IT",
+      "date": "2026-11-28",
+      "title": "Non Una Di Meno national march in Rome",
+      "kind": "held",
+      "reach": "national",
+      "rule": "capital, national organisers, 1 per 10,000",
+      "searches": [
+        {
+          "q": "Non una di meno corteo nazionale Roma 28 novembre 2026 violenza contro le donne",
+          "lang": "it"
+        },
+        {
+          "q": "Non una di meno corteo nazionale Roma 28 novembre 2026 (ansa.it, ilpost.it)",
+          "lang": "it"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/non-una-di-meno-in-piazza-siamo-100mila-e-rivendichiamo-futuro_545a55d2-603f-4aa4-bef5-baed169341da.html",
+          "ok": true
+        },
+        {
+          "url": "https://www.euronews.com/2026/11/28/demonstrators-in-austria-france-and-italy-rally-to-end-violence-against-women",
+          "ok": true
+        }
+      ],
+      "outcome": "added event",
+      "answers": {
+        "what": "ok",
+        "size": "ok",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "n/a",
+        "response": "ok"
+      },
+      "gaps": []
+    },
+    {
+      "country": "IT",
+      "date": "2026-12-04",
+      "title": "Grassroots unions' 24-hour general strike",
+      "kind": "announced",
+      "reach": "national",
+      "rule": "strike nationwide",
+      "searches": [
+        {
+          "q": "sciopero generale 4 dicembre 2026 adesione",
+          "lang": "it"
+        },
+        {
+          "q": "sciopero manifestazione corteo 28 novembre 2026 migliaia",
+          "lang": "it"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/non-una-di-meno-in-piazza-siamo-100mila-e-rivendichiamo-futuro_545a55d2-603f-4aa4-bef5-baed169341da.html",
+          "ok": true
+        }
+      ],
+      "outcome": "kept nextDate (still listed by press calendars citing the Commissione di garanzia)",
+      "answers": {
+        "what": "ok",
+        "size": "n/a",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "ok",
+        "response": "n/a"
+      }
+    },
+    {
+      "country": "AT",
+      "date": "2026-11-28",
+      "title": "White Ribbon men's rally in Vienna",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "White Ribbon Männer Demo Parlament Wien",
+          "lang": "de"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women",
+          "ok": true
+        }
+      ],
+      "outcome": "added event"
+    },
+    {
+      "country": "TR",
+      "date": "2026-11-29",
+      "title": "DİSK unions' rally at Kartal Square, Istanbul",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "Kartal mitingi DİSK binlerce işçi yoksulluğa yolsuzluğa karşı 29 Kasım",
+          "lang": "tr"
+        },
+        {
+          "q": "Kartal mitingi yapıldı 29 Kasım 2026",
+          "lang": "tr"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.evrensel.net/haber/6011670/konfederasyon-sinirlarini-asan-bulusma-kartal-da-birlesik-mucadelenin-isaret-fisegi",
+          "ok": true
+        }
+      ],
+      "outcome": "added event; nextDate moved to 12 Dec"
+    },
+    {
+      "country": "TR",
+      "date": "2026-12-12",
+      "title": "DİSK, KESK, TMMOB and TTB rally in Ankara",
+      "kind": "announced",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "DİSK Kartal mitingi 29 Kasım 2026",
+          "lang": "tr"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.karar.com/guncel-haberler/2027-butcesine-karsi-meslek-orgutleri-ve-konfederasyonlar-harekete-2082668",
+          "ok": true
+        }
+      ],
+      "outcome": "set nextDate (local: no size evidence yet)"
+    },
+    {
+      "country": "LT",
+      "date": "2026-12-01",
+      "title": "LŠDPS teachers' rally at the Seimas",
+      "kind": "announced",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "mokytojų streikas LŠDPS Navickas lapkričio 27 30 tęsiasi",
+          "lang": "lt"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.lrt.lt/naujienos/svietimas/45/3130235/profesines-sajungos-lyderis-streikas-tesiamas-ministre-faktiskai-tyciojasi-is-mokytoju",
+          "ok": true
+        }
+      ],
+      "outcome": "set nextDate; strike event updated (participation down to about 1,500 teachers per union)"
+    }
+  ]
+}

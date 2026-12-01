@@ -1,6 +1,6 @@
 {
   "AL": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Albania",
     "events": [
       {
@@ -142,6 +142,72 @@
         ],
         "title": "Student protests turn violent in Tirana",
         "form": "street"
+      },
+      {
+        "date": "2026-11-28",
+        "title": "Independence Day protest in Tirana turns violent",
+        "cause": "Corruption, jobs, education and healthcare",
+        "org": "Students and opposition parties (separate calls for a nationwide protest in Tirana)",
+        "off": null,
+        "orgc": null,
+        "paris": null,
+        "arrests": 12,
+        "arrestsNote": "Tirana police: 12 arrested and criminal proceedings against 19 others (Euronews Albania, 29 Nov); earlier counts were 16 escorted to police stations and 3 arrested",
+        "policeInj": 20,
+        "protInj": 15,
+        "protInjNote": "Health Ministry, 21:00: 47 treated in two Tirana hospitals: 20 police officers, 15 protesters, 6 journalists, 1 opposition MP, 1 security worker and 4 passers-by; 5 admitted. A 34-year-old protester hit on the head by a water cannon was in intensive care in serious condition, according to the health minister (Top Channel, 29 Nov).",
+        "deaths": null,
+        "reach": "national",
+        "form": "street",
+        "extra": "Thousands gathered (AFP/Al Jazeera). Protesters threw stones and petrol bombs; police used water cannon, tear gas (some fired from drones) and rubber bullets (Reuters). The EU called for an investigation into excessive police force.",
+        "warn": "Injury figures are the Health Ministry's as reported by Euronews Albania; arrest figure is police data as reported by the press. Serious-injury report rests on one outlet (Top Channel).",
+        "src": [
+          [
+            "Euronews Albania, 28 Nov 2026 (Health Ministry, 47 injured)",
+            "https://euronews.al/47-te-lenduar-nga-protesta-ne-tirane-mes-tyre-nje-deputet-gazetare-dhe-efektive-policie/"
+          ],
+          [
+            "Euronews Albania, 29 Nov 2026 (12 arrested, 19 prosecuted)",
+            "https://euronews.al/mbyllet-protesta-e-29-nentorit-plagoset-me-plumb-gome-deputeti-disa-persona-te-lenduar/"
+          ],
+          [
+            "Cyprus Mail (Reuters), 28 Nov 2026",
+            "https://cyprus-mail.com/2026/11/28/student-led-protest-against-government-turns-violent-in-albania"
+          ],
+          [
+            "Al Jazeera (AFP), 28 Nov 2026",
+            "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government"
+          ],
+          [
+            "Top Channel, 29 Nov 2026 (protester in intensive care)",
+            "https://top-channel.tv/2026/11/29/pas-akuzave-te-balles-shehaj-reagon-per-protestuesin-34-vjecar-te-plagosur-familjaret-me-konfirmuan-gjendjen-e-rende-po-bejme-perpjekje-per-nje-mjek-nga-jashte-vendit/"
+          ]
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "title": "Second day of clashes in Tirana; opposition MP hit by rubber bullet",
+        "cause": "Corruption; demand for PM Rama's resignation",
+        "org": "Protesters (organiser not stated); Democratic Party MPs present",
+        "off": null,
+        "orgc": null,
+        "paris": null,
+        "arrests": null,
+        "policeInj": 2,
+        "protInj": null,
+        "protInjNote": "By 15:00, 10 treated at the Trauma Hospital and QSUT: 2 police officers, a Democratic Party MP hit in the back by a rubber bullet, protesters, a journalist and a passer-by; those at the Trauma Hospital out of danger",
+        "deaths": null,
+        "reach": "local",
+        "minor": true,
+        "form": "street",
+        "extra": "Liberation Day; marchers went from Skanderbeg Square towards the PM's office. No turnout figure.",
+        "warn": "Single outlet so far.",
+        "src": [
+          [
+            "Euronews Albania, 29 Nov 2026",
+            "https://euronews.al/mbyllet-protesta-e-29-nentorit-plagoset-me-plumb-gome-deputeti-disa-persona-te-lenduar/"
+          ]
+        ]
       }
     ],
     "groups": [
@@ -169,14 +235,14 @@
     ],
     "next": "No new date announced in our sources yet.",
     "pressure": {
-      "assessedAt": "2026-11-08",
+      "assessedAt": "2026-12-01",
       "crackdown": true,
-      "crackdownNote": "rubber bullets and fines for joining violent protests",
+      "crackdownNote": "rubber bullets, water cannon and tear gas (incl. from drones); gatherings near institutions restricted",
       "demand": "resignation",
       "demandNote": "demand PM Edi Rama's resignation",
       "opposition": true,
       "response": "talks",
-      "responseNote": "government offered higher student grants and rent subsidies",
+      "responseNote": "government calls for dialogue and offered cheaper fuel, more money for poor families and higher student grants",
       "src": [
         [
           "Al Jazeera, 17 Oct 2026",
@@ -189,15 +255,24 @@
         [
           "Al Jazeera, 29 Oct 2026",
           "https://www.aljazeera.com/news/2026/10/29/albanian-opposition-storms-parliament-sets-off-flares-and-smoke-bombs"
+        ],
+        [
+          "Cyprus Mail (Reuters), 28 Nov 2026",
+          "https://cyprus-mail.com/2026/11/28/student-led-protest-against-government-turns-violent-in-albania"
+        ],
+        [
+          "Al Jazeera (AFP), 28 Nov 2026",
+          "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government"
         ]
       ]
     },
     "reasons": [
       "Corruption",
       "Education costs",
-      "Jobs"
+      "Jobs",
+      "Healthcare"
     ],
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "story": [
       {
         "big": true,
@@ -251,17 +326,18 @@
         "title": "Opposition storms parliament"
       }
     ],
-    "summary": "Student-led protests since 13 October, joined by the opposition Democratic Party, demand Prime Minister Edi Rama's resignation over corruption, education costs and poor job prospects; clashes with police recur each week.",
+    "summary": "Student-led protests since 13 October, joined by the opposition Democratic Party, demand Prime Minister Edi Rama's resignation over corruption, education costs, jobs and healthcare. The Independence Day protest on 28 November left 47 people injured, including 20 police officers, by the Health Ministry's count, and clashes resumed on 29 November.",
     "themes": [
       "governance",
       "education",
-      "wages"
+      "wages",
+      "services"
     ],
     "tier": "watch",
-    "updatedAt": "2026-11-27T06:49:44+01:00"
+    "updatedAt": "2026-12-01T06:48:36+01:00"
   },
   "AT": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Austria",
     "events": [
       {
@@ -321,6 +397,33 @@
         ],
         "title": "Demonstration for university funding",
         "form": "street"
+      },
+      {
+        "date": "2026-11-28",
+        "title": "Men's rally against violence towards women outside parliament in Vienna",
+        "cause": "Violence against women",
+        "org": "White Ribbon Austria",
+        "off": null,
+        "orgc": 2500,
+        "paris": null,
+        "arrests": null,
+        "policeInj": null,
+        "protInj": null,
+        "deaths": null,
+        "reach": "local",
+        "minor": true,
+        "form": "street",
+        "extra": "About 2,500 per organisers and ORF; police reported no notable incidents. Demands: more counselling for boys and men, action on online content promoting violence.",
+        "src": [
+          [
+            "Al Jazeera, 29 Nov 2026",
+            "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women"
+          ],
+          [
+            "Euronews, 28 Nov 2026",
+            "https://www.euronews.com/2026/11/28/demonstrators-in-austria-france-and-italy-rally-to-end-violence-against-women"
+          ]
+        ]
       }
     ],
     "groups": [
@@ -368,17 +471,17 @@
       "Military spending",
       "Education"
     ],
-    "screenedAt": "2026-11-27T06:49:44+01:00",
-    "summary": "Students and university staff marched in Vienna on 22 October for more university funding, and young people rallied in 14 cities on 20 November against rearmament and for education and social spending; police detained dozens in Vienna.",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
+    "summary": "Students and university staff marched in Vienna on 22 October for more university funding, and young people rallied in 14 cities on 20 November against rearmament and for education and social spending; police detained dozens in Vienna. About 2,500 men rallied in Vienna on 28 November against violence towards women.",
     "themes": [
       "education",
       "war"
     ],
     "tier": "watch",
-    "updatedAt": "2026-11-24T06:50:04+01:00"
+    "updatedAt": "2026-12-01T06:48:36+01:00"
   },
   "BA": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Bosnia & Herzegovina",
     "events": [],
     "lastProtest": {
@@ -392,13 +495,13 @@
       "title": "Several days of protests in Sarajevo and other cities after a fatal tram accident"
     },
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "BE": {
-    "checkedAt": "2026-11-27T06:52:39+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Belgium",
     "events": [
       {
@@ -652,7 +755,7 @@
       "VAT increase",
       "Working time"
     ],
-    "screenedAt": "2026-11-27T06:52:39+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "story": [
       {
         "big": true,
@@ -747,7 +850,7 @@
     "updatedAt": "2026-11-27T06:52:39+01:00"
   },
   "BG": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Bulgaria",
     "events": [
       {
@@ -818,7 +921,7 @@
       "Foreign policy toward Russia",
       "2027 budget: wages & pensions"
     ],
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "summary": "A large crowd rallied outside the Presidency in Sofia on 20 October, accusing Prime Minister Roumen Radev and President Iliana Yotova of a soft response to Black Sea ship attacks blamed on Russia.",
     "themes": [
       "war",
@@ -830,7 +933,7 @@
     "updatedAt": "2026-11-27T06:49:44+01:00"
   },
   "CH": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Switzerland",
     "events": [
       {
@@ -974,7 +1077,7 @@
       "Education",
       "Climate action"
     ],
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "summary": "Young people demonstrated in about ten cities on 20 November in a nationwide youth strike against rearmament and austerity, with about 40,000 taking part by the organisers' count; police used rubber bullets in Basel and Zurich. Earlier, climate and pro-Palestinian protests took place in September and October.",
     "themes": [
       "war",
@@ -986,7 +1089,7 @@
     "updatedAt": "2026-11-24T06:50:04+01:00"
   },
   "CY": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Cyprus",
     "events": [
       {
@@ -1017,7 +1120,7 @@
     "reasons": [
       "Job security"
     ],
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "summary": "Education ministry support-programme staff began an indefinite strike on 2 November and marched to the presidential palace on 5 November over job security and benefits.",
     "themes": [
       "wages"
@@ -1026,7 +1129,7 @@
     "updatedAt": "2026-11-24T06:50:04+01:00"
   },
   "CZ": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Czechia",
     "events": [
       {
@@ -1170,7 +1273,7 @@
       "Public media independence",
       "Government accountability"
     ],
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "summary": "Organisers said about 400,000 people rallied on Letná plain in Prague on 15 November, the largest protest yet against the Babiš government's plan to scrap licence fees and fund Czech Television and Radio from the state budget; public media staff had struck on 3 November.",
     "themes": [
       "media",
@@ -1180,7 +1283,7 @@
     "updatedAt": "2026-11-17T06:47:46+01:00"
   },
   "DE": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Germany",
     "events": [
       {
@@ -1337,7 +1440,7 @@
       "Climate",
       "Health"
     ],
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "src": [
       [
         "Der Paritätische, Pflege-Demonstration 11 Nov 2026",
@@ -1375,7 +1478,7 @@
     "updatedAt": "2026-11-24T22:32:25+01:00"
   },
   "DK": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Denmark",
     "events": [
       {
@@ -1436,7 +1539,7 @@
       "Student grant (SU) cuts",
       "Education funding"
     ],
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "summary": "Students struck and marched to Parliament on 4 November against government plans to cut the SU student grant for students with higher-earning parents, to free money for defence.",
     "themes": [
       "education",
@@ -1474,17 +1577,17 @@
       "tier": "screen",
       "updatedAt": "2026-11-09T08:00:00+01:00"
     },
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Estonia",
     "events": [],
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "ES": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Spain",
     "events": [
       {
@@ -1748,7 +1851,7 @@
       "Rail safety after the Urda crash",
       "Labour rights"
     ],
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "story": [
       {
         "big": false,
@@ -1781,7 +1884,7 @@
     "updatedAt": "2026-11-20T06:52:46+01:00"
   },
   "FI": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Finland",
     "events": [],
     "lastProtest": {
@@ -1796,13 +1899,13 @@
       "warn": "Single source (photo caption)"
     },
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "FR": {
-    "checkedAt": "2026-11-27T06:52:39+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "France",
     "events": [
       {
@@ -2204,6 +2307,38 @@
         ],
         "title": "Higher-education and student march in Paris",
         "form": "street"
+      },
+      {
+        "date": "2026-11-28",
+        "title": "Marches against violence against women in more than 30 cities",
+        "cause": "Violence against women, cost of living, public services",
+        "org": "#NousToutes, Grève féministe (associations and unions), Collectif national des droits des femmes; CGT and CFDT leaders marched",
+        "off": 44500,
+        "orgc": null,
+        "paris": 12500,
+        "arrests": null,
+        "arrestsNote": "No national total; 11 arrests in Lyon and 20 in Toulouse (AFP)",
+        "policeInj": null,
+        "protInj": null,
+        "deaths": null,
+        "reach": "national",
+        "form": "street",
+        "extra": "Paris 12,500 per the police prefecture; organisers claimed 25,000 (#NousToutes) and 30,000 (Grève féministe) for their two Paris marches. Lyon 6,000, Lille 2,900, Bordeaux 2,400 per prefectures. An undeclared march in Marseille was dispersed with tear gas.",
+        "warn": "National figure is the Interior Ministry's as quoted by AFP/France 24; ministry release not found (checked: interieur.gouv.fr communiqués page, HTTP 403).",
+        "src": [
+          [
+            "France 24 (AFP/Reuters), 28 Nov 2026",
+            "https://www.france24.com/fr/france/20261128-une-nouvelle-journ%C3%A9e-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes"
+          ],
+          [
+            "Ouest-France, 28 Nov 2026 (12,500 in Paris per prefecture)",
+            "https://www.ouest-france.fr/societe/manifestation/manifestations-contre-les-violences-faites-aux-femmes-12-500-personnes-ont-defile-a-paris-selon-la-prefecture-de-police-31d9f61c-eb49-11f1-bb2d-c71dc7920c2a"
+          ],
+          [
+            "Euronews, 28 Nov 2026",
+            "https://www.euronews.com/2026/11/28/demonstrators-in-austria-france-and-italy-rally-to-end-violence-against-women"
+          ]
+        ]
       }
     ],
     "groups": [
@@ -2243,6 +2378,17 @@
         "short": "trade unions",
         "since": "Since 5 November",
         "type": "unions"
+      },
+      {
+        "name": "Feminist collectives (#NousToutes, Grève féministe)",
+        "short": "feminist groups",
+        "type": "citizens",
+        "since": "28 November",
+        "items": [
+          "Pass the comprehensive law against sexist and sexual violence",
+          "Equal pay",
+          "Lower cost of living and stronger public services"
+        ]
       }
     ],
     "next": "Eight public-service unions call a national strike and day of action on Tuesday 1 December over pay, and the CGT, CFDT and UNSA invite private-sector workers to join; student organisations say they will join that day. The government meets the unions again on 11 December.",
@@ -2318,9 +2464,9 @@
       "Cost of living",
       "Wages & minimum wage",
       "Public services",
-      "Tax fairness"
+      "Violence against women"
     ],
-    "screenedAt": "2026-11-27T06:52:39+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "story": [
       {
         "big": true,
@@ -2459,18 +2605,19 @@
         "title": "Acte IV: turnout falls, arrests continue"
       }
     ],
-    "summary": "Began in September as a high-school protest over teacher shortages and run-down schools, widened to the cost of living and, on 5 November, to wages and public services with the unions. Public-service unions, joined by the CGT and youth groups, struck again on 17 November for general pay rises, with 146,000 marchers by the official count, down from 575,000 on 5 November.",
+    "summary": "Began in September as a high-school protest over teacher shortages and run-down schools, widened to the cost of living and, on 5 November, to wages and public services with the unions. Public-service unions, joined by the CGT and youth groups, struck again on 17 November for general pay rises, with 146,000 marchers by the official count, down from 575,000 on 5 November. On 28 November, about 44,500 people marched in more than 30 cities against violence against women and the cost of living, by the Interior Ministry's count.",
     "themes": [
       "education",
       "cost",
       "wages",
-      "services"
+      "services",
+      "rights"
     ],
     "tier": "watch",
-    "updatedAt": "2026-11-27T06:52:39+01:00"
+    "updatedAt": "2026-12-01T06:48:36+01:00"
   },
   "GB": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "United Kingdom",
     "events": [
       {
@@ -2538,7 +2685,7 @@
     "reasons": [
       "NHS consultants' pay and conditions"
     ],
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "summary": "Consultants in England plan a 48-hour strike from 25 November, saying talks with the government on pay and conditions have stalled. The last large demonstration was a pro-Palestine march in London on 10 October.",
     "themes": [
       "wages",
@@ -2548,7 +2695,7 @@
     "updatedAt": "2026-11-17T06:51:42+01:00"
   },
   "GR": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Greece",
     "events": [
       {
@@ -2746,7 +2893,7 @@
       "Public-sector staffing",
       "Education funding"
     ],
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "summary": "Public-sector workers held a 24-hour nationwide strike on 25 November, called by ADEDY with hospital, teachers' and seafarers' unions, over pay, the 13th and 14th salaries, living costs and housing, with rallies in more than 60 cities. Students and teachers had protested over education funding and rents in October and November.",
     "themes": [
       "wages",
@@ -2759,7 +2906,7 @@
     "updatedAt": "2026-11-28T16:41:11+01:00"
   },
   "HR": {
-    "checkedAt": "2026-11-28T17:26:27+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Croatia",
     "events": [
       {
@@ -2907,7 +3054,7 @@
       "Education & health",
       "Patient abuse in psychiatric care"
     ],
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "summary": "Several thousand people rallied in Zagreb and about 1,000 in Rijeka on 21 November over the death of a patient allegedly beaten and smothered by staff at a psychiatric clinic, a day after students boycotted classes in about a dozen cities over living costs, housing and education. A civic initiative has called anti-corruption protests in several cities for 12 December.",
     "themes": [
       "cost",
@@ -2920,7 +3067,7 @@
     "updatedAt": "2026-11-28T17:26:27+01:00"
   },
   "HU": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Hungary",
     "events": [],
     "lastProtest": {
@@ -2935,13 +3082,13 @@
       "warn": "Single aggregator source"
     },
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "IE": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Ireland",
     "events": [
       {
@@ -3008,7 +3155,7 @@
     "reasons": [
       "Public sector pay"
     ],
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "story": [
       {
         "big": false,
@@ -3042,17 +3189,17 @@
     "updatedAt": "2026-11-13T06:41:14+01:00"
   },
   "IS": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Iceland",
     "events": [],
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "IT": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Italy",
     "events": [
       {
@@ -3204,6 +3351,37 @@
         "title": "Students, ANPI, CGIL and parties march from Liceo Einstein to the Statale in Milan",
         "warn": "No turnout figure in our sources",
         "form": "street"
+      },
+      {
+        "date": "2026-11-28",
+        "title": "Non Una Di Meno national march in Rome against gender violence",
+        "cause": "Violence against women, war",
+        "org": "Non Una Di Meno (feminist movement)",
+        "off": null,
+        "orgc": 100000,
+        "paris": null,
+        "arrests": null,
+        "policeInj": null,
+        "protInj": null,
+        "deaths": null,
+        "reach": "national",
+        "form": "street",
+        "extra": "Tenth national march, from Piazza della Repubblica, closing a week of actions for 25 November (sit-ins in 40 cities). A chant about a minister's late husband was condemned by PM Meloni and across parties.",
+        "warn": "About 100,000 is the organisers' figure as reported by ANSA; no police count found.",
+        "src": [
+          [
+            "ANSA, 28 Nov 2026",
+            "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/non-una-di-meno-in-piazza-siamo-100mila-e-rivendichiamo-futuro_545a55d2-603f-4aa4-bef5-baed169341da.html"
+          ],
+          [
+            "ANSA, 24 Nov 2026 (week of actions in 40 cities)",
+            "https://www.ansa.it/sito/notizie/speciali/25-novembre/2026/11/24/non-una-di-meno-per-il-25-novembre-sit-in-e-iniziative-in-40-citta_8cae99d6-2e9b-4a47-8352-902d3556cc4b.html"
+          ],
+          [
+            "Euronews, 28 Nov 2026",
+            "https://www.euronews.com/2026/11/28/demonstrators-in-austria-france-and-italy-rally-to-end-violence-against-women"
+          ]
+        ]
       }
     ],
     "groups": [
@@ -3230,6 +3408,17 @@
         "short": "grassroots unions",
         "since": "4 December strike call",
         "type": "unions"
+      },
+      {
+        "name": "Non Una Di Meno",
+        "short": "feminist movement",
+        "type": "citizens",
+        "since": "28 November",
+        "items": [
+          "End patriarchal violence against women",
+          "Keep femicide treated as a specific crime",
+          "Against war"
+        ]
       }
     ],
     "next": "Grassroots unions (CUB, SGB, SI Cobas, Unicobas, ADL Varese, SBM, SGC) hold a 24-hour general strike across public and private sectors on Friday 4 December. The CGIL will join a health-sector demonstration in Rome on 5 December and holds a demonstration for the South in Cosenza on 12 December (Il Sole 24 Ore).",
@@ -3281,9 +3470,10 @@
       "Wages & pensions",
       "Cost of living",
       "Budget law",
-      "Military spending"
+      "Military spending",
+      "Violence against women"
     ],
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "story": [
       {
         "big": true,
@@ -3301,18 +3491,19 @@
         "title": "Cost-of-living marches"
       }
     ],
-    "summary": "The CGIL union is mobilising against the Meloni government's budget law over wages, pensions and public services; its general strike on 20 November drew about 1.5 million people in more than 100 cities by the union's count. Grassroots unions strike again on 4 December.",
+    "summary": "The CGIL union is mobilising against the Meloni government's budget law over wages, pensions and public services; its general strike on 20 November drew about 1.5 million people in more than 100 cities by the union's count. Grassroots unions strike again on 4 December. Non Una Di Meno marched in Rome on 28 November against gender violence (about 100,000 per organisers).",
     "themes": [
       "wages",
       "austerity",
       "cost",
-      "war"
+      "war",
+      "rights"
     ],
     "tier": "watch",
-    "updatedAt": "2026-11-24T22:32:25+01:00"
+    "updatedAt": "2026-12-01T06:48:36+01:00"
   },
   "LT": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Lithuania",
     "events": [
       {
@@ -3320,7 +3511,7 @@
         "cause": "Teachers' pay",
         "date": "2026-11-16",
         "deaths": null,
-        "extra": "LŠDPS says about 4,000 education workers in 222 institutions joined; 14 more schools joined on 23 November (LRT). Other major education unions did not join. On 24 November PM Mindaugas Sinkevičius met the union and said he could not promise higher pay beyond the ministry's existing budget; the strike continues (about 3,000 teachers per LRT).",
+        "extra": "LŠDPS says about 4,000 education workers in 222 institutions joined; 14 more schools joined on 23 November (LRT). Other major education unions did not join. On 24 November PM Mindaugas Sinkevičius met the union and said he could not promise higher pay beyond the ministry's existing budget; the strike continues (about 3,000 teachers per LRT). On 30 November talks with Education Minister Raminta Popovienė failed; the union said about 150 schools and 1,500 teachers were still on strike (LRT).",
         "off": null,
         "org": "Lithuanian Education Workers' Trade Union (LŠDPS)",
         "orgc": 4000,
@@ -3344,6 +3535,10 @@
           [
             "LRT, 24 Nov 2026",
             "https://www.lrt.lt/naujienos/svietimas/45/3124284/navickas-po-susitikimo-su-premjeru-nemanome-kad-mokytojai-praskolino-lietuva"
+          ],
+          [
+            "LRT, 30 Nov 2026",
+            "https://www.lrt.lt/naujienos/svietimas/45/3130235/profesines-sajungos-lyderis-streikas-tesiamas-ministre-faktiskai-tyciojasi-is-mokytoju"
           ]
         ],
         "title": "Indefinite national teachers' strike begins",
@@ -3363,15 +3558,15 @@
         "type": "professions"
       }
     ],
-    "next": "The strike is open-ended; after meeting PM Mindaugas Sinkevičius on 24 November without a deal, the union goes to the Seimas education committee on 25 November. A joint rally with other unions was mentioned for 1 December (not confirmed in our sources).",
+    "next": "The strike is open-ended; the LŠDPS union holds a rally by the Seimas on Tuesday 1 December (12:00–13:00, capped at 1,000 people by the city), which other unions may join, while lobbying MPs during the budget vote.",
     "pressure": {
-      "assessedAt": "2026-11-24",
+      "assessedAt": "2026-12-01",
       "crackdown": false,
       "demand": "policy",
       "demandNote": "teachers' pay rise of at least 10%",
       "opposition": false,
       "response": "talks",
-      "responseNote": "PM met the union on 24 November; any rise only within the ministry's existing budget, no deal yet",
+      "responseNote": "minister offered to review the teachers' pay system by next September; no extra 2027 money, talks failed on 30 November",
       "src": [
         [
           "Alkas.lt, 16 Nov 2026",
@@ -3384,55 +3579,74 @@
         [
           "LRT, 24 Nov 2026",
           "https://www.lrt.lt/naujienos/svietimas/45/3124284/navickas-po-susitikimo-su-premjeru-nemanome-kad-mokytojai-praskolino-lietuva"
+        ],
+        [
+          "LRT, 30 Nov 2026",
+          "https://www.lrt.lt/naujienos/svietimas/45/3130235/profesines-sajungos-lyderis-streikas-tesiamas-ministre-faktiskai-tyciojasi-is-mokytoju"
         ]
       ]
     },
     "reasons": [
       "Teachers' pay"
     ],
-    "screenedAt": "2026-11-27T06:49:44+01:00",
-    "summary": "The LŠDPS teachers' union began an indefinite national strike on 16 November, demanding at least a 10% pay rise from 2027; the draft budget offers 7.56%.",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
+    "summary": "The LŠDPS teachers' union has been on an indefinite national strike since 16 November, demanding at least a 10% pay rise from 2027; the draft budget offers 7.56%, and participation has fallen to about 1,500 teachers by the union's count.",
     "themes": [
       "wages",
       "education"
     ],
     "tier": "watch",
-    "updatedAt": "2026-11-24T22:29:48+01:00"
+    "updatedAt": "2026-12-01T06:48:36+01:00",
+    "nextDate": "2026-12-01",
+    "nextReach": "local",
+    "nextFor": {
+      "by": "Lithuanian Education Workers' Trade Union (LŠDPS)",
+      "demands": [
+        "Raise teachers' pay coefficients by 10% from January",
+        "Make the 5.5% supplement for the new curricula permanent"
+      ],
+      "src": [
+        [
+          "LRT, 30 Nov 2026",
+          "https://www.lrt.lt/naujienos/svietimas/45/3130235/profesines-sajungos-lyderis-streikas-tesiamas-ministre-faktiskai-tyciojasi-is-mokytoju"
+        ]
+      ]
+    }
   },
   "LV": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Latvia",
     "events": [],
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "MD": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Moldova",
     "events": [],
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "ME": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Montenegro",
     "events": [],
     "groups": [],
     "next": "No new date announced in our sources yet.",
     "reasons": [],
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "summary": "",
     "themes": [],
     "tier": "screen"
   },
   "MK": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "North Macedonia",
     "events": [],
     "lastProtest": {
@@ -3446,13 +3660,13 @@
       "title": "Trade union blockade of Parliament in Skopje over wages"
     },
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "NL": {
-    "checkedAt": "2026-11-27T06:54:46+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Netherlands",
     "events": [
       {
@@ -3594,7 +3808,7 @@
       "Working conditions in public transport",
       "Collective agreements"
     ],
-    "screenedAt": "2026-11-27T06:54:46+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "summary": "Regional bus and train drivers struck nationwide on 23 and 24 November over their collective agreement, and FNV and CNV have called more strike days in December. Earlier, a \"Gen Z\" youth protest in The Hague turned chaotic on 31 October and ANWB staff struck on 9 November.",
     "themes": [
       "wages"
@@ -3603,7 +3817,7 @@
     "updatedAt": "2026-11-27T06:54:46+01:00"
   },
   "NO": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Norway",
     "events": [
       {
@@ -3669,7 +3883,7 @@
       "Postal service cuts",
       "Jobs"
     ],
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "summary": "Fagforbundet held its first nationwide political strike on 16 November against 2027 budget cuts that would cut about 2,000 of 3,000 postal delivery jobs, with rallies at 40 locations.",
     "themes": [
       "services",
@@ -3679,7 +3893,7 @@
     "updatedAt": "2026-11-20T06:49:10+01:00"
   },
   "PL": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Poland",
     "events": [
       {
@@ -3736,7 +3950,7 @@
     "reasons": [
       "Abortion rights"
     ],
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "summary": "Thousands of women protested in Warsaw and about 25 other cities on 22 October, the sixth anniversary of the near-total abortion ban, against stalled reforms.",
     "themes": [
       "rights"
@@ -3745,7 +3959,7 @@
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "PT": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Portugal",
     "events": [
       {
@@ -4014,7 +4228,7 @@
       "Cost of living",
       "Housing"
     ],
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "story": [
       {
         "big": true,
@@ -4078,7 +4292,7 @@
     "updatedAt": "2026-11-27T06:49:44+01:00"
   },
   "RO": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Romania",
     "events": [],
     "lastProtest": {
@@ -4093,13 +4307,13 @@
       "warn": "Single aggregator source"
     },
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "RS": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Serbia",
     "events": [],
     "lastProtest": {
@@ -4114,7 +4328,7 @@
     },
     "next": "No new date announced in our sources yet.",
     "reasons": [],
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "src": [
       [
         "CNN, 25 Oct 2026",
@@ -4127,7 +4341,7 @@
     "updatedAt": "2026-11-09T08:00:00+01:00"
   },
   "SE": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Sweden",
     "events": [],
     "lastProtest": {
@@ -4141,13 +4355,13 @@
       "title": "About ten thousand marched in Stockholm for stronger climate action a month before the election"
     },
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "SI": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Slovenia",
     "events": [],
     "lastProtest": {
@@ -4162,13 +4376,13 @@
       "warn": "Single source (Wikipedia list)"
     },
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "SK": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Slovakia",
     "events": [
       {
@@ -4236,7 +4450,7 @@
       "Ties with Russia",
       "Rule of law & freedoms"
     ],
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "summary": "Opposition parties led by Progressive Slovakia rallied on 17 November, the Velvet Revolution anniversary, in Bratislava and dozens of other towns against the Fico government, angered by the foreign minister's trip to Moscow to renew economic ties and by what they call curbs on freedoms.",
     "themes": [
       "governance",
@@ -4246,44 +4460,89 @@
     "updatedAt": "2026-11-20T06:49:10+01:00"
   },
   "TR": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Türkiye",
-    "events": [],
+    "events": [
+      {
+        "date": "2026-11-29",
+        "title": "\"Justice, bread, freedom\" union rally at Kartal Square, Istanbul",
+        "cause": "Poverty, corruption, wages and tax fairness, workplace deaths",
+        "org": "14 DİSK-affiliated unions led by Birleşik Metal-İş, backed by more than 130 parties and organisations",
+        "off": null,
+        "orgc": null,
+        "paris": null,
+        "arrests": null,
+        "policeInj": null,
+        "protInj": null,
+        "deaths": null,
+        "reach": "local",
+        "minor": true,
+        "form": "street",
+        "extra": "Thousands to tens of thousands per left-leaning dailies (BirGün, Evrensel); no official count. No police intervention reported.",
+        "warn": "Only partisan press sources so far.",
+        "src": [
+          [
+            "Evrensel, 29 Nov 2026",
+            "https://www.evrensel.net/haber/6011670/konfederasyon-sinirlarini-asan-bulusma-kartal-da-birlesik-mucadelenin-isaret-fisegi"
+          ],
+          [
+            "BirGün, 29 Nov 2026",
+            "https://www.birgun.net/haber/yoksulluga-ve-somuruye-karsi-kitlesel-miting-binlerce-yurttas-kartal-meydani-nda-749078"
+          ]
+        ]
+      }
+    ],
     "lastProtest": {
-      "date": "2026-05-01",
+      "date": "2026-11-29",
       "src": [
         [
-          "Columbia Global Freedom of Expression",
-          "https://globalfreedomofexpression.columbia.edu/?p=175826"
+          "Evrensel, 29 Nov 2026",
+          "https://www.evrensel.net/haber/6011670/konfederasyon-sinirlarini-asan-bulusma-kartal-da-birlesik-mucadelenin-isaret-fisegi"
         ]
       ],
-      "title": "May Day protests in Istanbul under heavy police restrictions",
-      "warn": "Single source"
+      "title": "Union rally against poverty and corruption at Kartal Square, Istanbul",
+      "warn": "Partisan press sources only"
     },
-    "next": "DİSK-affiliated unions call a rally against poverty and corruption at Kartal Square, Istanbul, on 29 November, backed by local branches of five confederations. DİSK, KESK, TMMOB and TTB also call a rally in Ankara on Saturday 12 December for a pro-worker budget and decent wages.",
-    "nextDate": "2026-11-29",
+    "next": "DİSK, KESK, TMMOB and TTB call a rally at Tandoğan Square in Ankara on Saturday 12 December against the 2027 budget and for decent wages.",
+    "nextDate": "2026-12-12",
     "nextFor": {
-      "by": "DİSK-affiliated unions, supported by the Gebze union alliance",
+      "by": "Confederations DİSK and KESK with the engineers' chamber union TMMOB and the Turkish Medical Association (TTB)",
       "demands": [
-        "Against poverty and corruption",
-        "A living wage instead of the minimum wage",
-        "End workplace deaths"
+        "A 2027 budget built around people's needs",
+        "Wages that allow a dignified life",
+        "Move interest spending to workers, retirees and public services",
+        "Free school meals and quality health care and education"
       ],
       "src": [
         [
-          "Evrensel, 11 Nov 2026",
-          "https://www.evrensel.net/haber/6008969/bes-konfederasyonun-subeleri-tek-ses-once-gebzede-29-kasimda-kartalda"
+          "Karar, 6 Nov 2026",
+          "https://www.karar.com/guncel-haberler/2027-butcesine-karsi-meslek-orgutleri-ve-konfederasyonlar-harekete-2082668"
+        ],
+        [
+          "Evrensel, 29 Nov 2026",
+          "https://www.evrensel.net/haber/6011670/konfederasyon-sinirlarini-asan-bulusma-kartal-da-birlesik-mucadelenin-isaret-fisegi"
         ]
       ]
     },
     "nextReach": "local",
-    "screenedAt": "2026-11-27T06:49:44+01:00",
-    "summary": "",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
+    "summary": "Unions rallied in Istanbul on 29 November against poverty and corruption and for fair taxes, wages and an end to workplace deaths; a union rally against the 2027 budget is called in Ankara on 12 December.",
     "tier": "screen",
-    "updatedAt": "2026-11-24T06:53:58+01:00"
+    "updatedAt": "2026-12-01T06:48:36+01:00",
+    "reasons": [
+      "Poverty",
+      "Wages",
+      "Corruption",
+      "Workplace deaths"
+    ],
+    "themes": [
+      "cost",
+      "wages",
+      "governance"
+    ]
   },
   "UA": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Ukraine",
     "events": [
       {
@@ -4333,7 +4592,7 @@
       "Winter heating and power preparations in Kyiv",
       "Accountability of city leadership"
     ],
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "summary": "Hundreds rallied in Kyiv on 17 October demanding Mayor Vitali Klitschko resign over the city's winter preparations. Protest takes place under martial law.",
     "themes": [
       "services",
@@ -4343,7 +4602,7 @@
     "updatedAt": "2026-11-27T06:49:44+01:00"
   },
   "XK": {
-    "checkedAt": "2026-11-27T06:49:44+01:00",
+    "checkedAt": "2026-12-01T06:48:36+01:00",
     "country": "Kosovo",
     "events": [
       {
@@ -4376,7 +4635,7 @@
     "reasons": [
       "War-crimes verdicts (reported)"
     ],
-    "screenedAt": "2026-11-27T06:49:44+01:00",
+    "screenedAt": "2026-12-01T06:48:36+01:00",
     "summary": "Protesters clashed with police in Pristina on 5 October, with police using tear gas and water cannon; reports link the protest to war-crimes verdicts, and a separate demonstration took place near parliament on 6 October before the presidential vote.",
     "themes": [
       "governance"

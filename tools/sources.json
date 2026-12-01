@@ -289,7 +289,9 @@
       "euronews.al"
     ],
     "crowdCount": "unknown",
-    "notes": []
+    "notes": [
+      "euronews.al articles can be opened and carry Health Ministry injury and police arrest figures; independent.co.uk, smh.com.au and bignewsnetwork.com refuse automated readers (1 Dec 2026)."
+    ]
   },
   "AT": {
     "official": [
@@ -601,7 +603,8 @@
     ],
     "crowdCount": "official",
     "notes": [
-      "interieur.gouv.fr answers HTTP 403 to automated readers (checked 10 Nov 2026): use the ministry figures as quoted by AFP, franceinfo or Le Monde, citing that article, and keep trying the listing pages."
+      "interieur.gouv.fr answers HTTP 403 to automated readers (checked 10 Nov 2026): use the ministry figures as quoted by AFP, franceinfo or Le Monde, citing that article, and keep trying the listing pages.",
+      "ouest-france.fr article pages answered HTTP 403 (1 Dec 2026); france24.com (AFP copy) can be opened and quotes Interior Ministry national counts."
     ]
   },
   "GB": {
@@ -989,7 +992,9 @@
     ],
     "press": [],
     "crowdCount": "unknown",
-    "notes": []
+    "notes": [
+      "Union rallies (DİSK, KESK) are covered mainly by evrensel.net and birgun.net (left-leaning); karar.com can be opened for announcements (1 Dec 2026)."
+    ]
   },
   "UA": {
     "official": [
