@@ -366,20 +366,20 @@ def home_static(data, path="index.html"):
     nat = lambda e: e.get("reach") != "local"
     week = [data[c]["country"] for c in watch if any(nat(e) and 0 <= age(e["date"]) < 7 for e in recent[c])]
     crowd = lambda e: 0 if e.get("form") == "strike" else size(e)          # people on strike are not a crowd
-    peak = max(((crowd(e), c, e) for c in watch for e in recent[c] if crowd(e)), default=None, key=lambda t: t[0])
+    peak = max(((e["off"], c, e) for c in watch for e in recent[c] if crowd(e) and e.get("off")), default=None, key=lambda t: t[0])   # official counts only
     start = R - timedelta(days=6)
     line = ("National protest days in " + ", ".join(E(n) for n in week) + "." if week
             else "No national protest day reported in the last 7 days.")
     if peak:
         n, c, e = peak
-        line += f" Largest crowd in the last 30 days: {E(data[c]['country'])}, {n:,} people ({E(long_date(e['date']))})."
+        line += f" Largest official count in the last 30 days: {E(data[c]['country'])}, {n:,} people ({E(long_date(e['date']))})."
     # plain list rows, in the same layout as the live list (it replaces them as soon as the page loads)
     tiles = ['<div class="row head" aria-hidden="true"><span>#</span><span>Country</span><span>Protest days</span>'
-             '<span>Largest crowd</span><span>Why</span><span>Latest protest</span><span>Next date</span></div>']
+             '<span>Largest crowd (official count)</span><span>Why</span><span>Latest protest</span><span>Next date</span></div>']
     for k, c in enumerate(watch, 1):
         x = data[c]; ev = sorted(x.get("events") or [], key=lambda e: e["date"], reverse=True)
         n = len(recent[c]); last = ev[0] if ev else None
-        pk = max((e for e in recent[c] if size(e)), key=size, default=None)
+        pk = max((e for e in recent[c] if e.get("off")), key=size, default=None) or max((e for e in recent[c] if size(e)), key=size, default=None)   # official counts first
         nxt = f'Next {long_date(x["nextDate"])}' if x.get("nextDate") and x["nextDate"] >= ref else ""
         tiles.append(f'<div class="row{" hot" if n >= 3 else ""}" data-c="{c}"><span class="no">{k}</span>'
                      f'<a class="ctry" href="c/{c.lower()}/" title="Protests in {"the " if c in EN_THE else ""}{E(x["country"])}">{E(x["country"])}</a>'
