@@ -774,7 +774,8 @@
     "crowdCount": "unknown",
     "notes": [
       "The default wires (reuters.com, apnews.com, afp.com) cannot be read from the sandbox (17 Nov 2026); LRT (lrt.lt, public broadcaster, carries BNS) covers strikes and can be opened, and alkas.lt reported the 16 Nov teachers' strike.",
-      "Profile has no wire/press domains; default wires refuse automated readers (20 Nov 2026). LRT (lrt.lt) articles are readable and cite BNS figures."
+      "Profile has no wire/press domains; default wires refuse automated readers (20 Nov 2026). LRT (lrt.lt) articles are readable and cite BNS figures.",
+      "Respublika.lt republishes Elta agency reports (byline 'Elta'); LRT (lrt.lt) is the public broadcaster for teachers' strike coverage."
     ]
   },
   "LV": {

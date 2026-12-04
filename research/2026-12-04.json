@@ -1,0 +1,647 @@
+{
+  "date": "2026-12-04",
+  "sweep": [
+    {
+      "q": "general strike called December 2026 Europe unions",
+      "lang": "en"
+    },
+    {
+      "q": "grève 2 décembre 2026 manifestants selon le ministère de l'Intérieur",
+      "lang": "fr"
+    },
+    {
+      "q": "huelga general convocada diciembre 2026 sindicatos manifestación",
+      "lang": "es"
+    },
+    {
+      "q": "sciopero generale 4 dicembre 2026 adesione cortei",
+      "lang": "it"
+    },
+    {
+      "q": "Generalstreik Warnstreik bundesweit Demonstration Dezember 2026",
+      "lang": "de"
+    },
+    {
+      "q": "greve geral nacional dezembro 2026 sindicatos convocam",
+      "lang": "pt"
+    },
+    {
+      "q": "thousands march protesters demand resignation Balkans December 2026",
+      "lang": "en"
+    },
+    {
+      "q": "national strike protest Nordic Baltic Central Europe Ukraine Türkiye December 2026",
+      "lang": "en"
+    }
+  ],
+  "calendars": [
+    {
+      "country": "IT",
+      "url": "https://scioperi.mit.gov.it/mit2/public/scioperi",
+      "ok": false,
+      "note": "Connection closed by the proxy (as on recent runs); press calendars citing the FS note confirm the 24-hour general strike on Friday 4 December (rail 21:00 Thu to 21:00 Fri)."
+    },
+    {
+      "country": "IT",
+      "url": "https://www.commissionegaranziasciopero.it/",
+      "ok": false,
+      "note": "Connection closed by the proxy; 4 December strike confirmed via press search (Affaritaliani, QuiFinanza, ANSA headlines)."
+    }
+  ],
+  "quick": {
+    "AL": {
+      "q": "protesta Tiranë dhjetor 2026 opozita studentët",
+      "lang": "sq",
+      "found": "Nothing new after the 28-29 November clashes in Tirana."
+    },
+    "AT": {
+      "q": "Demonstration Kundgebung Wien Streik Dezember 2026",
+      "lang": "de",
+      "found": "GPF warning strike and demo at A1, Praterstern Vienna, 2 Dec (local)."
+    },
+    "BA": {
+      "q": "protest Sarajevo Banja Luka štrajk decembar 2026",
+      "lang": "bs",
+      "found": "Nothing dated late November or December 2026."
+    },
+    "BE": {
+      "q": "manifestation grève Bruxelles décembre 2026 syndicats",
+      "lang": "fr",
+      "found": "Non-profit sector national demonstration still set for 10 Dec; skeyes strike notice from 9 Dec."
+    },
+    "BG": {
+      "q": "протест София декември 2026 стачка",
+      "lang": "bg",
+      "found": "Nothing for December 2026 (results were December 2025)."
+    },
+    "CH": {
+      "q": "Demonstration Kundgebung Bern Zürich Streik Dezember 2026",
+      "lang": "de",
+      "found": "Nothing new since the 20 November youth strike."
+    },
+    "CY": {
+      "q": "διαδήλωση απεργία Λευκωσία Δεκέμβριος 2026",
+      "lang": "el",
+      "found": "Nothing after the education support staff strike was suspended in November."
+    },
+    "CZ": {
+      "q": "Milion chvilek 2. prosince 2026 protest okna demonstrace",
+      "lang": "cs",
+      "found": "2 Dec 'warning' was a window-sign action; no report of street gatherings."
+    },
+    "DE": {
+      "q": "Demonstration Streik Kundgebung Deutschland 2. Dezember 2026 Tausende",
+      "lang": "de",
+      "found": "Nothing national since 20 November."
+    },
+    "DK": {
+      "q": "demonstration strejke København december 2026",
+      "lang": "da",
+      "found": "Nothing new; OK26 public-sector bargaining starts in December."
+    },
+    "EE": {
+      "q": "meeleavaldus streik Tallinn detsember 2026",
+      "lang": "et",
+      "found": "Nothing for December 2026."
+    },
+    "ES": {
+      "q": "manifestación huelga diciembre 2026 España convocatoria tras elecciones",
+      "lang": "es",
+      "found": "No national date; PP won the 29 Nov election, needs Vox; regional/sector stoppages only."
+    },
+    "FI": {
+      "q": "mielenosoitus lakko joulukuu 2026",
+      "lang": "fi",
+      "found": "Only an unconfirmed foreign report of one-day strikes from 4 Dec; nothing confirmed by Finnish sources."
+    },
+    "FR": {
+      "q": "grève fonction publique 1er décembre manifestants selon le ministère de l'Intérieur CGT",
+      "lang": "fr",
+      "found": "1 Dec public-service strike: 48,000 (ministry) / 100,000 (CGT); unions meet the PM on 11 Dec."
+    },
+    "GB": {
+      "q": "protest march strike London UK December 2026 thousands",
+      "lang": "en",
+      "found": "Nothing for December 2026."
+    },
+    "GR": {
+      "q": "απεργία συλλαλητήριο Δεκέμβριος 2026 ΑΔΕΔΥ ΓΣΕΕ",
+      "lang": "el",
+      "found": "Labour centres and PAME call a Syntagma rally on 15 Dec, budget vote day."
+    },
+    "HR": {
+      "q": "prosvjed štrajk prosinac 2026 Zagreb",
+      "lang": "hr",
+      "found": "Nothing new; 12 Dec anti-corruption protests remain on file."
+    },
+    "HU": {
+      "q": "tüntetés sztrájk Budapest december 2026",
+      "lang": "hu",
+      "found": "Nothing for December 2026."
+    },
+    "IE": {
+      "q": "protest strike Ireland December 2026 Dublin march",
+      "lang": "en",
+      "found": "IFA farmers' rallies against CAP cuts announced for 14-16 Dec (Galway, Cork, Dublin)."
+    },
+    "IS": {
+      "q": "mótmæli verkfall desember 2026",
+      "lang": "is",
+      "found": "Nothing confirmed for December 2026."
+    },
+    "IT": {
+      "q": "sciopero generale 4 dicembre 2026 adesione cortei",
+      "lang": "it",
+      "found": "Grassroots unions' 24-hour general strike today, 4 Dec, marches in 11 cities; no turnout yet."
+    },
+    "LT": {
+      "q": "mokytojų streikas mitingas prie Seimo gruodžio 1",
+      "lang": "lt",
+      "found": "1 Dec teachers' rally by the Seimas, several hundred (Elta); strike continues."
+    },
+    "LV": {
+      "q": "protests streiks Rīga decembris 2026",
+      "lang": "lv",
+      "found": "Nothing for December 2026."
+    },
+    "MD": {
+      "q": "protest Chișinău grevă decembrie 2026",
+      "lang": "ro",
+      "found": "Nothing for December 2026."
+    },
+    "ME": {
+      "q": "protest Podgorica štrajk decembar 2026",
+      "lang": "sr",
+      "found": "Nothing for December 2026."
+    },
+    "MK": {
+      "q": "протест Скопје штрајк декември 2026",
+      "lang": "mk",
+      "found": "Nothing for December 2026."
+    },
+    "NL": {
+      "q": "staking streekvervoer 3 december 2026 FNV",
+      "lang": "nl",
+      "found": "3-4 Dec regional transport strikes suspended after a negotiated result on 1 Dec."
+    },
+    "NO": {
+      "q": "demonstrasjon streik Oslo desember 2026",
+      "lang": "no",
+      "found": "Nothing for December 2026."
+    },
+    "PL": {
+      "q": "protest demonstracja strajk Warszawa grudzień 2026",
+      "lang": "pl",
+      "found": "Nothing for December 2026."
+    },
+    "PT": {
+      "q": "greve nacional saúde escolas 30 novembro 2026 adesão",
+      "lang": "pt",
+      "found": "30 Nov national strike of health workers and non-teaching staff; FESINAP strike called for 2 Dec."
+    },
+    "RO": {
+      "q": "protest grevă București decembrie 2026 sindicate",
+      "lang": "ro",
+      "found": "Nothing confirmed for December 2026."
+    },
+    "RS": {
+      "q": "protest studenti Beograd decembar 2026",
+      "lang": "sr",
+      "found": "Nothing for December 2026 (results were December 2025)."
+    },
+    "SE": {
+      "q": "demonstration strejk Stockholm december 2026",
+      "lang": "sv",
+      "found": "Counter-protest of a few hundred against a far-right torchlight march, Stockholm, 30 Nov (local)."
+    },
+    "SI": {
+      "q": "protest stavka Ljubljana december 2026",
+      "lang": "sl",
+      "found": "Nothing confirmed for December 2026."
+    },
+    "SK": {
+      "q": "protest zhromaždenie Bratislava december 2026",
+      "lang": "sk",
+      "found": "Nothing new since 17 November."
+    },
+    "TR": {
+      "q": "protesto eylem grev Aralık 2026 DİSK KESK miting",
+      "lang": "tr",
+      "found": "12 Dec Ankara rally still on; 29 Nov Kartal rally already on file."
+    },
+    "UA": {
+      "q": "акція протесту мітинг Київ грудень 2026",
+      "lang": "uk",
+      "found": "Nothing for December 2026."
+    },
+    "XK": {
+      "q": "protestë Prishtinë dhjetor 2026 grevë",
+      "lang": "sq",
+      "found": "Nothing for December 2026."
+    }
+  },
+  "candidates": [
+    {
+      "country": "FR",
+      "date": "2026-12-01",
+      "title": "Public-service strike day over pay",
+      "kind": "held",
+      "reach": "national",
+      "rule": "strike nationwide",
+      "searches": [
+        {
+          "q": "grève fonction publique 1er décembre manifestants selon le ministère de l'Intérieur CGT",
+          "lang": "fr"
+        },
+        {
+          "q": "intersyndicale fonction publique après 1er décembre suite mobilisation 11 décembre Lecornu syndicats",
+          "lang": "fr"
+        },
+        {
+          "q": "grève 2 décembre 2026 manifestants selon le ministère de l'Intérieur",
+          "lang": "fr"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.franceinfo.fr/economie/greve/direct-greve-du-1er-decembre-des-mobilisations-prevues-dans-plus-de-150-villes-de-france-a-l-appel-notamment-de-la-cgt-et-de-la-cfdt_8308092.html",
+          "ok": true
+        },
+        {
+          "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse",
+          "ok": false
+        },
+        {
+          "url": "https://www.interieur.gouv.fr/actualites/actualites-du-ministere",
+          "ok": false
+        }
+      ],
+      "outcome": "added event",
+      "answers": {
+        "what": "ok",
+        "size": "ok",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "gap",
+        "response": "ok"
+      },
+      "gaps": [
+        "No new national date; unions meet the PM on 11 December",
+        "Ministry release not found (both listings refuse automated readers); figures as quoted by franceinfo"
+      ]
+    },
+    {
+      "country": "PT",
+      "date": "2026-11-30",
+      "title": "24-hour national strike of health workers and non-teaching school staff",
+      "kind": "held",
+      "reach": "national",
+      "rule": "strike nationwide",
+      "searches": [
+        {
+          "q": "greve nacional saúde escolas 30 novembro 2026 adesão",
+          "lang": "pt"
+        },
+        {
+          "q": "greve função pública 2 dezembro 2026 FESINAP adesão",
+          "lang": "pt"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.dn.pt/sociedade/sindicato-diz-que-greve-na-sade-atingiu-80-de-adeso-e-nos-no-docentes-70",
+          "ok": true
+        },
+        {
+          "url": "https://www.plataformamedia.com/2026/11/30/trabalhadores-da-saude-e-da-educacao-cumprem-greve-nacional-em-portugal/",
+          "ok": false
+        }
+      ],
+      "outcome": "added event",
+      "answers": {
+        "what": "ok",
+        "size": "gap",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "ok",
+        "response": "gap"
+      },
+      "gaps": [
+        "Only union adhesion figures",
+        "No government response reported"
+      ]
+    },
+    {
+      "country": "PT",
+      "date": "2026-12-02",
+      "title": "FESINAP 24-hour public administration strike",
+      "kind": "held",
+      "reach": "national",
+      "rule": "strike nationwide",
+      "searches": [
+        {
+          "q": "greve função pública 2 dezembro 2026 FESINAP adesão",
+          "lang": "pt"
+        },
+        {
+          "q": "greve administração pública quarta-feira 2 dezembro FESINAP escolas fechadas Lusa",
+          "lang": "pt"
+        },
+        {
+          "q": "rtp greve função pública 2 dezembro 2026",
+          "lang": "pt"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.rtp.pt/noticias/economia/hoje-e-dia-de-greve-nacional-na-funcao-publica_n1780396",
+          "ok": true
+        }
+      ],
+      "outcome": "dropped: no report that the 2 December strike took place or of its turnout found; mentioned in next, to recheck next run",
+      "answers": {
+        "what": "gap",
+        "size": "gap",
+        "who": "ok",
+        "demands": "gap",
+        "why": "gap",
+        "next": "gap",
+        "response": "gap"
+      },
+      "gaps": [
+        "No post-strike report found"
+      ]
+    },
+    {
+      "country": "NL",
+      "date": "2026-12-03",
+      "title": "Regional public transport strikes (3-4 December)",
+      "kind": "announced",
+      "reach": "national",
+      "rule": "strike nationwide",
+      "searches": [
+        {
+          "q": "staking streekvervoer 3 december 2026 FNV",
+          "lang": "nl"
+        },
+        {
+          "q": "FNV onderhandelingsresultaat streekvervoer stakingen van de baan december",
+          "lang": "nl"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.fnv.nl/nieuwsbericht/sectornieuws/vervoer/2026/11/onderhandelingsresultaat-streekvervoer-stakingen-v",
+          "ok": true
+        },
+        {
+          "url": "https://nos.nl/l/2470474",
+          "ok": true
+        }
+      ],
+      "outcome": "dropped: strikes suspended after a negotiated result on 1 December; nextDate removed",
+      "answers": {
+        "what": "ok",
+        "size": "n/a",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "ok",
+        "response": "ok"
+      },
+      "gaps": []
+    },
+    {
+      "country": "CZ",
+      "date": "2026-12-02",
+      "title": "Milion chvilek nationwide 'warning' (signs in windows)",
+      "kind": "announced",
+      "reach": "national",
+      "rule": "3+ cities, common call",
+      "searches": [
+        {
+          "q": "Milion chvilek 2. prosince 2026 protest okna demonstrace",
+          "lang": "cs"
+        },
+        {
+          "q": "Milion chvilek výstraha 16:36 proběhla středa ČT24 Minář",
+          "lang": "cs"
+        },
+        {
+          "q": "\"Milion chvilek\" prosinec 2026 výstraha nápisy v oknech politici",
+          "lang": "cs"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://ct24.ceskatelevize.cz/tema/milion-chvilek-22588",
+          "ok": true
+        }
+      ],
+      "outcome": "dropped: symbolic window-sign action, no street gathering reported; nextDate removed",
+      "answers": {
+        "what": "ok",
+        "size": "n/a",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "gap",
+        "response": "ok"
+      },
+      "gaps": [
+        "No new date announced"
+      ]
+    },
+    {
+      "country": "IT",
+      "date": "2026-12-04",
+      "title": "Grassroots unions' 24-hour general strike",
+      "kind": "announced",
+      "reach": "national",
+      "rule": "strike nationwide",
+      "searches": [
+        {
+          "q": "sciopero generale 4 dicembre 2026 adesione cortei",
+          "lang": "it"
+        },
+        {
+          "q": "sciopero generale oggi 4 dicembre cortei Milano Roma sindacati di base",
+          "lang": "it"
+        },
+        {
+          "q": "ansa sciopero generale 4 dicembre 2026 Cub Sgb SiCobas",
+          "lang": "it"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.ansa.it/",
+          "ok": true
+        }
+      ],
+      "outcome": "kept nextDate: strike under way today (run at 06:45); turnout to be recorded next run",
+      "answers": {
+        "what": "ok",
+        "size": "gap",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "ok",
+        "response": "gap"
+      },
+      "gaps": [
+        "Strike is today; no turnout yet",
+        "No government response yet"
+      ]
+    },
+    {
+      "country": "LT",
+      "date": "2026-12-01",
+      "title": "Teachers' rally by the Seimas",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "LRT mokytojų mitingas prie Seimo gruodžio 1 profsąjungos",
+          "lang": "lt"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.respublika.lt/lt/naujienos/lietuva/kitos-lietuvos-zinios/nepriklausomybes-aiksteje-mokytoju-skanduotes-ministrei---geda/",
+          "ok": true
+        }
+      ],
+      "outcome": "added event (local: several hundred in Vilnius); nextDate removed"
+    },
+    {
+      "country": "AT",
+      "date": "2026-12-02",
+      "title": "A1 warning strike and demo at Praterstern, Vienna",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "Demonstration Kundgebung Wien Streik Dezember 2026",
+          "lang": "de"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.vienna.at/a1-warning-strike-partially-shuts-down-viennas-praterstern-on-wednesday/11629847",
+          "ok": true
+        }
+      ],
+      "outcome": "added event (local, pre-event source)"
+    },
+    {
+      "country": "SE",
+      "date": "2026-11-30",
+      "title": "Counter-protest against far-right torchlight march, Stockholm",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "demonstration strejk Stockholm december 2026",
+          "lang": "sv"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/1/greta-thunberg-warns-fascism-rising",
+          "ok": true
+        }
+      ],
+      "outcome": "added event (local)"
+    },
+    {
+      "country": "GR",
+      "date": "2026-12-15",
+      "title": "Rally at Syntagma on the 2027 budget vote",
+      "kind": "announced",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "συλλαλητήριο Σύνταγμα ψήφιση προϋπολογισμού 2027 Δεκεμβρίου σωματεία ΑΔΕΔΥ",
+          "lang": "el"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.powergame.gr/ellada/1461594/apergia-15-dekemvri-poioi-katevainoun-stous-dromous/",
+          "ok": true
+        }
+      ],
+      "outcome": "set nextDate (local: regional labour centres and PAME; GSEE/ADEDY not yet)"
+    },
+    {
+      "country": "IE",
+      "date": "2026-12-14",
+      "title": "IFA farmers' rallies against CAP cuts (Galway 14, Cork 15, Dublin 16 Dec)",
+      "kind": "announced",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "protest strike Ireland December 2026 Dublin march",
+          "lang": "en"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.galwaybayfm.ie/galway-bay-fm-news-desk/ifa-to-hold-galway-city-protest-against-proposed-cap-cuts-235904",
+          "ok": true
+        }
+      ],
+      "outcome": "set nextDate (local: regional rallies on separate days)"
+    },
+    {
+      "country": "AL",
+      "date": "2026-11-29",
+      "title": "Follow-up: second day of clashes in Tirana",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "protesta Tiranë 30 nëntor 1 dhjetor 2026 studentët opozita protestë e radhës euronews.al",
+          "lang": "sq"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.gulftoday.ae/news/2026/11/29/clashes-erupt-in-albanias-capital-as-protesters-call-for-prime-minister-to-resign",
+          "ok": true
+        }
+      ],
+      "outcome": "no change: event already on file; no protest after 29 November and no next date found"
+    },
+    {
+      "country": "TR",
+      "date": "2026-11-29",
+      "title": "Follow-up: DİSK rally at Kartal Square, Istanbul",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "protesto eylem grev Aralık 2026 DİSK KESK miting",
+          "lang": "tr"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.diken.com.tr/kartal-mitingi-adalet-ekmek-ve-ozgurluk/",
+          "ok": true
+        }
+      ],
+      "outcome": "no change: event already on file ('thousands', no count); 12 December Ankara rally still announced"
+    }
+  ]
+}
