@@ -630,7 +630,8 @@
     ],
     "crowdCount": "sometimes",
     "notes": [
-      "BMA releases (bma.org.uk/bma-media-centre) state strike dates and pauses; check them before keeping a doctors' strike date (17 Nov 2026)."
+      "BMA releases (bma.org.uk/bma-media-centre) state strike dates and pauses; check them before keeping a doctors' strike date (17 Nov 2026).",
+      "bbc.co.uk, theguardian.com, reuters.com, thetimes.co.uk, news.sky.com, independent.co.uk and standard.co.uk are refused by the search tool and the Guardian refuses WebFetch (8 Dec 2026): use timeshighereducation.com, itv.com or the Met's news.met.police.uk, and flag GB coverage as incomplete if no profile page opens."
     ]
   },
   "GR": {
@@ -755,7 +756,8 @@
     "crowdCount": "sometimes",
     "notes": [
       "scioperi.mit.gov.it and commissionegaranziasciopero.it both returned HTTP 503 to automated readers (10 Nov 2026); fall back to press calendars quoting them (e.g. quifinanza.it) and keep retrying.",
-      "scioperi.mit.gov.it and commissionegaranziasciopero.it returned HTTP 503 on 24 Nov 2026; transport-news sites citing the MIT register were used instead."
+      "scioperi.mit.gov.it and commissionegaranziasciopero.it returned HTTP 503 on 24 Nov 2026; transport-news sites citing the MIT register were used instead.",
+      "scioperi.mit.gov.it and commissionegaranziasciopero.it returned HTTP 503 again on 8 Dec 2026; Il Sole 24 Ore's English monthly strike calendar (en.ilsole24ore.com) lists national strikes with the calling organisations. corriere.it and repubblica.it are refused by the search tool."
     ],
     "calendars": [
       "scioperi.mit.gov.it (Ministry of Infrastructure and Transport strike register)",
@@ -764,7 +766,9 @@
   },
   "LT": {
     "official": [],
-    "wire": [],
+    "wire": [
+      "lrt.lt"
+    ],
     "organisers": [],
     "languages": [
       "lt",
@@ -775,7 +779,8 @@
     "notes": [
       "The default wires (reuters.com, apnews.com, afp.com) cannot be read from the sandbox (17 Nov 2026); LRT (lrt.lt, public broadcaster, carries BNS) covers strikes and can be opened, and alkas.lt reported the 16 Nov teachers' strike.",
       "Profile has no wire/press domains; default wires refuse automated readers (20 Nov 2026). LRT (lrt.lt) articles are readable and cite BNS figures.",
-      "Respublika.lt republishes Elta agency reports (byline 'Elta'); LRT (lrt.lt) is the public broadcaster for teachers' strike coverage."
+      "Respublika.lt republishes Elta agency reports (byline 'Elta'); LRT (lrt.lt) is the public broadcaster for teachers' strike coverage.",
+      "lrt.lt (public broadcaster LRT, with English pages) opens for automated readers and covers strikes in detail (8 Dec 2026)."
     ]
   },
   "LV": {

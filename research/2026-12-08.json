@@ -1,0 +1,721 @@
+{
+  "date": "2026-12-08",
+  "sweep": [
+    {
+      "q": "general strike national strike called Europe December 2026",
+      "lang": "en"
+    },
+    {
+      "q": "grève générale journée de mobilisation décembre 2026 syndicats appellent",
+      "lang": "fr"
+    },
+    {
+      "q": "huelga general convocada diciembre 2026 manifestación miles",
+      "lang": "es"
+    },
+    {
+      "q": "sciopero generale 4 dicembre 2026 adesione cortei piazze",
+      "lang": "it"
+    },
+    {
+      "q": "Generalstreik Warnstreik Demonstration Tausende Dezember 2026",
+      "lang": "de"
+    },
+    {
+      "q": "greve geral dezembro 2026 sindicatos convocam manifestação",
+      "lang": "pt"
+    },
+    {
+      "q": "thousands march protesters demand resignation Balkans December 2026",
+      "lang": "en"
+    },
+    {
+      "q": "protest strike Nordic Baltic Central Europe Ukraine Türkiye December 2026 thousands",
+      "lang": "en"
+    }
+  ],
+  "calendars": [
+    {
+      "country": "IT",
+      "url": "https://scioperi.mit.gov.it/mit2/public/scioperi",
+      "ok": false,
+      "note": "HTTP 503 (as on earlier runs); press calendars citing the MIT register used instead (QuiFinanza December list)."
+    },
+    {
+      "country": "IT",
+      "url": "https://www.commissionegaranziasciopero.it/",
+      "ok": false,
+      "note": "HTTP 503; national taxi strike 15 Dec, road freight 18 Dec confirmed via QuiFinanza calendar."
+    }
+  ],
+  "quick": {
+    "AL": {
+      "q": "Shqipëri protestë opozita Tiranë dhjetor 2026",
+      "lang": "sq",
+      "found": "Nothing after the 28-29 November clashes; no new date."
+    },
+    "AT": {
+      "q": "Österreich Demonstration Streik Kundgebung Dezember 2026",
+      "lang": "de",
+      "found": "GPA retail warning strikes 2-4 Dec in individual stores; focus days 9, 10, 12 Dec (local)."
+    },
+    "BA": {
+      "q": "protest Sarajevo Banja Luka štrajk decembar 2026",
+      "lang": "bs",
+      "found": "Nothing dated in the period."
+    },
+    "BE": {
+      "q": "manifestation grève Belgique décembre 2026 syndicats front commun",
+      "lang": "fr",
+      "found": "Non-profit sector national demonstration 10 Dec already on file; skeyes notice from 9 Dec."
+    },
+    "BG": {
+      "q": "протест стачка София декември 2026 държавни служители",
+      "lang": "bg",
+      "found": "Nothing dated Dec 2026 in BTA/BNR; WSWS mention of civil-servant walkouts 10 and 19 Dec not confirmed."
+    },
+    "CH": {
+      "q": "Schweiz Demonstration Kundgebung Streik Dezember 2026",
+      "lang": "de",
+      "found": "Nothing new after the 20-21 Nov youth strike."
+    },
+    "CY": {
+      "q": "Κύπρος διαμαρτυρία απεργία Λευκωσία Δεκέμβριος 2026",
+      "lang": "el",
+      "found": "Nothing after 5 Nov."
+    },
+    "CZ": {
+      "q": "demonstrace protest stávka Praha prosinec 2026",
+      "lang": "cs",
+      "found": "Nothing dated Dec 2026; doctors' December protest mentioned without date."
+    },
+    "DE": {
+      "q": "Demonstration Streik Kundgebung Tausende Deutschland 5. Dezember 2026",
+      "lang": "de",
+      "found": "Nothing new in the period."
+    },
+    "DK": {
+      "q": "demonstration strejke København december 2026",
+      "lang": "da",
+      "found": "Nothing in the period."
+    },
+    "EE": {
+      "q": "meeleavaldus streik Tallinn detsember 2026",
+      "lang": "et",
+      "found": "Nothing in the period."
+    },
+    "ES": {
+      "q": "manifestación huelga miles España 5 diciembre 2026",
+      "lang": "es",
+      "found": "Nothing new; CSIF partial teacher stoppages continue (regional)."
+    },
+    "FI": {
+      "q": "mielenosoitus lakko joulukuu 2026 Helsinki",
+      "lang": "fi",
+      "found": "Only a foreign (AK&M) mention of one-day strikes from 4 Dec; not confirmed by Finnish sources."
+    },
+    "FR": {
+      "q": "manifestation grève France 6 décembre 2026 intersyndicale prochaine date",
+      "lang": "fr",
+      "found": "No new national date; unions meet the government on 11 Dec."
+    },
+    "GB": {
+      "q": "UK protest march strike thousands December 2026",
+      "lang": "en",
+      "found": "Found the 20 Nov youth strike / UCU day of action missed earlier; nothing new in December."
+    },
+    "GR": {
+      "q": "απεργία συλλαλητήριο πορεία Αθήνα Δεκέμβριος 2026 Γρηγορόπουλος",
+      "lang": "el",
+      "found": "15 Dec budget-day rally already on file; no 2026 report of the 6 Dec Grigoropoulos march found."
+    },
+    "HR": {
+      "q": "prosvjed štrajk Zagreb prosinac 2026",
+      "lang": "hr",
+      "found": "Nothing new; 12 Dec anti-corruption protests already on file."
+    },
+    "HU": {
+      "q": "tüntetés sztrájk Budapest december 2026",
+      "lang": "hu",
+      "found": "Nothing dated in the period."
+    },
+    "IE": {
+      "q": "Ireland protest march strike Dublin December 2026",
+      "lang": "en",
+      "found": "21 Nov neutrality rally in Dublin (thousands, local); Fórsa accepted pay deal 4 Dec."
+    },
+    "IS": {
+      "q": "mótmæli verkfall Reykjavík desember 2026",
+      "lang": "is",
+      "found": "Air traffic controllers' strike notice for 18 Dec ruled lawful (labour dispute, no protest)."
+    },
+    "IT": {
+      "q": "sciopero generale 4 dicembre 2026 adesione cortei piazze",
+      "lang": "it",
+      "found": "Grassroots general strike 4 Dec held with marches in 11 cities; taxi national strike 15 Dec."
+    },
+    "LT": {
+      "q": "mokytojų streikas protestas Vilnius gruodis 2026",
+      "lang": "lt",
+      "found": "Teachers' union ended its strike on 2 Dec without agreement."
+    },
+    "LV": {
+      "q": "protests streiks Rīga decembris 2026",
+      "lang": "lv",
+      "found": "Nothing in the period."
+    },
+    "MD": {
+      "q": "protest grevă Chișinău decembrie 2026",
+      "lang": "ro",
+      "found": "Nothing in the period."
+    },
+    "ME": {
+      "q": "protest štrajk Podgorica decembar 2026",
+      "lang": "sr",
+      "found": "Nothing in the period."
+    },
+    "MK": {
+      "q": "протест штрајк Скопје декември 2026",
+      "lang": "mk",
+      "found": "Nothing in the period."
+    },
+    "NL": {
+      "q": "demonstratie staking Nederland december 2026 vakbonden",
+      "lang": "nl",
+      "found": "Streekvervoer strikes suspended after 1 Dec deal; ABN AMRO strike 4-7 Dec (company); Schiphol cleaners' petition 7 Dec."
+    },
+    "NO": {
+      "q": "demonstrasjon streik Oslo desember 2026",
+      "lang": "no",
+      "found": "Possible strike at 26 private kindergartens from 8 Dec (mediation 7 Dec); no protest."
+    },
+    "PL": {
+      "q": "protest manifestacja strajk Warszawa grudzień 2026",
+      "lang": "pl",
+      "found": "Nothing in the period."
+    },
+    "PT": {
+      "q": "greve manifestação Portugal dezembro 2026 sindicatos",
+      "lang": "pt",
+      "found": "No general strike; CGD workers' strike 18 Dec (company)."
+    },
+    "RO": {
+      "q": "protest grevă București decembrie 2026",
+      "lang": "ro",
+      "found": "Transporters' 2 Dec protest refused a permit; 10 Dec education protest notice is from 2025."
+    },
+    "RS": {
+      "q": "protest blokada studenti Beograd decembar 2026",
+      "lang": "sr",
+      "found": "Only 2025 items (28 Dec 2025 rally); nothing for Dec 2026."
+    },
+    "SE": {
+      "q": "demonstration strejk Stockholm december 2026",
+      "lang": "sv",
+      "found": "30 Nov antifascist counter-protest already on file; nothing new."
+    },
+    "SI": {
+      "q": "protest stavka Ljubljana december 2026",
+      "lang": "sl",
+      "found": "Public-sector rally on 7 December reported without a year; not confirmed for 2026."
+    },
+    "SK": {
+      "q": "protest zhromaždenie štrajk Bratislava december 2026",
+      "lang": "sk",
+      "found": "Nothing after 17 Nov."
+    },
+    "TR": {
+      "q": "eylem miting grev İstanbul Ankara Aralık 2026 DİSK KESK",
+      "lang": "tr",
+      "found": "12 Dec Ankara rally already on file."
+    },
+    "UA": {
+      "q": "протест мітинг Київ грудень 2026",
+      "lang": "uk",
+      "found": "Nothing in the period."
+    },
+    "XK": {
+      "q": "protestë Prishtinë grevë dhjetor 2026",
+      "lang": "sq",
+      "found": "Nothing in the period."
+    }
+  },
+  "candidates": [
+    {
+      "country": "IT",
+      "date": "2026-12-04",
+      "title": "Grassroots unions' general strike with marches in 11 cities",
+      "kind": "held",
+      "reach": "national",
+      "rule": "strike nationwide",
+      "searches": [
+        {
+          "q": "sciopero generale 4 dicembre Usb Cub cortei migliaia adesione",
+          "lang": "it"
+        },
+        {
+          "q": "sciopero 4 dicembre Firenze cariche studenti feriti questura corteo Milano Roma partecipanti",
+          "lang": "it"
+        },
+        {
+          "q": "sciopero 4 dicembre bilancio adesione Cub migliaia Genova Milano Torino cortei ANSA",
+          "lang": "it"
+        },
+        {
+          "q": "sciopero generale 4 dicembre sindacati di base cortei (ansa.it, ilpost.it, ilsole24ore.com)",
+          "lang": "it"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/04/sciopero-di-24-ore-dei-sindacati-di-base-disagi-per-bus-e-metro_bb99e888-040b-42e5-9421-a132b6ec6bbc.html",
+          "ok": true
+        },
+        {
+          "url": "https://www.open.online/2026/12/04/sciopero-4-dicembre-diretta/",
+          "ok": true
+        },
+        {
+          "url": "https://www.newsistruzione.it/2026/12/04/corteo-studenti-firenze-carica-polizia/amp",
+          "ok": true
+        }
+      ],
+      "outcome": "added event",
+      "answers": {
+        "what": "ok",
+        "size": "gap",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "ok",
+        "response": "gap"
+      },
+      "gaps": [
+        "No national turnout or official count; city figures only (ANSA: about 5,000 in Genoa; CUB: 2,000 in Milan)",
+        "No government response beyond a party figure's criticism"
+      ]
+    },
+    {
+      "country": "IT",
+      "date": "2026-12-15",
+      "title": "National taxi strike",
+      "kind": "announced",
+      "reach": "national",
+      "rule": "strike nationwide",
+      "searches": [
+        {
+          "q": "sciopero nazionale taxi 15 dicembre 2026 sindacati motivi",
+          "lang": "it"
+        },
+        {
+          "q": "scioperi nazionali dicembre 2026 calendario",
+          "lang": "it"
+        },
+        {
+          "q": "sciopero taxi 15 dicembre (ansa.it, ilpost.it, ilsole24ore.com)",
+          "lang": "it"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://en.ilsole24ore.com/art/strikes-here-is-the-december-calendar-a-wave-of-industrial-action-on-the-4th-and-18th-AJcqZUZC",
+          "ok": true
+        },
+        {
+          "url": "https://quifinanza.it/info-utili/scioperi/scioperi-dicembre-2026/1026233/amp/",
+          "ok": true
+        },
+        {
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/10/27/sciopero-nazionale-dei-taxi-il-15-dicembre_0693e19f-1d49-4414-a09e-43c4a39a5777.html",
+          "ok": false
+        }
+      ],
+      "outcome": "set nextDate",
+      "answers": {
+        "what": "ok",
+        "size": "n/a",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "ok",
+        "response": "gap"
+      },
+      "gaps": [
+        "Sources differ on duration (14 or 24 hours) and the exact list of organisations"
+      ]
+    },
+    {
+      "country": "IT",
+      "date": "2026-12-12",
+      "title": "CGIL national demonstration in Cosenza",
+      "kind": "announced",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "Cgil 12 dicembre Cosenza manifestazione Mezzogiorno Landini",
+          "lang": "it"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://quifinanza.it/info-utili/scioperi/scioperi-dicembre-2026/1026233/amp/",
+          "ok": true
+        }
+      ],
+      "outcome": "dropped: one-city demonstration; a national date (15 Dec) takes nextDate; mentioned in next"
+    },
+    {
+      "country": "GB",
+      "date": "2026-11-20",
+      "title": "Youth strike and UCU day of action (walkouts at hundreds of institutions)",
+      "kind": "held",
+      "reach": "national",
+      "rule": "3+ cities, common call",
+      "searches": [
+        {
+          "q": "UK protest march strike thousands December 2026",
+          "lang": "en"
+        },
+        {
+          "q": "students walk out schools universities UK 20 November 2026 youth day of action",
+          "lang": "en"
+        },
+        {
+          "q": "BBC Guardian students walk out 20 November 2026 youth strike Parliament Square arrests",
+          "lang": "en"
+        },
+        {
+          "q": "Metropolitan Police Parliament Square Trafalgar Square protest 20 November 2026 arrests (met.police.uk)",
+          "lang": "en"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.timeshighereducation.com/node/746208",
+          "ok": true
+        },
+        {
+          "url": "https://www.theguardian.com/education/students",
+          "ok": false
+        }
+      ],
+      "outcome": "added event",
+      "answers": {
+        "what": "ok",
+        "size": "gap",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "n/a",
+        "response": "gap"
+      },
+      "gaps": [
+        "No police count; institution counts from organisers",
+        "Ten arrests reported only by an aggregator citing the Met",
+        "No government response found",
+        "Missed by earlier runs; found 8 Dec",
+        "Profile outlets (BBC, Guardian, Reuters, The Times) refuse the search tool; Met site had no report"
+      ]
+    },
+    {
+      "country": "LT",
+      "date": "2026-12-02",
+      "title": "Teachers' union ends indefinite strike without agreement",
+      "kind": "held",
+      "reach": "national",
+      "rule": "strike nationwide",
+      "searches": [
+        {
+          "q": "mokytojų streikas protestas Vilnius gruodis 2026",
+          "lang": "lt"
+        },
+        {
+          "q": "Lithuanian teachers end strike December 2026 LRT",
+          "lang": "en"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.lrt.lt/en/news-in-english/19/3133073/lithuanian-teachers-end-strike-without-reaching-agreement-with-government",
+          "ok": true
+        }
+      ],
+      "outcome": "updated event",
+      "answers": {
+        "what": "ok",
+        "size": "gap",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "ok",
+        "response": "ok"
+      },
+      "gaps": [
+        "No final striker count"
+      ]
+    },
+    {
+      "country": "IE",
+      "date": "2026-11-21",
+      "title": "Neutrality rally in Dublin",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "Dublin march triple lock neutrality 21 November 2026 thousands",
+          "lang": "en"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.irishtimes.com/ireland/2026/11/21/we-are-at-an-inflection-point-thousands-rally-for-irish-neutrality-at-dublin-protest/",
+          "ok": true
+        }
+      ],
+      "outcome": "added event"
+    },
+    {
+      "country": "AT",
+      "date": "2026-12-02",
+      "title": "Retail warning strikes in individual stores (2-4 Dec)",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "Handel Warnstreik 2. bis 4. Dezember 2026 Österreich GPA Filialen Kundgebung",
+          "lang": "de"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://orf.at/stories/3450020/",
+          "ok": true
+        }
+      ],
+      "outcome": "added event"
+    },
+    {
+      "country": "AT",
+      "date": "2026-12-09",
+      "title": "Retail focus warning strike in Hallein",
+      "kind": "announced",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "Handel Warnstreik 2. bis 4. Dezember 2026 Österreich GPA Filialen Kundgebung",
+          "lang": "de"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://orf.at/stories/3450020/",
+          "ok": true
+        }
+      ],
+      "outcome": "set nextDate"
+    },
+    {
+      "country": "NL",
+      "date": "2026-12-14",
+      "title": "Regional transport strike days 14, 15, 18 Dec",
+      "kind": "announced",
+      "reach": "national",
+      "rule": "strike nationwide",
+      "searches": [
+        {
+          "q": "demonstratie staking Nederland december 2026 vakbonden",
+          "lang": "nl"
+        },
+        {
+          "q": "FNV CNV staking streekvervoer 3 4 december 2026 Arriva Qbuzz Keolis",
+          "lang": "nl"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://nltimes.nl/2026/12/01/dutch-public-transport-unions-reach-deal-cancelling-planned-strikes",
+          "ok": true
+        },
+        {
+          "url": "https://www.fnv.nl/nieuwsbericht/sectornieuws/vervoer/2026/11/onderhandelingsresultaat-streekvervoer-stakingen-v",
+          "ok": true
+        }
+      ],
+      "outcome": "dropped: all December strike days cancelled after the 1 December agreement (next updated)",
+      "answers": {
+        "what": "ok",
+        "size": "n/a",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "ok",
+        "response": "ok"
+      },
+      "gaps": []
+    },
+    {
+      "country": "RO",
+      "date": "2026-12-10",
+      "title": "Education unions' protest at Piața Victoriei",
+      "kind": "announced",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "sindicate educație protest 10 decembrie 2026 Piața Victoriei",
+          "lang": "ro"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.edupedu.ro/tag/protest-sindicate-10-decembrie-2025/",
+          "ok": true
+        }
+      ],
+      "outcome": "dropped: the 10 December notice is from 2025"
+    },
+    {
+      "country": "BG",
+      "date": "2026-12-10",
+      "title": "Civil servants' walkouts 10 and 19 Dec (WSWS mention)",
+      "kind": "announced",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "Bulgaria civil servants strike December 10 19 2026 Podkrepa state administration",
+          "lang": "en"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.wsws.org/en/articles/2026/12/03/xihg-d03.html",
+          "ok": false
+        }
+      ],
+      "outcome": "dropped: only a partisan roundup mentions it; BTA/BNR results are from 2025"
+    },
+    {
+      "country": "SI",
+      "date": "2026-12-07",
+      "title": "Public-sector unions' rally at the government building",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "protest stavka Ljubljana december 2026",
+          "lang": "sl"
+        },
+        {
+          "q": "Slovenia public sector unions protest rally December 2026 STA",
+          "lang": "en"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://sloveniatimes.com/40055/unions-step-up-pressure-on-govt-amid-public-sector-pay-talks",
+          "ok": false
+        }
+      ],
+      "outcome": "dropped: report year not confirmed (page refused automated reader, HTTP 403)"
+    },
+    {
+      "country": "FI",
+      "date": "2026-12-04",
+      "title": "One-day strikes from 4 Dec (AK&M)",
+      "kind": "announced",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "mielenosoitus lakko joulukuu 2026 Helsinki",
+          "lang": "fi"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.akm.ru/eng/news/from-december-4-8-one-day-strikes-will-be-held-in-finland/",
+          "ok": false
+        }
+      ],
+      "outcome": "dropped: single foreign source, not confirmed by Finnish media (likely an older item)"
+    },
+    {
+      "country": "GR",
+      "date": "2026-12-06",
+      "title": "Grigoropoulos anniversary march, Athens (GDELT lead)",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "Grigoropoulos anniversary march Athens 6 December 2026 police clashes",
+          "lang": "en"
+        },
+        {
+          "q": "απεργία συλλαλητήριο πορεία Αθήνα Δεκέμβριος 2026 Γρηγορόπουλος",
+          "lang": "el"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://wrp.org.uk/features/greek-students-occupy-athens-estate/",
+          "ok": false
+        }
+      ],
+      "outcome": "dropped: no 2026 report found by a trusted source"
+    },
+    {
+      "country": "CZ",
+      "date": "2026-12-04",
+      "title": "GDELT lead: Lidecko 'rally'",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "demonstrace protest stávka Praha prosinec 2026",
+          "lang": "cs"
+        }
+      ],
+      "opened": [
+        {
+          "url": "http://www.goskagit.com/news/world/grim-reapers-devils-and-st-nicholas-parade-through-czech-village-in-photos/article_7e4460b9-f115-588d-857f-82569109dcdc.html",
+          "ok": false
+        }
+      ],
+      "outcome": "dropped: St Nicholas folk parade, not a protest"
+    },
+    {
+      "country": "AT",
+      "date": "2026-12-05",
+      "title": "GDELT lead: 'rally'",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "Österreich Demonstration Streik Kundgebung Dezember 2026",
+          "lang": "de"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://kvia.com/entertainment/cnn-entertainment/2026/12/05/love-to-hate-the-holidays-a-guide-to-fending-off-the-festivities/",
+          "ok": false
+        }
+      ],
+      "outcome": "dropped: entertainment article, not a protest"
+    }
+  ],
+  "gdelt": {
+    "leads": 3,
+    "added": 0,
+    "dismissed": "CZ folk parade; AT entertainment piece; GR no 2026 report of the 6 Dec march"
+  }
+}
