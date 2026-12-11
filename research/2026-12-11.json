@@ -1,0 +1,691 @@
+{
+  "date": "2026-12-11",
+  "sweep": [
+    {
+      "q": "general strike national strike Europe December 10 2026",
+      "lang": "en"
+    },
+    {
+      "q": "grève générale journée de mobilisation 10 décembre 2026 manifestation",
+      "lang": "fr"
+    },
+    {
+      "q": "huelga general convocada diciembre 2026 manifestación miles",
+      "lang": "es"
+    },
+    {
+      "q": "sciopero generale dicembre 2026 proclamato corteo migliaia",
+      "lang": "it"
+    },
+    {
+      "q": "Generalstreik Warnstreik Tausende Demonstration 10. Dezember 2026",
+      "lang": "de"
+    },
+    {
+      "q": "greve geral dezembro 2026 sindicatos convocam manifestação nacional",
+      "lang": "pt"
+    },
+    {
+      "q": "thousands march protesters demand resignation Balkans December 2026",
+      "lang": "en"
+    },
+    {
+      "q": "thousands protest Nordic Baltic Central Europe Türkiye Ukraine December 2026 rally",
+      "lang": "en"
+    }
+  ],
+  "calendars": [
+    {
+      "country": "IT",
+      "url": "https://scioperi.mit.gov.it/mit2/public/scioperi",
+      "ok": false,
+      "note": "HTTP 503 again; press calendars citing the MIT register (25 Nov update) confirm the national taxi strike on 15 Dec and the USB road-haulage strike on 18 Dec."
+    },
+    {
+      "country": "IT",
+      "url": "https://www.commissionegaranziasciopero.it/",
+      "ok": false,
+      "note": "Not reachable on earlier runs (503); press calendars used."
+    }
+  ],
+  "quick": {
+    "AL": {
+      "q": "Shqipëri protestë 8 dhjetor 2026 studentët Tiranë të shoqëruar",
+      "lang": "sq",
+      "found": "8 Dec Youth Day protest in Tirana (192nd day of protests): Molotov cocktails, water cannon, about 20 arrests."
+    },
+    "AT": {
+      "q": "Österreich Warnstreik Handel Kundgebung Demonstration Dezember 2026",
+      "lang": "de",
+      "found": "Retail warning strikes: Hallein 9 Dec (150+ per GPA), Wörgl 10 Dec, Deutschlandsberg 12 Dec; talks 15 Dec."
+    },
+    "BA": {
+      "q": "protest Sarajevo Banja Luka štrajk prosvjed decembar 2026",
+      "lang": "bs",
+      "found": "Nothing dated in the period."
+    },
+    "BE": {
+      "q": "manifestation non-marchand 10 décembre 2026 Bruxelles participants police",
+      "lang": "fr",
+      "found": "Non-profit national demonstration held 10 Dec (5,000 police / 14,000 unions)."
+    },
+    "BG": {
+      "q": "протест стачка София декември 2026",
+      "lang": "bg",
+      "found": "Nothing dated in the period."
+    },
+    "CH": {
+      "q": "Schweiz Kundgebung Demonstration Streik Dezember 2026 Bern Zürich Teilnehmende",
+      "lang": "de",
+      "found": "Nothing new after the November youth strike."
+    },
+    "CY": {
+      "q": "Κύπρος διαμαρτυρία απεργία Λευκωσία Δεκέμβριος 2026",
+      "lang": "el",
+      "found": "Nothing after 5 Nov."
+    },
+    "CZ": {
+      "q": "demonstrace protest stávka Praha prosinec 2026 lékaři",
+      "lang": "cs",
+      "found": "Only undated doctors' overtime items (earlier year); nothing in the period."
+    },
+    "DE": {
+      "q": "Demonstration Kundgebung Tausende Deutschland Magdeburg AfD Ministerpräsident Protest Dezember 2026",
+      "lang": "de",
+      "found": "8 Dec protests against the AfD premier's election: about 2,000 in Magdeburg (police), smaller ones in Berlin."
+    },
+    "DK": {
+      "q": "demonstration strejke København december 2026",
+      "lang": "da",
+      "found": "Nothing in the period; OK26 public-sector bargaining starts in December."
+    },
+    "EE": {
+      "q": "meeleavaldus streik Tallinn detsember 2026",
+      "lang": "et",
+      "found": "Nothing in the period."
+    },
+    "ES": {
+      "q": "manifestación huelga miles España 10 diciembre 2026 convocatoria",
+      "lang": "es",
+      "found": "Nothing new; Inspección de Trabajo item is from an earlier year."
+    },
+    "FI": {
+      "q": "mielenosoitus Helsinki joulukuu 2026 yle lakko",
+      "lang": "fi",
+      "found": "Independence Day (6 Dec) marches in Helsinki: anti-fascist march about 3,500 by police estimate."
+    },
+    "FR": {
+      "q": "intersyndicale grève manifestation France 11 décembre 2026 gouvernement syndicats prochaine mobilisation",
+      "lang": "fr",
+      "found": "Unions meet the government on 11 Dec; no new national date; SNCF 11 Dec strike item is from 2024."
+    },
+    "GB": {
+      "q": "UK protest march strike thousands December 2026",
+      "lang": "en",
+      "found": "Nothing in the period."
+    },
+    "GR": {
+      "q": "απεργία συλλαλητήριο Δεκέμβριος 2026 ΑΔΕΔΥ προϋπολογισμός 15 Δεκεμβρίου",
+      "lang": "el",
+      "found": "15 Dec Syntagma rally on budget day confirmed (Powergame 9 Dec); no GSEE/ADEDY strike."
+    },
+    "HR": {
+      "q": "prosvjed Zagreb 12. prosinca 2026 korupcija",
+      "lang": "hr",
+      "found": "No new report; 12 Dec protests already on file."
+    },
+    "HU": {
+      "q": "tüntetés sztrájk Budapest december 2026",
+      "lang": "hu",
+      "found": "Nothing dated in the period."
+    },
+    "IE": {
+      "q": "Ireland protest Dublin rally December 2026 thousands",
+      "lang": "en",
+      "found": "Nothing new; IFA rallies 14-16 Dec already on file."
+    },
+    "IS": {
+      "q": "mótmæli verkfall desember 2026",
+      "lang": "is",
+      "found": "Nothing in the period."
+    },
+    "IT": {
+      "q": "sciopero manifestazione 9 10 dicembre 2026 corteo migliaia",
+      "lang": "it",
+      "found": "5 Dec national health march in Rome (missed earlier, no count); taxi strike 15 Dec, haulage 18 Dec."
+    },
+    "LT": {
+      "q": "mokytojai protestas streikas mitingas gruodžio 2026",
+      "lang": "lt",
+      "found": "Nothing new after the strike ended 2 Dec."
+    },
+    "LV": {
+      "q": "protests streiks piketā Rīga decembris 2026",
+      "lang": "lv",
+      "found": "Nothing in the period."
+    },
+    "MD": {
+      "q": "protest Chișinău decembrie 2026 grevă",
+      "lang": "ro",
+      "found": "Farmers' ultimatum to the government until 31 Dec; no date set."
+    },
+    "ME": {
+      "q": "protest Podgorica decembar 2026",
+      "lang": "sr",
+      "found": "Nothing in the period."
+    },
+    "MK": {
+      "q": "протест Скопје декември 2026",
+      "lang": "mk",
+      "found": "Nothing in the period."
+    },
+    "NL": {
+      "q": "demonstratie staking Nederland december 2026 duizenden",
+      "lang": "nl",
+      "found": "Mental health care national action day 10 Dec (FNV, CNV, FBZ, NU'91)."
+    },
+    "NO": {
+      "q": "streik demonstrasjon desember 2026 Oslo barnehage",
+      "lang": "no",
+      "found": "Strike at 26 private kindergartens from 8 Dec (pension dispute, labour conflict, no protest); escalation 14 Dec announced."
+    },
+    "PL": {
+      "q": "protest manifestacja strajk Warszawa grudzień 2026",
+      "lang": "pl",
+      "found": "Nothing in the period."
+    },
+    "PT": {
+      "q": "greve manifestação Portugal dezembro 2026 sindicatos milhares",
+      "lang": "pt",
+      "found": "Nothing new; results about the 2025 general strike."
+    },
+    "RO": {
+      "q": "protest grevă București decembrie 2026 sindicate Piața Victoriei",
+      "lang": "ro",
+      "found": "Nothing in the period."
+    },
+    "RS": {
+      "q": "protest studenti Beograd decembar 2026 blokada",
+      "lang": "sr",
+      "found": "Only 2025 items."
+    },
+    "SE": {
+      "q": "demonstration strejk Stockholm december 2026",
+      "lang": "sv",
+      "found": "Nothing new after 30 Nov."
+    },
+    "SI": {
+      "q": "protest stavka Ljubljana december 2026 sindikati javni sektor",
+      "lang": "sl",
+      "found": "Nothing confirmed for 2026."
+    },
+    "SK": {
+      "q": "protest zhromaždenie štrajk Bratislava december 2026",
+      "lang": "sk",
+      "found": "Nothing after 17 Nov."
+    },
+    "TR": {
+      "q": "DİSK KESK Türk-İş miting Ankara 12 Aralık 2026 asgari ücret eylem",
+      "lang": "tr",
+      "found": "12 Dec Ankara rally (DİSK, KESK, TMMOB, TTB) still on."
+    },
+    "UA": {
+      "q": "протест мітинг Київ грудень 2026",
+      "lang": "uk",
+      "found": "Nothing in the period."
+    },
+    "XK": {
+      "q": "marsh Prishtinë Gjykata Speciale dhjetor 2026 protestë",
+      "lang": "sq",
+      "found": "7 Dec veterans' march in Pristina after a KLA veterans' leader's arrest; no turnout figure."
+    }
+  },
+  "candidates": [
+    {
+      "country": "BE",
+      "date": "2026-12-10",
+      "title": "National non-profit sector demonstration in Brussels",
+      "kind": "held",
+      "reach": "national",
+      "rule": "capital, national organisers, 1 per 10,000",
+      "searches": [
+        {
+          "q": "manifestation non-marchand 10 décembre 2026 Bruxelles participants police",
+          "lang": "fr"
+        },
+        {
+          "q": "betoging social profit witte woede Brussel 10 december 2026 deelnemers politie",
+          "lang": "nl"
+        },
+        {
+          "q": "\"non-marchand\" manifestation jeudi Bruxelles-Nord milliers police décembre 2026 Belga",
+          "lang": "fr"
+        },
+        {
+          "q": "manifestation non-marchand Bruxelles 10 décembre (rtbf, vrt, lalibre)",
+          "lang": "fr"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.lavenir.net/regions/bruxelles/2026/12/10/manifestation-nationale-du-secteur-non-marchand-plusieurs-milliers-de-manifestants-appellent-a-des-investissements-GMGG4E6BCBCT7GWUB4Q4IVEMII/",
+          "ok": true
+        },
+        {
+          "url": "https://www.parismatch.be/actualites/societe/2026/12/10/manifestation-nationale-le-non-marchand-et-les-agriculteurs-dans-les-rues-de-bruxelles-ce-jeudi-WKMWUQ4QSJHRLMKL5W23JD5L7Y/",
+          "ok": true
+        },
+        {
+          "url": "https://bx1.be/categories/news/les-travailleurs-du-non-marchand-dans-les-rues-de-bruxelles-pour-reclamer-plus-de-moyens/",
+          "ok": true
+        },
+        {
+          "url": "https://www.lalibre.be/belgique/societe/2026/12/10/entre-5000-et-14000-manifestants-a-bruxelles-contre-les-coupes-budgetaires-WTEIZ654BZDEXID6QFCDJ7KOB4/",
+          "ok": true
+        }
+      ],
+      "outcome": "added event",
+      "answers": {
+        "what": "ok",
+        "size": "ok",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "gap",
+        "response": "gap"
+      },
+      "gaps": [
+        "no new date announced",
+        "no government response reported; federal budget talks resume 11 Dec",
+        "no police release found"
+      ]
+    },
+    {
+      "country": "NL",
+      "date": "2026-12-10",
+      "title": "National action day and strike in mental health care",
+      "kind": "held",
+      "reach": "national",
+      "rule": "strike nationwide",
+      "searches": [
+        {
+          "q": "demonstratie staking Nederland december 2026 duizenden",
+          "lang": "nl"
+        },
+        {
+          "q": "ggz staking 10 december actiedag zondagsdienst FNV medewerkers",
+          "lang": "nl"
+        },
+        {
+          "q": "NOS ggz-medewerkers staken donderdag cao actie Parnassia Arkin",
+          "lang": "nl"
+        },
+        {
+          "q": "ggz actiedag staking 10 december cao (nos, nltimes)",
+          "lang": "nl"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.fnv.nl/nieuwsbericht/sectornieuws/zorg-welzijn/2026/12/duizenden-ggz-werknemers-komen-landelijk-in-actie",
+          "ok": true
+        },
+        {
+          "url": "https://www.hartvannederland.nl/politiek/demonstratie/artikelen/grote-staking-ggz-medewerkers-op-10-december-duidelijk-signaal",
+          "ok": true
+        },
+        {
+          "url": "https://nos.nl/artikel/2643143-landelijke-actiedag-ggz-medewerkers-voor-betere-cao",
+          "ok": true
+        }
+      ],
+      "outcome": "added event",
+      "answers": {
+        "what": "ok",
+        "size": "gap",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "gap",
+        "response": "ok"
+      },
+      "gaps": [
+        "no participation figure",
+        "no next date"
+      ]
+    },
+    {
+      "country": "AL",
+      "date": "2026-12-08",
+      "title": "Youth Day protest in Tirana",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "Shqipëri protestë 8 dhjetor 2026 studentët Tiranë të shoqëruar",
+          "lang": "sq"
+        },
+        {
+          "q": "Albania 8 December protest Tirana police injured detained Rama students opposition",
+          "lang": "en"
+        },
+        {
+          "q": "Policia Tiranë protesta 8 dhjetor të arrestuar të ndaluar efektivë të plagosur molotov",
+          "lang": "sq"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.euronews.com/2026/12/09/protesters-throw-molotov-cocktails-at-police-during-anti-government-protest-in-albania",
+          "ok": true
+        },
+        {
+          "url": "https://albeu.com/english/30-people-detained-and-3-arrested-at-youth-day-protest-two-of-them-foreigners/1133682/",
+          "ok": true
+        },
+        {
+          "url": "https://www.balkanweb.com/protesta-e-8-dhjetorit-avokati-i-popullit-25-persona-jane-mbajtur-ne-ambiente-pa-ngrohje-dhe-te-mbipopulluara/",
+          "ok": true
+        },
+        {
+          "url": "https://www.balkanweb.com/192-dite-revolte-sot-8-dhjetor-qytetaret-mblidhen-ne-proteste-kombetare/",
+          "ok": true
+        },
+        {
+          "url": "https://exit.al/en/?p=139438",
+          "ok": false
+        }
+      ],
+      "outcome": "added event (local: capital protest with no official turnout figure; 'thousands' only from tier C)"
+    },
+    {
+      "country": "XK",
+      "date": "2026-12-07",
+      "title": "Veterans' march in Pristina",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "marsh Prishtinë Gjykata Speciale dhjetor 2026 protestë",
+          "lang": "sq"
+        },
+        {
+          "q": "Kosovo Pristina march Nasim Haradinaj December 2026 thousands veterans",
+          "lang": "en"
+        },
+        {
+          "q": "marshimi Prishtinë Nasim Haradinaj zyra e BE-së mijëra qytetarë 7 dhjetor",
+          "lang": "sq"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://albeu.com/english/nationwide-march-today-in-pristina-against-the-special-court-appeal-for-participation/1130830/",
+          "ok": true
+        },
+        {
+          "url": "https://www.balkanweb.com/en/jo-ne-emrin-tim-nis-marshimi-ne-prishtine-ne-mbeshtetje-te-nasim-haradinajt-protestuesit-drejt-zyrave-te-be-se/",
+          "ok": true
+        }
+      ],
+      "outcome": "added event (local: no turnout figure)"
+    },
+    {
+      "country": "DE",
+      "date": "2026-12-08",
+      "title": "Protest in Magdeburg against the AfD premier's election",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "Demonstration Kundgebung Tausende Deutschland Magdeburg AfD Ministerpräsident Protest Dezember 2026",
+          "lang": "de"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.infranken.de/deutschland/2000-menschen-protestieren-gegen-afd-wahl-in-magdeburg-art-6416946,PRINT",
+          "ok": true
+        }
+      ],
+      "outcome": "added event"
+    },
+    {
+      "country": "FI",
+      "date": "2026-12-06",
+      "title": "Independence Day marches in Helsinki",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "mielenosoitus Helsinki joulukuu 2026 yle lakko",
+          "lang": "fi"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://yle.fi/a/74-20260969",
+          "ok": true
+        },
+        {
+          "url": "https://yle.fi/a/74-20261001",
+          "ok": true
+        }
+      ],
+      "outcome": "added event"
+    },
+    {
+      "country": "IT",
+      "date": "2026-12-05",
+      "title": "National health-sector march in Rome",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "manifestazione nazionale sanità pubblica Roma 5 dicembre 2026 corteo",
+          "lang": "it"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.newsistruzione.it/2026/12/05/sanita-protesta-roma-ssn/amp",
+          "ok": true
+        },
+        {
+          "url": "https://www.quotidiano.net/politica/manovra-sanita-ea8ded5e",
+          "ok": true
+        },
+        {
+          "url": "https://www.unionesarda.it/en/italy/the-healthcare-community-takes-to-the-streets-quot-more-resourcesquot-ax83kuhi?amp=1",
+          "ok": true
+        }
+      ],
+      "outcome": "added event (local: national organisers in the capital but no turnout figure)"
+    },
+    {
+      "country": "IT",
+      "date": "2026-12-15",
+      "title": "National taxi strike",
+      "kind": "announced",
+      "reach": "national",
+      "rule": "strike nationwide",
+      "searches": [
+        {
+          "q": "scioperi nazionali dicembre 2026 calendario 15 18 dicembre taxi autotrasporto sciopero nazionale",
+          "lang": "it"
+        },
+        {
+          "q": "sciopero generale dicembre 2026 proclamato corteo migliaia",
+          "lang": "it"
+        },
+        {
+          "q": "sciopero nazionale taxi 15 dicembre 2026 (ansa, ilsole24ore)",
+          "lang": "it"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://scioperi.mit.gov.it/mit2/public/scioperi",
+          "ok": false
+        },
+        {
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/10/27/sciopero-nazionale-dei-tassisti-il-15-dicembre-manifestazione-a-roma_d9727416-8359-4b34-9e95-96f4c2387ede.html",
+          "ok": false
+        },
+        {
+          "url": "https://en.ilsole24ore.com/art/strikes-here-is-the-december-calendar-a-wave-of-industrial-action-on-the-4th-and-18th-AJcqZUZC",
+          "ok": true
+        }
+      ],
+      "outcome": "set nextDate (unchanged, confirmed by press calendars)",
+      "answers": {
+        "what": "ok",
+        "size": "n/a",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "ok",
+        "response": "gap"
+      },
+      "gaps": [
+        "no government response reported"
+      ]
+    },
+    {
+      "country": "AT",
+      "date": "2026-12-09",
+      "title": "Retail warning strike and march in Hallein",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "Österreich Warnstreik Handel Kundgebung Demonstration Dezember 2026",
+          "lang": "de"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.weekend.at/bundesland/salzburg/streik-supermarkt-hallein",
+          "ok": true
+        }
+      ],
+      "outcome": "added event; set nextDate 12 Dec (Deutschlandsberg, local)"
+    },
+    {
+      "country": "GR",
+      "date": "2026-12-15",
+      "title": "Budget-day rally at Syntagma",
+      "kind": "announced",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "απεργία συλλαλητήριο Δεκέμβριος 2026 ΑΔΕΔΥ προϋπολογισμός 15 Δεκεμβρίου",
+          "lang": "el"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.powergame.gr/ellada/1468055/apergia-15-dekemvriou-ti-tha-ginei-me-scholeia-kai-mmm/",
+          "ok": true
+        }
+      ],
+      "outcome": "updated nextFor sources; no national strike called"
+    },
+    {
+      "country": "BE",
+      "date": "2026-12-10",
+      "title": "Foreign farmers' march near EU institutions",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "non-marchand manifestation Bruxelles 10 décembre 2026 manifestants",
+          "lang": "fr"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.parismatch.be/actualites/societe/2026/12/10/manifestation-nationale-le-non-marchand-et-les-agriculteurs-dans-les-rues-de-bruxelles-ce-jeudi-WKMWUQ4QSJHRLMKL5W23JD5L7Y/",
+          "ok": true
+        }
+      ],
+      "outcome": "dropped: EU-level protest mainly by farmers from Italy (foreign event); mentioned in the BE event's extra"
+    },
+    {
+      "country": "NO",
+      "date": "2026-12-08",
+      "title": "Private kindergarten strike",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "streik demonstrasjon desember 2026 Oslo barnehage",
+          "lang": "no"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://kommunikasjon.ntb.no/pressemelding/19168745/streik-i-fus-og-andre-private-barnehager-nho-ville-ikke-sikre-de-ansattes-pensjon?lang=no",
+          "ok": true
+        }
+      ],
+      "outcome": "dropped: ordinary collective-bargaining strike at 26 kindergartens, no protest reported"
+    },
+    {
+      "country": "FR",
+      "date": "2026-12-11",
+      "title": "SNCF strike from 11 Dec evening",
+      "kind": "announced",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "intersyndicale grève manifestation France 11 décembre 2026 gouvernement syndicats prochaine mobilisation",
+          "lang": "fr"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.brut.media/fr/articles/france/societe/sncf-lintersyndicale-maintient-son-appel-a-la-greve-a-partir-du-11-decembre-au-soir",
+          "ok": true
+        }
+      ],
+      "outcome": "dropped: old article (Fret SNCF call of December 2024)"
+    },
+    {
+      "country": "ES",
+      "date": "2026-12-21",
+      "title": "Labour inspectors' strike",
+      "kind": "announced",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "huelga general convocada diciembre 2026 manifestación miles",
+          "lang": "es"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.economistjurist.es/reportajes/la-inspeccion-de-trabajo-plantea-tres-dias-de-huelga-general-ante-la-falta-de-respuesta-del-gobierno-a-sus-reivindicaciones",
+          "ok": false
+        }
+      ],
+      "outcome": "dropped: old article (notice dated Wednesday 7 December, an earlier year)"
+    }
+  ],
+  "gdelt": {
+    "leads": 16,
+    "added": 3,
+    "dismissed": "AL, DE, FI and XK leads matched real events (AL 8 Dec, DE 8 Dec and FI 6 Dec added; XK 7 Dec added from searches); IT, IE, CH, GB, NL, TR leads were unrelated articles (obituary, Indian Air Force, NI budget, EU civil-liberties report, COP31)"
+  }
+}

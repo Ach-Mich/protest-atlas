@@ -362,7 +362,9 @@
       "hln.be"
     ],
     "crowdCount": "sometimes",
-    "notes": []
+    "notes": [
+      "11 Dec 2026: lesoir.be, standaard.be and hln.be are refused by the search tool; Belga dispatches with police/union counts are carried in full by lalibre.be and lavenir.net."
+    ]
   },
   "BG": {
     "official": [
@@ -856,7 +858,8 @@
     ],
     "crowdCount": "sometimes",
     "notes": [
-      "Regional public transport strikes (FNV/CNV, Arriva, Transdev, EBS, Qbuzz, Keolis) are reported as nationwide by Omroep Brabant (omroepbrabant.nl, readable); NOS and NL Times did not surface a day-of report (27 Nov 2026)."
+      "Regional public transport strikes (FNV/CNV, Arriva, Transdev, EBS, Qbuzz, Keolis) are reported as nationwide by Omroep Brabant (omroepbrabant.nl, readable); NOS and NL Times did not surface a day-of report (27 Nov 2026).",
+      "11 Dec 2026: nu.nl, volkskrant.nl and nrc.nl are refused by the search tool; use nos.nl and nltimes.nl."
     ]
   },
   "NO": {

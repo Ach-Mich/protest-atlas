@@ -1,81 +1,17 @@
 {
   "AL": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Albania",
     "events": [
       {
-        "arrests": 4,
-        "arrestsNote": "State Police: 4 arrested, 7 others under criminal proceedings, 12 administrative penalties (as reported by Euronews Albania)",
-        "cause": "Resignation of PM Rama, corruption, education",
-        "date": "2026-11-07",
-        "deaths": null,
-        "extra": "No turnout figures. Police used water cannon and tear gas outside the PM's office; stones, fireworks and Molotov cocktails thrown.",
-        "form": "street",
-        "off": null,
-        "org": "\"Students in Protest\", joined by Democratic Party supporters",
-        "orgc": null,
-        "paris": null,
-        "policeInj": null,
-        "protInj": null,
-        "reach": "national",
-        "src": [
-          [
-            "Albanian Daily News, 7 Nov 2026",
-            "https://albaniandailynews.com/news/students-lead-national-protest-in-tirana-demand-prime-minister-edi-rama-s-resignation"
-          ],
-          [
-            "Albanian Daily News, 7 Nov 2026",
-            "https://albaniandailynews.com/news/clashes-erupt-outside-albania-s-prime-minister-s-office-as-police-use-water-cannons-and-tear-gas-to-disperse-protesters-1"
-          ],
-          [
-            "Euronews Albania, 8 Nov 2026",
-            "https://euronews.al/en/tirana-protest-four-arrested-seven-others-under-investigation-following-violent-clashes/"
-          ],
-          [
-            "BalkanWeb, 7 Nov 2026",
-            "https://www.balkanweb.com/?p=3076247"
-          ]
-        ],
-        "title": "National student protest in Tirana",
-        "warn": "Arrest figure is the State Police's as reported by the press (Euronews Albania); no turnout or injury figures reported."
-      },
-      {
-        "arrests": 6,
-        "arrestsNote": "charged with attempted murder of a police officer, including a US citizen",
-        "cause": "Resignation of PM Rama",
-        "date": "2026-10-31",
-        "deaths": null,
-        "extra": "Molotov cocktails thrown; police used tear gas and water cannon. No turnout figures.",
-        "form": "street",
-        "off": null,
-        "org": "Students and supporters",
-        "orgc": null,
-        "paris": null,
-        "policeInj": null,
-        "protInj": null,
-        "reach": "national",
-        "src": [
-          [
-            "Albanian Daily News, 31 Oct 2026",
-            "https://albaniandailynews.com/news/clashes-escalate-between-protesters-and-police-as-molotov-cocktails-are-thrown"
-          ],
-          [
-            "Albanian Daily News, 1 Nov 2026",
-            "https://albaniandailynews.com/news/u-s-citizen-arrested-in-tirana-following-october-31-anti-government-protest"
-          ]
-        ],
-        "title": "Student protest at the education ministry",
-        "warn": "Single outlet."
-      },
-      {
         "arrests": null,
-        "cause": "Resignation of PM Rama",
-        "date": "2026-10-24",
+        "cause": "Education costs, jobs, corruption",
+        "date": "2026-10-14",
         "deaths": null,
-        "extra": "Thousands; no official count. Stones thrown and a bin set alight; water cannon deployed.",
+        "extra": "Tens of thousands of students (Reuters). Fire at the education ministry; a nearby bank branch burned; tear gas and water cannon.",
         "form": "street",
         "off": null,
-        "org": "Democratic Party supporters, students, some lecturers and doctors",
+        "org": "Students",
         "orgc": null,
         "paris": null,
         "policeInj": null,
@@ -83,11 +19,11 @@
         "reach": "national",
         "src": [
           [
-            "Euronews (IT), 24 Oct 2026",
-            "https://it.euronews.com/2026/10/24/albania-proteste-e-tensioni-a-tirana-opposizione-e-studenti-uniti-contro-edi-rama"
+            "Business Day / Reuters, 14 Oct 2026",
+            "https://www.businessday.co.za/world/europe/2026-10-14-buildings-ablaze-in-albanian-capital-as-violent-student-protests-erupt/"
           ]
         ],
-        "title": "Opposition and student rallies in Tirana"
+        "title": "Student protests turn violent in Tirana"
       },
       {
         "arrests": 167,
@@ -123,13 +59,13 @@
       },
       {
         "arrests": null,
-        "cause": "Education costs, jobs, corruption",
-        "date": "2026-10-14",
+        "cause": "Resignation of PM Rama",
+        "date": "2026-10-24",
         "deaths": null,
-        "extra": "Tens of thousands of students (Reuters). Fire at the education ministry; a nearby bank branch burned; tear gas and water cannon.",
+        "extra": "Thousands; no official count. Stones thrown and a bin set alight; water cannon deployed.",
         "form": "street",
         "off": null,
-        "org": "Students",
+        "org": "Democratic Party supporters, students, some lecturers and doctors",
         "orgc": null,
         "paris": null,
         "policeInj": null,
@@ -137,11 +73,75 @@
         "reach": "national",
         "src": [
           [
-            "Business Day / Reuters, 14 Oct 2026",
-            "https://www.businessday.co.za/world/europe/2026-10-14-buildings-ablaze-in-albanian-capital-as-violent-student-protests-erupt/"
+            "Euronews (IT), 24 Oct 2026",
+            "https://it.euronews.com/2026/10/24/albania-proteste-e-tensioni-a-tirana-opposizione-e-studenti-uniti-contro-edi-rama"
           ]
         ],
-        "title": "Student protests turn violent in Tirana"
+        "title": "Opposition and student rallies in Tirana"
+      },
+      {
+        "arrests": 6,
+        "arrestsNote": "charged with attempted murder of a police officer, including a US citizen",
+        "cause": "Resignation of PM Rama",
+        "date": "2026-10-31",
+        "deaths": null,
+        "extra": "Molotov cocktails thrown; police used tear gas and water cannon. No turnout figures.",
+        "form": "street",
+        "off": null,
+        "org": "Students and supporters",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "national",
+        "src": [
+          [
+            "Albanian Daily News, 31 Oct 2026",
+            "https://albaniandailynews.com/news/clashes-escalate-between-protesters-and-police-as-molotov-cocktails-are-thrown"
+          ],
+          [
+            "Albanian Daily News, 1 Nov 2026",
+            "https://albaniandailynews.com/news/u-s-citizen-arrested-in-tirana-following-october-31-anti-government-protest"
+          ]
+        ],
+        "title": "Student protest at the education ministry",
+        "warn": "Single outlet."
+      },
+      {
+        "arrests": 4,
+        "arrestsNote": "State Police: 4 arrested, 7 others under criminal proceedings, 12 administrative penalties (as reported by Euronews Albania)",
+        "cause": "Resignation of PM Rama, corruption, education",
+        "date": "2026-11-07",
+        "deaths": null,
+        "extra": "No turnout figures. Police used water cannon and tear gas outside the PM's office; stones, fireworks and Molotov cocktails thrown.",
+        "form": "street",
+        "off": null,
+        "org": "\"Students in Protest\", joined by Democratic Party supporters",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "national",
+        "src": [
+          [
+            "Albanian Daily News, 7 Nov 2026",
+            "https://albaniandailynews.com/news/students-lead-national-protest-in-tirana-demand-prime-minister-edi-rama-s-resignation"
+          ],
+          [
+            "Albanian Daily News, 7 Nov 2026",
+            "https://albaniandailynews.com/news/clashes-erupt-outside-albania-s-prime-minister-s-office-as-police-use-water-cannons-and-tear-gas-to-disperse-protesters-1"
+          ],
+          [
+            "Euronews Albania, 8 Nov 2026",
+            "https://euronews.al/en/tirana-protest-four-arrested-seven-others-under-investigation-following-violent-clashes/"
+          ],
+          [
+            "BalkanWeb, 7 Nov 2026",
+            "https://www.balkanweb.com/?p=3076247"
+          ]
+        ],
+        "title": "National student protest in Tirana",
+        "warn": "Arrest figure is the State Police's as reported by the press (Euronews Albania); no turnout or injury figures reported."
       },
       {
         "arrests": 12,
@@ -208,6 +208,44 @@
         ],
         "title": "Second day of clashes in Tirana; opposition MP hit by rubber bullet",
         "warn": "Single outlet so far."
+      },
+      {
+        "arrests": 20,
+        "arrestsNote": "Euronews: police arrested 20 protesters suspected of violent acts; the Ombudsman found 25 people, including minors, held at Police Commissariat No. 1 in overcrowded, unheated rooms",
+        "cause": "Corruption; demand for PM Rama's resignation",
+        "date": "2026-12-08",
+        "deaths": null,
+        "extra": "Thousands marched (L'Espresso); police used water cannon outside the PM's office after Molotov cocktails were thrown. No official turnout figure, so tagged local under our rule.",
+        "form": "street",
+        "minor": true,
+        "off": null,
+        "org": "Students and citizens' anti-government movement (organisers not named); march from the Student City on the anniversary of the December 1990 student movement",
+        "orgc": null,
+        "paris": null,
+        "policeInj": 1,
+        "protInj": 6,
+        "protInjNote": "Health Ministry via Euronews: six protesters injured; one police officer suffered severe burns from a Molotov cocktail",
+        "reach": "local",
+        "src": [
+          [
+            "Euronews, 9 Dec 2026",
+            "https://www.euronews.com/2026/12/09/protesters-throw-molotov-cocktails-at-police-during-anti-government-protest-in-albania"
+          ],
+          [
+            "Balkanweb, 9 Dec 2026 (Ombudsman)",
+            "https://www.balkanweb.com/protesta-e-8-dhjetorit-avokati-i-popullit-25-persona-jane-mbajtur-ne-ambiente-pa-ngrohje-dhe-te-mbipopulluara/"
+          ],
+          [
+            "Balkanweb, 8 Dec 2026 (call)",
+            "https://www.balkanweb.com/192-dite-revolte-sot-8-dhjetor-qytetaret-mblidhen-ne-proteste-kombetare/"
+          ],
+          [
+            "L'Espresso, 9 Dec 2026",
+            "https://lespresso.it/c/mondo/2026/12/09/proteste-albania-8-dicembre-video/66321"
+          ]
+        ],
+        "title": "Youth Day protest in Tirana; Molotov cocktails and water cannon",
+        "warn": "Arrest and injury figures are as reported by Euronews (Health Ministry); no police release found (checked: Euronews, Balkanweb, albeu). Serious-injury figure rests on one report."
       }
     ],
     "groups": [
@@ -272,7 +310,7 @@
       "Jobs",
       "Healthcare"
     ],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "story": [
       {
         "big": true,
@@ -326,7 +364,7 @@
         "title": "Opposition storms parliament"
       }
     ],
-    "summary": "Student-led protests since 13 October, joined by the opposition Democratic Party, demand Prime Minister Edi Rama's resignation over corruption, education costs, jobs and healthcare. The Independence Day protest on 28 November left 47 people injured, including 20 police officers, by the Health Ministry's count, and clashes resumed on 29 November.",
+    "summary": "Student-led protests since 13 October, joined by the opposition Democratic Party, demand Prime Minister Edi Rama's resignation over corruption, education costs, jobs and healthcare. The Independence Day protest on 28 November left 47 people injured by the Health Ministry's count; on 8 December, Youth Day, protesters threw Molotov cocktails and police used water cannon, with about 20 arrests reported.",
     "themes": [
       "governance",
       "education",
@@ -334,40 +372,12 @@
       "services"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-01T06:48:36+01:00"
+    "updatedAt": "2026-12-11T06:48:54+01:00"
   },
   "AT": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Austria",
     "events": [
-      {
-        "arrests": null,
-        "arrestsNote": "About 60 detained under administrative law and 6 arrested under criminal procedure, per police; most after a morning protest at the University of Vienna that police dissolved",
-        "cause": "More money for education, climate and social spending instead of rearmament",
-        "date": "2026-11-20",
-        "deaths": null,
-        "extra": "Between 1,000 and 3,000 in Vienna depending on the source; police used pepper spray at the university. Rallies in 14 Austrian cities.",
-        "form": "both",
-        "off": null,
-        "org": "Alliance of student and youth groups and NGOs, including the ÖH, Fridays for Future and Attac",
-        "orgc": null,
-        "paris": null,
-        "policeInj": null,
-        "protInj": null,
-        "reach": "national",
-        "src": [
-          [
-            "ORF Wien, 20 Nov 2026",
-            "https://wien.orf.at/stories/3380449/"
-          ],
-          [
-            "VOL.AT (APA), 20 Nov 2026",
-            "https://www.vol.at/wiener-jugenddemo-eskaliert-festnahmen-und-polizeieinsatz/11358110"
-          ]
-        ],
-        "title": "Youth strike: rallies in 14 cities, largest in Vienna",
-        "warn": "No official count; arrest figures approximate"
-      },
       {
         "arrests": null,
         "cause": "University budget cuts",
@@ -397,6 +407,34 @@
           ]
         ],
         "title": "Demonstration for university funding"
+      },
+      {
+        "arrests": null,
+        "arrestsNote": "About 60 detained under administrative law and 6 arrested under criminal procedure, per police; most after a morning protest at the University of Vienna that police dissolved",
+        "cause": "More money for education, climate and social spending instead of rearmament",
+        "date": "2026-11-20",
+        "deaths": null,
+        "extra": "Between 1,000 and 3,000 in Vienna depending on the source; police used pepper spray at the university. Rallies in 14 Austrian cities.",
+        "form": "both",
+        "off": null,
+        "org": "Alliance of student and youth groups and NGOs, including the ÖH, Fridays for Future and Attac",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "national",
+        "src": [
+          [
+            "ORF Wien, 20 Nov 2026",
+            "https://wien.orf.at/stories/3380449/"
+          ],
+          [
+            "VOL.AT (APA), 20 Nov 2026",
+            "https://www.vol.at/wiener-jugenddemo-eskaliert-festnahmen-und-polizeieinsatz/11358110"
+          ]
+        ],
+        "title": "Youth strike: rallies in 14 cities, largest in Vienna",
+        "warn": "No official count; arrest figures approximate"
       },
       {
         "arrests": null,
@@ -475,6 +513,30 @@
           ]
         ],
         "title": "Retail warning strikes in individual stores (2–4 December), starting with an action day in Eisenstadt"
+      },
+      {
+        "arrests": null,
+        "cause": "Retail collective bargaining: pay",
+        "date": "2026-12-09",
+        "deaths": null,
+        "extra": "More than 150 retail employees marched per GPA; stoppage 07:30–10:00 with a rally at the Fachmarktzentrum; stores in Salzburg's Europark also affected.",
+        "form": "both",
+        "minor": true,
+        "off": null,
+        "org": "GPA union",
+        "orgc": 150,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "local",
+        "src": [
+          [
+            "weekend.at, 9 Dec 2026",
+            "https://www.weekend.at/bundesland/salzburg/streik-supermarkt-hallein"
+          ]
+        ],
+        "title": "Retail warning strike and march in Hallein",
+        "warn": "Single regional source (weekend.at); participant figure is the union GPA's."
       }
     ],
     "groups": [
@@ -498,8 +560,8 @@
         "type": "students"
       }
     ],
-    "next": "No national date announced in our sources yet. GPA plans further retail warning strikes, focused on Hallein (Salzburg) on 9 December, Wörgl (Tyrol) on 10 December and Deutschlandsberg (Styria) on 12 December.",
-    "nextDate": "2026-12-09",
+    "next": "No national date announced in our sources yet. GPA holds a retail warning-strike focus day in Deutschlandsberg (Styria) on 12 December, after Hallein (9 Dec) and Wörgl (10 Dec); the next bargaining round is on 15 December.",
+    "nextDate": "2026-12-12",
     "nextFor": {
       "by": "GPA union (retail collective bargaining)",
       "demands": [
@@ -509,6 +571,10 @@
         [
           "ORF, 3 Dec 2026",
           "https://orf.at/stories/3450020/"
+        ],
+        [
+          "weekend.at, 9 Dec 2026",
+          "https://www.weekend.at/bundesland/salzburg/streik-supermarkt-hallein"
         ]
       ]
     },
@@ -536,17 +602,17 @@
       "Military spending",
       "Education"
     ],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "summary": "Students and university staff marched in Vienna on 22 October for more university funding, and young people rallied in 14 cities on 20 November against rearmament and for education and social spending; police detained dozens in Vienna. About 2,500 men rallied in Vienna on 28 November against violence towards women. Retail staff have held warning strikes in individual stores since 2 December over pay.",
     "themes": [
       "education",
       "war"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-08T06:46:39+01:00"
+    "updatedAt": "2026-12-11T06:48:54+01:00"
   },
   "BA": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Bosnia & Herzegovina",
     "events": [],
     "lastProtest": {
@@ -560,15 +626,140 @@
       "title": "Several days of protests in Sarajevo and other cities after a fatal tram accident"
     },
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "BE": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Belgium",
     "events": [
+      {
+        "arrests": 50,
+        "arrestsNote": "about 50 administrative",
+        "cause": "Wage indexation, pension malus, labour reforms",
+        "date": "2026-03-12",
+        "deaths": null,
+        "form": "street",
+        "off": 80000,
+        "org": "Unions (FGTB, CSC)",
+        "orgPlus": true,
+        "orgc": 100000,
+        "paris": null,
+        "policeInj": null,
+        "protInj": 3,
+        "protInjNote": "at least",
+        "reach": "national",
+        "src": [
+          [
+            "L'Avenir, 12 Mar 2026",
+            "https://www.lavenir.net/actu/belgique/politique/2026/03/12/80-000-manifestants-50-arrestations-et-linflexibilite-de-bart-de-wever-ce-quil-faut-retenir-de-la-manifestation-nationale-AYGH2RHAU5B5BOPQCEYNMXVTYM/"
+          ]
+        ],
+        "title": "National demonstration"
+      },
+      {
+        "arrests": null,
+        "cause": "Spending cuts and reforms",
+        "date": "2026-05-12",
+        "deaths": null,
+        "extra": "Nearly half of Brussels Airport flights cancelled; all Charleroi flights cancelled",
+        "form": "both",
+        "off": 40000,
+        "org": "Unions",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "national",
+        "src": [
+          [
+            "La Libre, 12 May 2026",
+            "https://www.lalibre.be/belgique/2026/05/12/direct-greve-nationale-les-syndicats-belges-defient-a-nouveau-le-gouvernement-dans-la-rue-ce-mardi-GAV2HHGNRBBBDJHRIBJTDLUNGA/"
+          ]
+        ],
+        "title": "National strike"
+      },
+      {
+        "arrests": 110,
+        "arrestsNote": "about 80 administrative, 30 judicial",
+        "cause": "Wage indexation, VAT, working time",
+        "date": "2026-10-09",
+        "deaths": null,
+        "extra": "Clashes near Gare Centrale; a bus burned; 107 flights cancelled at Brussels Airport",
+        "form": "both",
+        "off": 30000,
+        "org": "FGTB, with CSC",
+        "orgc": 50000,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "national",
+        "src": [
+          [
+            "VRT NWS, 9 Oct 2026",
+            "https://www.vrt.be/vrtnws/fr/2026/10/09/entre-30-000-et-50-000-personnes-manifestent-a-bruxelles-contre/"
+          ],
+          [
+            "DH, 9 Oct 2026",
+            "https://www.dhnet.be/actu/belgique/2026/10/09/direct-greve-nationale-voici-les-derniers-avancements-des-manifestations-en-belgique-SY3HEVXJDBA2DHLTZ2FESQBRIY/"
+          ]
+        ],
+        "strike": true,
+        "title": "National demonstration in Brussels"
+      },
+      {
+        "arrests": null,
+        "cause": "Federal budget measures",
+        "date": "2026-10-12",
+        "deaths": null,
+        "extra": "Rail (SNCB) disruption planned from 11 Oct 22:00 to the last train on 12 Oct",
+        "form": "strike",
+        "off": null,
+        "org": "Public-service unions",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "national",
+        "src": [
+          [
+            "Paris Match Belgique, 8 Oct 2026",
+            "https://www.parismatch.be/actualites/societe/2026/10/08/manifestation-nationale-de-ce-vendredi-9-et-greve-du-lundi-12-octobre-voici-les-perturbations-prevues-UYOXOP5T35FNHJWH26HMKJXTMQ/"
+          ]
+        ],
+        "title": "Public-services strike day",
+        "warn": "Source is a notice published before the strike; turnout not reported"
+      },
+      {
+        "arrests": null,
+        "cause": "Education cuts, higher tuition fees and student precarity",
+        "date": "2026-11-17",
+        "deaths": null,
+        "extra": "Thousands per Paris Match; after the march protesters blocked the inner ring road between Madou and Arts-Loi, and police stopped them reaching the Les Engagés headquarters. No arrests reported.",
+        "form": "street",
+        "minor": true,
+        "off": null,
+        "org": "FEF (French-speaking students' federation), backed by FGTB and CSC",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "local",
+        "src": [
+          [
+            "Paris Match Belgique, 17 Nov 2026",
+            "https://www.parismatch.be/actualites/2026/11/17/la-petite-ceinture-a-bruxelles-bloquee-par-des-etudiants-EJLHI7GHHZBDJHZEXKQCNWME7Y/"
+          ],
+          [
+            "CSC, call for 17 Nov",
+            "https://www.lacsc.be/actualite/campagnes/17-novembre---la-jeunesse-contre-attaque"
+          ]
+        ],
+        "title": "Student march in Brussels against education cuts",
+        "warn": "No police or organisers' count found."
+      },
       {
         "arrests": 8,
         "arrestsNote": "Four administrative and four judicial arrests after incidents near Gare du Midi, per police; provisional toll",
@@ -603,128 +794,38 @@
       },
       {
         "arrests": null,
-        "cause": "Education cuts, higher tuition fees and student precarity",
-        "date": "2026-11-17",
+        "cause": "Underfunding of social, health and culture services and budget cuts",
+        "date": "2026-12-10",
         "deaths": null,
-        "extra": "Thousands per Paris Match; after the march protesters blocked the inner ring road between Madou and Arts-Loi, and police stopped them reaching the Les Engagés headquarters. No arrests reported.",
+        "extra": "March from Brussels-North, shortened by rain; calm, no incidents reported. A separate march by farmers (mostly from Italy) against EU farm budget cuts took place the same day near the EU institutions.",
         "form": "street",
-        "minor": true,
-        "off": null,
-        "org": "FEF (French-speaking students' federation), backed by FGTB and CSC",
-        "orgc": null,
+        "off": 5000,
+        "org": "Union common front of the non-profit sector (CNE/CSC, SETCa, CGSLB, CGSP and CSC Services publics)",
+        "orgc": 14000,
         "paris": null,
         "policeInj": null,
         "protInj": null,
-        "reach": "local",
+        "reach": "national",
         "src": [
           [
-            "Paris Match Belgique, 17 Nov 2026",
-            "https://www.parismatch.be/actualites/2026/11/17/la-petite-ceinture-a-bruxelles-bloquee-par-des-etudiants-EJLHI7GHHZBDJHZEXKQCNWME7Y/"
+            "L'Avenir (Belga), 10 Dec 2026",
+            "https://www.lavenir.net/regions/bruxelles/2026/12/10/manifestation-nationale-du-secteur-non-marchand-plusieurs-milliers-de-manifestants-appellent-a-des-investissements-GMGG4E6BCBCT7GWUB4Q4IVEMII/"
           ],
           [
-            "CSC, call for 17 Nov",
-            "https://www.lacsc.be/actualite/campagnes/17-novembre---la-jeunesse-contre-attaque"
-          ]
-        ],
-        "title": "Student march in Brussels against education cuts",
-        "warn": "No police or organisers' count found."
-      },
-      {
-        "arrests": null,
-        "cause": "Federal budget measures",
-        "date": "2026-10-12",
-        "deaths": null,
-        "extra": "Rail (SNCB) disruption planned from 11 Oct 22:00 to the last train on 12 Oct",
-        "form": "strike",
-        "off": null,
-        "org": "Public-service unions",
-        "orgc": null,
-        "paris": null,
-        "policeInj": null,
-        "protInj": null,
-        "reach": "national",
-        "src": [
-          [
-            "Paris Match Belgique, 8 Oct 2026",
-            "https://www.parismatch.be/actualites/societe/2026/10/08/manifestation-nationale-de-ce-vendredi-9-et-greve-du-lundi-12-octobre-voici-les-perturbations-prevues-UYOXOP5T35FNHJWH26HMKJXTMQ/"
-          ]
-        ],
-        "title": "Public-services strike day",
-        "warn": "Source is a notice published before the strike; turnout not reported"
-      },
-      {
-        "arrests": 110,
-        "arrestsNote": "about 80 administrative, 30 judicial",
-        "cause": "Wage indexation, VAT, working time",
-        "date": "2026-10-09",
-        "deaths": null,
-        "extra": "Clashes near Gare Centrale; a bus burned; 107 flights cancelled at Brussels Airport",
-        "form": "both",
-        "off": 30000,
-        "org": "FGTB, with CSC",
-        "orgc": 50000,
-        "paris": null,
-        "policeInj": null,
-        "protInj": null,
-        "reach": "national",
-        "src": [
-          [
-            "VRT NWS, 9 Oct 2026",
-            "https://www.vrt.be/vrtnws/fr/2026/10/09/entre-30-000-et-50-000-personnes-manifestent-a-bruxelles-contre/"
+            "La Libre (Belga), 10 Dec 2026",
+            "https://www.lalibre.be/belgique/societe/2026/12/10/entre-5000-et-14000-manifestants-a-bruxelles-contre-les-coupes-budgetaires-WTEIZ654BZDEXID6QFCDJ7KOB4/"
           ],
           [
-            "DH, 9 Oct 2026",
-            "https://www.dhnet.be/actu/belgique/2026/10/09/direct-greve-nationale-voici-les-derniers-avancements-des-manifestations-en-belgique-SY3HEVXJDBA2DHLTZ2FESQBRIY/"
-          ]
-        ],
-        "strike": true,
-        "title": "National demonstration in Brussels"
-      },
-      {
-        "arrests": null,
-        "cause": "Spending cuts and reforms",
-        "date": "2026-05-12",
-        "deaths": null,
-        "extra": "Nearly half of Brussels Airport flights cancelled; all Charleroi flights cancelled",
-        "form": "both",
-        "off": 40000,
-        "org": "Unions",
-        "orgc": null,
-        "paris": null,
-        "policeInj": null,
-        "protInj": null,
-        "reach": "national",
-        "src": [
+            "Paris Match Belgique, 10 Dec 2026",
+            "https://www.parismatch.be/actualites/societe/2026/12/10/manifestation-nationale-le-non-marchand-et-les-agriculteurs-dans-les-rues-de-bruxelles-ce-jeudi-WKMWUQ4QSJHRLMKL5W23JD5L7Y/"
+          ],
           [
-            "La Libre, 12 May 2026",
-            "https://www.lalibre.be/belgique/2026/05/12/direct-greve-nationale-les-syndicats-belges-defient-a-nouveau-le-gouvernement-dans-la-rue-ce-mardi-GAV2HHGNRBBBDJHRIBJTDLUNGA/"
+            "RTBF, 10 Dec 2026 (day recap)",
+            "https://www.rtbf.be/article/le-recap-de-ce-jeudi-10-decembre-mobilisation-du-non-marchand-affaire-chovanec-amodei-personnalite-de-l-annee-de-time-les-trois-infos-a-retenir-11828321"
           ]
         ],
-        "title": "National strike"
-      },
-      {
-        "arrests": 50,
-        "arrestsNote": "about 50 administrative",
-        "cause": "Wage indexation, pension malus, labour reforms",
-        "date": "2026-03-12",
-        "deaths": null,
-        "form": "street",
-        "off": 80000,
-        "org": "Unions (FGTB, CSC)",
-        "orgPlus": true,
-        "orgc": 100000,
-        "paris": null,
-        "policeInj": null,
-        "protInj": 3,
-        "protInjNote": "at least",
-        "reach": "national",
-        "src": [
-          [
-            "L'Avenir, 12 Mar 2026",
-            "https://www.lavenir.net/actu/belgique/politique/2026/03/12/80-000-manifestants-50-arrestations-et-linflexibilite-de-bart-de-wever-ce-quil-faut-retenir-de-la-manifestation-nationale-AYGH2RHAU5B5BOPQCEYNMXVTYM/"
-          ]
-        ],
-        "title": "National demonstration"
+        "title": "National non-profit sector demonstration in Brussels",
+        "warn": "Police (5,000) and union (14,000) figures as given by Belga, which lists them as 'respectively' police and unions; no police release found (checked: L'Avenir/Belga, La Libre/Belga, RTBF, Paris Match)."
       }
     ],
     "groups": [
@@ -766,29 +867,20 @@
         "short": "French-speaking students",
         "since": "Autumn 2026",
         "type": "students"
+      },
+      {
+        "items": [
+          "Immediate investment in non-profit jobs and services",
+          "Resources that match staff shortages and growing needs",
+          "No savings in the social, health and culture sectors"
+        ],
+        "name": "Non-profit sector union common front (CNE/CSC, SETCa, CGSLB, CGSP)",
+        "short": "non-profit sector unions",
+        "since": "Since October",
+        "type": "sector"
       }
     ],
-    "next": "The union common front of the non-profit sector (social, health and culture, public and private) calls a national demonstration in Brussels on Thursday 10 December, starting at Brussels-North; no strike notice reported. At skeyes (air traffic control), the CSC Transcom and SLFP unions have filed a strike notice from 9 December; no strike date set (RTBF).",
-    "nextDate": "2026-12-10",
-    "nextFor": {
-      "by": "Union common front of the non-profit sector (CNE/CSC, SETCa, CGSLB and the public-services unions CGSP and CSC Services publics)",
-      "demands": [
-        "Immediate investment in non-profit jobs and services",
-        "Resources that match staff shortages and growing needs",
-        "No savings in the social, health and culture sectors"
-      ],
-      "src": [
-        [
-          "CSC, 16 Oct 2026",
-          "https://www.lacsc.be/page-dactualites/2026/10/16/non-marchand---une-grande-manifestation-nationale-le-10-decembre-a-bruxelles"
-        ],
-        [
-          "Common-front press release, 16 Oct 2026",
-          "https://www.lacsc.be/docs/default-source/acvbie-cscbie-document/persberichten-communiqu%C3%A9s-de-presse/2026/comunique-de-presse-en-front-commun-16102026---non-marchand---le-10-decembre-on-marche-sur-bruxelles-investir-c-est-maintenant.pdf?sfvrsn=8517bc43_2"
-        ]
-      ]
-    },
-    "nextReach": "local",
+    "next": "No new national date announced in our sources yet. At skeyes (air traffic control), the CSC Transcom and SLFP unions have filed a strike notice from 9 December; no strike date set.",
     "pressure": {
       "assessedAt": "2026-11-24",
       "crackdown": false,
@@ -820,7 +912,7 @@
       "VAT increase",
       "Working time"
     ],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "story": [
       {
         "big": true,
@@ -905,17 +997,17 @@
         "title": "FGTB backs the students' 17 Nov protest"
       }
     ],
-    "summary": "Unions FGTB, CSC and Synova have protested all year against the De Wever government's austerity plan; about 50,000 marched in Brussels on 23 November by the police count (70,000 per unions) as the coalition remained deadlocked on the budget. Students are also protesting cuts to education.",
+    "summary": "Unions FGTB, CSC and Synova have protested all year against the De Wever government's austerity plan; about 50,000 marched in Brussels on 23 November by the police count (70,000 per unions) as the coalition remained deadlocked on the budget. Students are also protesting cuts to education. On 10 December the non-profit sector unions marched in Brussels for more investment in social, health and culture services (5,000 by the police count, 14,000 per the unions).",
     "themes": [
       "wages",
       "austerity",
       "cost"
     ],
     "tier": "watch",
-    "updatedAt": "2026-11-27T06:52:39+01:00"
+    "updatedAt": "2026-12-11T06:48:54+01:00"
   },
   "BG": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Bulgaria",
     "events": [
       {
@@ -986,7 +1078,7 @@
       "Foreign policy toward Russia",
       "2027 budget: wages & pensions"
     ],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "summary": "A large crowd rallied outside the Presidency in Sofia on 20 October, accusing Prime Minister Roumen Radev and President Iliana Yotova of a soft response to Black Sea ship attacks blamed on Russia.",
     "themes": [
       "war",
@@ -998,47 +1090,19 @@
     "updatedAt": "2026-11-27T06:49:44+01:00"
   },
   "CH": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Switzerland",
     "events": [
       {
-        "arrests": 33,
-        "arrestsNote": "Zurich only, per the city police; no national total",
-        "cause": "Against rearmament and austerity; for education, social spending and climate protection",
-        "date": "2026-11-20",
-        "deaths": null,
-        "extra": "About 2,000 in Bern per cantonal police; over 1,000 in Zurich, several thousand in Lausanne, several hundred in Basel and about 200 in St. Gallen. Police used rubber bullets, tear gas and water cannon in Basel and Zurich, and tear gas and water cannon in Lausanne.",
-        "form": "both",
-        "off": null,
-        "org": "Bündnis Jugendstreik (youth strike alliance) with JUSO; backed by the Swiss Trade Union Federation",
-        "orgc": 40000,
-        "paris": null,
-        "policeInj": null,
-        "protInj": null,
-        "reach": "national",
-        "src": [
-          [
-            "SRF, 20 Nov 2026",
-            "https://www.srf.ch/news/schweiz/schweizweiter-jugendstreik-jugend-demos-tausende-auf-der-strasse-wenige-zwischenfaelle"
-          ],
-          [
-            "20 Minuten, 20 Nov 2026",
-            "https://www.20min.ch/story/jugendproteste-schweiz-20-november-live-ticker-103670504"
-          ]
-        ],
-        "title": "Nationwide youth strike with demonstrations in about ten cities",
-        "warn": "No national official count; total is the organisers' figure"
-      },
-      {
         "arrests": null,
-        "cause": "Solidarity with Palestinians",
-        "date": "2026-10-10",
+        "cause": "Climate action after a record-hot summer",
+        "date": "2026-09-19",
         "deaths": null,
-        "extra": "About 2,000 in Lausanne and about 1,000 in Zurich, per a Wikipedia list; counts not attributed",
         "form": "street",
+        "gatherings": null,
         "minor": true,
         "off": null,
-        "org": "Not named in source",
+        "org": "Climate groups",
         "orgc": null,
         "paris": null,
         "policeInj": null,
@@ -1046,12 +1110,12 @@
         "reach": "local",
         "src": [
           [
-            "Wikipedia: pro-Palestinian protests in Switzerland",
-            "https://en.wikipedia.org/wiki/List_of_pro-Palestinian_protests_in_Switzerland"
+            "SRF",
+            "https://www.srf.ch/news/schweiz/lausanne-und-genf-tausende-demonstrierende-fordern-klima-massnahmen"
           ]
         ],
-        "title": "Pro-Palestinian march in Lausanne (about 1,000 in Zurich the same day)",
-        "warn": "Single source so far (Wikipedia list); regional demonstrations in two cities"
+        "title": "Climate protests in Lausanne and Geneva (thousands)",
+        "warn": "No official count; the organisers describe it as a start"
       },
       {
         "arrests": null,
@@ -1083,14 +1147,14 @@
       },
       {
         "arrests": null,
-        "cause": "Climate action after a record-hot summer",
-        "date": "2026-09-19",
+        "cause": "Solidarity with Palestinians",
+        "date": "2026-10-10",
         "deaths": null,
+        "extra": "About 2,000 in Lausanne and about 1,000 in Zurich, per a Wikipedia list; counts not attributed",
         "form": "street",
-        "gatherings": null,
         "minor": true,
         "off": null,
-        "org": "Climate groups",
+        "org": "Not named in source",
         "orgc": null,
         "paris": null,
         "policeInj": null,
@@ -1098,12 +1162,40 @@
         "reach": "local",
         "src": [
           [
-            "SRF",
-            "https://www.srf.ch/news/schweiz/lausanne-und-genf-tausende-demonstrierende-fordern-klima-massnahmen"
+            "Wikipedia: pro-Palestinian protests in Switzerland",
+            "https://en.wikipedia.org/wiki/List_of_pro-Palestinian_protests_in_Switzerland"
           ]
         ],
-        "title": "Climate protests in Lausanne and Geneva (thousands)",
-        "warn": "No official count; the organisers describe it as a start"
+        "title": "Pro-Palestinian march in Lausanne (about 1,000 in Zurich the same day)",
+        "warn": "Single source so far (Wikipedia list); regional demonstrations in two cities"
+      },
+      {
+        "arrests": 33,
+        "arrestsNote": "Zurich only, per the city police; no national total",
+        "cause": "Against rearmament and austerity; for education, social spending and climate protection",
+        "date": "2026-11-20",
+        "deaths": null,
+        "extra": "About 2,000 in Bern per cantonal police; over 1,000 in Zurich, several thousand in Lausanne, several hundred in Basel and about 200 in St. Gallen. Police used rubber bullets, tear gas and water cannon in Basel and Zurich, and tear gas and water cannon in Lausanne.",
+        "form": "both",
+        "off": null,
+        "org": "Bündnis Jugendstreik (youth strike alliance) with JUSO; backed by the Swiss Trade Union Federation",
+        "orgc": 40000,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "national",
+        "src": [
+          [
+            "SRF, 20 Nov 2026",
+            "https://www.srf.ch/news/schweiz/schweizweiter-jugendstreik-jugend-demos-tausende-auf-der-strasse-wenige-zwischenfaelle"
+          ],
+          [
+            "20 Minuten, 20 Nov 2026",
+            "https://www.20min.ch/story/jugendproteste-schweiz-20-november-live-ticker-103670504"
+          ]
+        ],
+        "title": "Nationwide youth strike with demonstrations in about ten cities",
+        "warn": "No national official count; total is the organisers' figure"
       }
     ],
     "groups": [
@@ -1142,7 +1234,7 @@
       "Education",
       "Climate action"
     ],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "summary": "Young people demonstrated in about ten cities on 20 November in a nationwide youth strike against rearmament and austerity, with about 40,000 taking part by the organisers' count; police used rubber bullets in Basel and Zurich. Earlier, climate and pro-Palestinian protests took place in September and October.",
     "themes": [
       "war",
@@ -1154,7 +1246,7 @@
     "updatedAt": "2026-11-24T06:50:04+01:00"
   },
   "CY": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Cyprus",
     "events": [
       {
@@ -1185,7 +1277,7 @@
     "reasons": [
       "Job security"
     ],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "summary": "Education ministry support-programme staff began an indefinite strike on 2 November and marched to the presidential palace on 5 November over job security and benefits.",
     "themes": [
       "wages"
@@ -1194,36 +1286,9 @@
     "updatedAt": "2026-11-24T06:50:04+01:00"
   },
   "CZ": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Czechia",
     "events": [
-      {
-        "arrests": null,
-        "cause": "Public media independence: against the bill replacing ČT and ČRo licence fees with state-budget funding",
-        "date": "2026-11-15",
-        "deaths": null,
-        "extra": "Organisers estimated 350,000 to 450,000 (about 400,000); police do not publish counts. Emergency services treated 27 people and took two to hospital, mainly for collapses and minor injuries. Police reported a few minor conflicts and seized four drones.",
-        "form": "street",
-        "off": null,
-        "org": "Milion chvilek pro demokracii",
-        "orgc": 400000,
-        "paris": null,
-        "policeInj": null,
-        "protInj": null,
-        "reach": "national",
-        "src": [
-          [
-            "ČT24, 15 Nov 2026",
-            "https://ct24.ceskatelevize.cz/clanek/domaci/protivladni-demonstrace-na-letne-379631"
-          ],
-          [
-            "Deník N live, 15 Nov 2026",
-            "https://denikn.cz/minuta/live/4490/demonstrace-za-verejnopravni-media-na-letne"
-          ]
-        ],
-        "title": "Milion chvilek rally on Letná plain, Prague",
-        "warn": "No official count (police do not publish attendance figures)."
-      },
       {
         "arrests": null,
         "cause": "Public media funding overhaul",
@@ -1276,6 +1341,33 @@
         ],
         "title": "Public media strike",
         "warn": "Announced strike; outcome not yet checked."
+      },
+      {
+        "arrests": null,
+        "cause": "Public media independence: against the bill replacing ČT and ČRo licence fees with state-budget funding",
+        "date": "2026-11-15",
+        "deaths": null,
+        "extra": "Organisers estimated 350,000 to 450,000 (about 400,000); police do not publish counts. Emergency services treated 27 people and took two to hospital, mainly for collapses and minor injuries. Police reported a few minor conflicts and seized four drones.",
+        "form": "street",
+        "off": null,
+        "org": "Milion chvilek pro demokracii",
+        "orgc": 400000,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "national",
+        "src": [
+          [
+            "ČT24, 15 Nov 2026",
+            "https://ct24.ceskatelevize.cz/clanek/domaci/protivladni-demonstrace-na-letne-379631"
+          ],
+          [
+            "Deník N live, 15 Nov 2026",
+            "https://denikn.cz/minuta/live/4490/demonstrace-za-verejnopravni-media-na-letne"
+          ]
+        ],
+        "title": "Milion chvilek rally on Letná plain, Prague",
+        "warn": "No official count (police do not publish attendance figures)."
       }
     ],
     "groups": [
@@ -1322,7 +1414,7 @@
       "Public media independence",
       "Government accountability"
     ],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "summary": "Organisers said about 400,000 people rallied on Letná plain in Prague on 15 November, the largest protest yet against the Babiš government's plan to scrap licence fees and fund Czech Television and Radio from the state budget; public media staff had struck on 3 November.",
     "themes": [
       "media",
@@ -1332,9 +1424,81 @@
     "updatedAt": "2026-12-04T06:47:02+01:00"
   },
   "DE": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Germany",
     "events": [
+      {
+        "arrests": null,
+        "cause": "Gaza solidarity",
+        "date": "2026-10-10",
+        "deaths": null,
+        "extra": "About 3,500 people per a regional news site",
+        "form": "street",
+        "gatherings": null,
+        "minor": true,
+        "off": null,
+        "org": "Not named in source",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "local",
+        "src": [
+          [
+            "MS Aktuell",
+            "https://ms-aktuell.de/?p=167304"
+          ]
+        ],
+        "title": "Pro-Palestine march in Berlin near the Chancellery",
+        "warn": "Single source so far"
+      },
+      {
+        "arrests": null,
+        "cause": "Education, health, climate, cost of living, conscription",
+        "date": "2026-10-31",
+        "deaths": null,
+        "extra": "Rallies in more than 30 cities; tens of thousands per organisers, no official count. Clashes and water cannon in Frankfurt, Cologne and Hamburg.",
+        "form": "street",
+        "off": null,
+        "org": "Youth movement \"Gen Z regelt\"",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "national",
+        "src": [
+          [
+            "AP via ABC News, 31 Oct 2026",
+            "https://abcnews.com/International/wireStory/france-heads-weekend-protests-youth-led-rallies-sweep-137729925"
+          ]
+        ],
+        "title": "\"Gen Z regelt\" youth rallies"
+      },
+      {
+        "arrests": 20,
+        "arrestsNote": "20 provisionally detained per police on Sunday morning (an earlier figure was 22); 28 criminal complaints filed",
+        "cause": "Run-down schools, conscription, cuts to universities and social services",
+        "date": "2026-11-14",
+        "deaths": null,
+        "extra": "About 1,200 per police against 100 registered; 700 officers deployed; pyrotechnics set off.",
+        "form": "street",
+        "minor": true,
+        "off": 1200,
+        "org": "\"Gen Z regelt\"",
+        "orgc": null,
+        "paris": null,
+        "policeInj": 3,
+        "protInj": null,
+        "reach": "local",
+        "src": [
+          [
+            "Volksstimme (dpa), 15 Nov 2026",
+            "https://www.volksstimme.de/panorama/1-200-menschen-bei-gen-z-demo-in-berlin-28-strafanzeigen-4356707"
+          ]
+        ],
+        "title": "\"Gen Z regelt\" march in Berlin",
+        "warn": "Single source so far (dpa report via Volksstimme); police figures as quoted."
+      },
       {
         "arrests": null,
         "arrestsNote": "Partial: four provisionally arrested in Frankfurt and several detained in Leipzig, per police; no national total",
@@ -1368,76 +1532,32 @@
         "warn": "Figures via dpa (WEB.DE) and Berliner Zeitung; no national official count"
       },
       {
-        "arrests": 20,
-        "arrestsNote": "20 provisionally detained per police on Sunday morning (an earlier figure was 22); 28 criminal complaints filed",
-        "cause": "Run-down schools, conscription, cuts to universities and social services",
-        "date": "2026-11-14",
+        "arrests": null,
+        "cause": "Election of the first AfD-led state government (Saxony-Anhalt)",
+        "date": "2026-12-08",
         "deaths": null,
-        "extra": "About 1,200 per police against 100 registered; 700 officers deployed; pyrotechnics set off.",
+        "extra": "About 2,000 in the morning by both police and the Widersetzen alliance, with people from 20 cities; minor scuffles with AfD supporters, police said the operation was largely peaceful. Smaller protests the same evening in Berlin and other cities.",
         "form": "street",
         "minor": true,
-        "off": 1200,
-        "org": "\"Gen Z regelt\"",
-        "orgc": null,
-        "paris": null,
-        "policeInj": 3,
-        "protInj": null,
-        "reach": "local",
-        "src": [
-          [
-            "Volksstimme (dpa), 15 Nov 2026",
-            "https://www.volksstimme.de/panorama/1-200-menschen-bei-gen-z-demo-in-berlin-28-strafanzeigen-4356707"
-          ]
-        ],
-        "title": "\"Gen Z regelt\" march in Berlin",
-        "warn": "Single source so far (dpa report via Volksstimme); police figures as quoted."
-      },
-      {
-        "arrests": null,
-        "cause": "Education, health, climate, cost of living, conscription",
-        "date": "2026-10-31",
-        "deaths": null,
-        "extra": "Rallies in more than 30 cities; tens of thousands per organisers, no official count. Clashes and water cannon in Frankfurt, Cologne and Hamburg.",
-        "form": "street",
-        "off": null,
-        "org": "Youth movement \"Gen Z regelt\"",
-        "orgc": null,
-        "paris": null,
-        "policeInj": null,
-        "protInj": null,
-        "reach": "national",
-        "src": [
-          [
-            "AP via ABC News, 31 Oct 2026",
-            "https://abcnews.com/International/wireStory/france-heads-weekend-protests-youth-led-rallies-sweep-137729925"
-          ]
-        ],
-        "title": "\"Gen Z regelt\" youth rallies"
-      },
-      {
-        "arrests": null,
-        "cause": "Gaza solidarity",
-        "date": "2026-10-10",
-        "deaths": null,
-        "extra": "About 3,500 people per a regional news site",
-        "form": "street",
-        "gatherings": null,
-        "minor": true,
-        "off": null,
-        "org": "Not named in source",
-        "orgc": null,
+        "off": 2000,
+        "org": "Widersetzen alliance and local anti-far-right groups",
+        "orgc": 2000,
         "paris": null,
         "policeInj": null,
         "protInj": null,
         "reach": "local",
         "src": [
           [
-            "MS Aktuell",
-            "https://ms-aktuell.de/?p=167304"
+            "inFranken (dpa), 8 Dec 2026",
+            "https://www.infranken.de/deutschland/2000-menschen-protestieren-gegen-afd-wahl-in-magdeburg-art-6416946,PRINT"
+          ],
+          [
+            "Euronews, 8 Dec 2026",
+            "https://www.euronews.com/2026/12/08/germany-hundreds-rally-against-prospect-of-first-afd-led-state-government"
           ]
         ],
-        "title": "Pro-Palestine march in Berlin near the Chancellery",
-        "warn": "Single source so far"
+        "title": "Protest in Magdeburg against the election of an AfD state premier",
+        "warn": "Police figure as reported by dpa, not from a police release."
       }
     ],
     "groups": [
@@ -1489,7 +1609,7 @@
       "Climate",
       "Health"
     ],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "src": [
       [
         "Der Paritätische, Pflege-Demonstration 11 Nov 2026",
@@ -1516,7 +1636,7 @@
         "title": "\"Gen Z regelt\" rallies in 30+ cities"
       }
     ],
-    "summary": "Youth-led protests against a return of military conscription and for education, affordable living and climate protection: \"Gen Z regelt\" rallies in more than 30 cities on 31 October, and a fifth nationwide school strike and youth protests on 20 November, about 90,000 by the organisers' count. A Berlin march on 14 November ended with 20 detentions.",
+    "summary": "Youth-led protests against a return of military conscription and for education, affordable living and climate protection: \"Gen Z regelt\" rallies in more than 30 cities on 31 October, and a fifth nationwide school strike and youth protests on 20 November, about 90,000 by the organisers' count. A Berlin march on 14 November ended with 20 detentions. On 8 December about 2,000 people protested in Magdeburg against the election of Germany's first AfD state premier.",
     "themes": [
       "war",
       "education",
@@ -1524,10 +1644,10 @@
       "services"
     ],
     "tier": "watch",
-    "updatedAt": "2026-11-24T22:32:25+01:00"
+    "updatedAt": "2026-12-11T06:48:54+01:00"
   },
   "DK": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Denmark",
     "events": [
       {
@@ -1588,7 +1708,7 @@
       "Student grant (SU) cuts",
       "Education funding"
     ],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "summary": "Students struck and marched to Parliament on 4 November against government plans to cut the SU student grant for students with higher-earning parents, to free money for defence.",
     "themes": [
       "education",
@@ -1626,28 +1746,29 @@
       "tier": "screen",
       "updatedAt": "2026-11-09T08:00:00+01:00"
     },
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Estonia",
     "events": [],
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "ES": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Spain",
     "events": [
       {
         "arrests": null,
-        "cause": "Rail safety and working conditions",
-        "date": "2026-10-29",
+        "cause": "Housing crisis and rents",
+        "date": "2026-09-28",
         "deaths": null,
-        "extra": "26.6% participation.",
-        "form": "strike",
+        "extra": "Thousands blocked the Diagonal in Barcelona; a camp-out continued in Puerta del Sol, Madrid",
+        "form": "street",
+        "gatherings": null,
         "off": null,
-        "org": "Semaf (train drivers' union)",
+        "org": "Housing groups and tenants' unions",
         "orgc": null,
         "paris": null,
         "policeInj": null,
@@ -1655,63 +1776,12 @@
         "reach": "national",
         "src": [
           [
-            "The Local, 2 Nov 2026",
-            "https://www.thelocal.es/20261102/spains-train-drivers-call-more-strike-days-following-crash"
+            "Euronews (ES), 28 Sep 2026",
+            "https://es.euronews.com/2026/09/28/protestas-vivienda-espana-manifestaciones-23-ciudades"
           ]
         ],
-        "title": "Train drivers' 24-hour strike"
-      },
-      {
-        "arrests": null,
-        "cause": "Accountability for the crash; resignation of the prime minister and transport minister",
-        "date": "2026-10-28",
-        "deaths": null,
-        "extra": "More than 1,000 per officials, about 1,500 per RTVE. Riot police used batons and tear gas after flares were thrown.",
-        "form": "street",
-        "minor": true,
-        "off": 1000,
-        "org": "Far-right groups (Falange, Revuelta), joined by Vox-aligned union Solidaridad",
-        "orgc": null,
-        "paris": null,
-        "policeInj": null,
-        "protInj": null,
-        "reach": "local",
-        "src": [
-          [
-            "Qazinform / EFE",
-            "https://qazinform.com/news/madrid-train-crash-protest-ends-in-clashes-f24686"
-          ],
-          [
-            "Ground News",
-            "https://ground.news/article/clashes-in-madrid-after-train-crash"
-          ]
-        ],
-        "title": "Protest at the Transport Ministry after the Urda crash"
-      },
-      {
-        "arrests": null,
-        "cause": "Housing crisis",
-        "date": "2026-10-05",
-        "deaths": null,
-        "extra": "Fires and arrests reported; no figures in our sources",
-        "form": "street",
-        "gatherings": null,
-        "minor": true,
-        "off": null,
-        "org": "Housing groups",
-        "orgc": null,
-        "paris": null,
-        "policeInj": null,
-        "protInj": null,
-        "reach": "local",
-        "src": [
-          [
-            "Euronews (ES), 6 Oct 2026",
-            "https://es.euronews.com/video/2026/10/06/la-protesta-por-la-vivienda-se-torna-violenta-en-barcelona-con-incendios-y-detenciones"
-          ]
-        ],
-        "title": "Housing protest in Barcelona turns violent",
-        "warn": "Single source so far (video report)"
+        "title": "Housing protests, road blockades and camp-outs in 23 cities",
+        "warn": "No official count; single source so far"
       },
       {
         "arrests": null,
@@ -1746,14 +1816,65 @@
       },
       {
         "arrests": null,
-        "cause": "Housing crisis and rents",
-        "date": "2026-09-28",
+        "cause": "Housing crisis",
+        "date": "2026-10-05",
         "deaths": null,
-        "extra": "Thousands blocked the Diagonal in Barcelona; a camp-out continued in Puerta del Sol, Madrid",
+        "extra": "Fires and arrests reported; no figures in our sources",
         "form": "street",
         "gatherings": null,
+        "minor": true,
         "off": null,
-        "org": "Housing groups and tenants' unions",
+        "org": "Housing groups",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "local",
+        "src": [
+          [
+            "Euronews (ES), 6 Oct 2026",
+            "https://es.euronews.com/video/2026/10/06/la-protesta-por-la-vivienda-se-torna-violenta-en-barcelona-con-incendios-y-detenciones"
+          ]
+        ],
+        "title": "Housing protest in Barcelona turns violent",
+        "warn": "Single source so far (video report)"
+      },
+      {
+        "arrests": null,
+        "cause": "Accountability for the crash; resignation of the prime minister and transport minister",
+        "date": "2026-10-28",
+        "deaths": null,
+        "extra": "More than 1,000 per officials, about 1,500 per RTVE. Riot police used batons and tear gas after flares were thrown.",
+        "form": "street",
+        "minor": true,
+        "off": 1000,
+        "org": "Far-right groups (Falange, Revuelta), joined by Vox-aligned union Solidaridad",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "local",
+        "src": [
+          [
+            "Qazinform / EFE",
+            "https://qazinform.com/news/madrid-train-crash-protest-ends-in-clashes-f24686"
+          ],
+          [
+            "Ground News",
+            "https://ground.news/article/clashes-in-madrid-after-train-crash"
+          ]
+        ],
+        "title": "Protest at the Transport Ministry after the Urda crash"
+      },
+      {
+        "arrests": null,
+        "cause": "Rail safety and working conditions",
+        "date": "2026-10-29",
+        "deaths": null,
+        "extra": "26.6% participation.",
+        "form": "strike",
+        "off": null,
+        "org": "Semaf (train drivers' union)",
         "orgc": null,
         "paris": null,
         "policeInj": null,
@@ -1761,12 +1882,11 @@
         "reach": "national",
         "src": [
           [
-            "Euronews (ES), 28 Sep 2026",
-            "https://es.euronews.com/2026/09/28/protestas-vivienda-espana-manifestaciones-23-ciudades"
+            "The Local, 2 Nov 2026",
+            "https://www.thelocal.es/20261102/spains-train-drivers-call-more-strike-days-following-crash"
           ]
         ],
-        "title": "Housing protests, road blockades and camp-outs in 23 cities",
-        "warn": "No official count; single source so far"
+        "title": "Train drivers' 24-hour strike"
       },
       {
         "arrests": 72,
@@ -1904,7 +2024,7 @@
       "Rail safety after the Urda crash",
       "Labour rights"
     ],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "story": [
       {
         "big": false,
@@ -1937,9 +2057,39 @@
     "updatedAt": "2026-12-04T06:47:02+01:00"
   },
   "FI": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Finland",
-    "events": [],
+    "events": [
+      {
+        "arrests": 7,
+        "arrestsNote": "Police: seven people detained across all the day's demonstrations",
+        "cause": "Opposition to far-right marches on Independence Day",
+        "date": "2026-12-06",
+        "deaths": null,
+        "extra": "Police estimated about 3,500 at Helsinki Without Nazis and about 1,000 at the nationalist 612 torch march; no major clashes.",
+        "form": "street",
+        "minor": true,
+        "off": 3500,
+        "org": "Helsinki Without Nazis (anti-fascist demonstration); a separate data-centre protest by the Finnish Nature League",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "local",
+        "src": [
+          [
+            "Yle News, 7 Dec 2026",
+            "https://yle.fi/a/74-20261001"
+          ],
+          [
+            "Yle News, 7 Dec 2026 (data-centre protest)",
+            "https://yle.fi/a/74-20260969"
+          ]
+        ],
+        "title": "Independence Day marches in Helsinki: anti-fascist march and counter-marches",
+        "warn": "Police estimates as reported by Yle; no police release found."
+      }
+    ],
     "lastProtest": {
       "date": "2026-03-05",
       "src": [
@@ -1952,196 +2102,139 @@
       "warn": "Single source (photo caption)"
     },
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-12-08T06:46:39+01:00",
-    "summary": "",
+    "reasons": [
+      "Far right"
+    ],
+    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "summary": "On Independence Day (6 December) about 3,500 people joined an anti-fascist march in Helsinki, by the police estimate, alongside nationalist marches.",
+    "themes": [
+      "rights"
+    ],
     "tier": "screen",
-    "updatedAt": "2026-11-07T22:50:00+01:00"
+    "updatedAt": "2026-12-11T06:48:54+01:00"
   },
   "FR": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "France",
     "events": [
       {
-        "arrests": 219,
-        "arrestsNote": "Interior Ministry tally at 18:00",
-        "cause": "Cost of living, youth demands, police powers bill",
-        "date": "2026-11-14",
+        "arrests": null,
+        "arrestsNote": "625 arrests and 119 injured by 30 Sep, per Euronews",
+        "cause": "Teacher shortages, cancelled classes and overcrowded classes",
+        "date": "2026-09-21",
         "deaths": null,
-        "extra": "Turnout down from 7 November. Incidents in Marseille, Grenoble, Lyon, Bordeaux and Poitiers per the ministry; Nantes accounted for 52 arrests (prefecture). Unions did not file routes.",
+        "extra": "Sources differ on the exact start date (18 to 21 Sep); the Créteil education authority counted a dozen new blockades on 25 Sep",
         "form": "street",
-        "off": 106000,
-        "org": "Gilets jaunes national coordination, youth intersyndicale",
-        "orgc": 200000,
-        "paris": "24,000 official · nearly 100,000 youth intersyndicale",
-        "policeInj": 10,
+        "gatherings": null,
+        "minor": true,
+        "off": null,
+        "org": "High-school pupils",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "local",
+        "src": [
+          [
+            "Euronews, 30 Sep 2026",
+            "https://fr.euronews.com/2026/09/30/blocage-des-lycees-625-interpellations-et-119-blesses-depuis-le-debut-de-la-contestation"
+          ],
+          [
+            "Euronews, 29 Sep 2026",
+            "https://fr.euronews.com/2026/09/29/blocus-des-lycees-le-mouvement-setend-des-affrontements-avec-la-police-dautres-professions"
+          ]
+        ],
+        "title": "High-school blockades start in Créteil and spread across Île-de-France",
+        "warn": "Start date and counts vary between sources"
+      },
+      {
+        "arrests": 440,
+        "arrestsNote": "440 arrests linked to the high-school mobilisation that day, per Interior Minister Laurent Nuñez; 164 arrests had been reported the day before (28 Sep, Interior Ministry)",
+        "cause": "Freeze of the public-sector pay index (point d'indice) in the 2027 budget, and wages",
+        "date": "2026-09-29",
+        "deaths": null,
+        "extra": "About 170 gatherings; strike rate 9.64% in the state civil service at midday (ministry); public sector only, not a general strike. In parallel, high-school pupils took action: 338 schools still affected at the end of the day, 45 fully blocked",
+        "form": "both",
+        "gatherings": 170,
+        "off": 206000,
+        "org": "Eight public-service unions: CGT, FO, CFDT, UNSA, FSU, Solidaires, CFE-CGC, FA-FP",
+        "orgc": 300000,
+        "paris": "30,000 official · 70,000 CGT",
+        "policeInj": null,
         "protInj": null,
         "reach": "national",
         "src": [
           [
-            "franceinfo live, 14 Nov 2026",
-            "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-du-14-novembre-suivez-la-journee-de-mobilisation-a-l-appel-de-gilets-jaunes-et-d-organisations-de-jeunesse_8281187.html"
+            "BFMTV: CGT claims over 300,000 demonstrators, 70,000 in Paris",
+            "https://www.bfmtv.com/societe/greves/greve-de-la-fonction-publique-la-cgt-revendique-plus-de-300-000-manifestants-en-france-et-70-000-a-paris_AD-202609290674.html"
           ],
           [
-            "Ouest-France live, 14 Nov 2026",
-            "https://www.ouest-france.fr/societe/manifestation/direct-manifestations-gilets-jaunes-lyceens-et-etudiants-attendus-pour-une-nouvelle-journee-de-mobilisation-c5d38d0c-611f-469f-84f8-359c1e72ed9f"
+            "BFMTV live blog, 29 Sep 2026 (ministry figure, schools, arrests)",
+            "https://www.bfmtv.com/societe/greves/direct-une-journee-de-greve-pour-peser-sur-le-budget-les-agents-de-la-fonction-publique-manifestent-partout-en-france-pour-reclamer-de-meilleurs-salaires_LN-202609290058.html"
+          ],
+          [
+            "Acteurs publics (strike rates)",
+            "https://acteurspublics.fr/articles/la-greve-dans-la-fonction-publique-reste-limitee-avec-une-mobilisation-plus-forte-au-sein-de-letat-que-dans-les-autres-versants/"
           ]
         ],
-        "title": "Gilets jaunes \"Acte V\" and youth marches",
-        "warn": "Evening tallies quoted by franceinfo; ministry release not found (checked: interieur.gouv.fr communiqués and actualités pages refuse automated readers)."
+        "title": "Public-service strike and demonstrations over pay (first joint call by all eight public-sector unions since 2018)"
       },
       {
         "arrests": null,
-        "cause": "Education funding and the minimum wage, after the 9 November conference",
-        "date": "2026-11-10",
+        "cause": "Teacher shortages and overcrowded classes",
+        "date": "2026-10-02",
         "deaths": null,
-        "extra": "Education ministry: 49 of about 3,700 lycées blocked at 09:30 and 1.55% of education staff on strike at midday. Toulouse 3,500 per the prefecture. The interprofessional intersyndicale did not call a march. A regional councillor was splashed with petrol outside a blocked lycée in Chelles; an investigation was opened and the President condemned the attack.",
-        "form": "both",
+        "extra": "Nearly 2,000 arrests by 1 Oct (Interior Ministry); unions received by the education minister; class suspensions expected in 400–500 lycées on 5 Oct",
+        "form": "street",
+        "gatherings": null,
         "off": null,
-        "org": "15 education, research and youth organisations (FSU, FERC-CGT, FO, SUD éducation, USL, Union étudiante, UNEF, FAGE…)",
+        "org": "High-school pupils, supported by education unions",
         "orgc": null,
-        "paris": "5,900 Paris police · 10,000 Interfac IDF",
-        "policeInj": null,
-        "protInj": null,
-        "reach": "national",
-        "src": [
-          [
-            "franceinfo live, 10 Nov 2026",
-            "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-du-10-novembre-etudiants-lyceens-et-enseignants-appellent-a-une-nouvelle-journee-d-action-mardi_8275703.html"
-          ],
-          [
-            "Sortiraparis, 10 Nov 2026",
-            "https://www.sortiraparis.com/actualites/a-paris/articles/357741-greve-dans-l-education-et-manifestation-etudiante-ce-mardi-10-novembre-le-point"
-          ]
-        ],
-        "title": "Education strike day: students, high-school pupils and teachers march",
-        "warn": "No nationwide Interior Ministry count found (checked: franceinfo live, web searches on 13 Nov; interieur.gouv.fr listings returned HTTP 403 on 10 and 13 Nov); Paris police and Toulouse prefecture figures only; arrests not reported."
-      },
-      {
-        "arrests": 360,
-        "arrestsNote": "as of 19:00 (Interior Ministry); includes two gilets jaunes figures held near the Assemblée nationale; 232 at 18:00, 360 at 19:00",
-        "cause": "Cost of living, youth and education",
-        "date": "2026-11-07",
-        "deaths": null,
-        "extra": "Main union confederations did not officially take part. Mostly calm; clashes at the end of the Paris march at Nation and in Lyon; banned rally held at Concorde.",
-        "form": "street",
-        "off": 146000,
-        "org": "Gilets jaunes national coordination, youth intersyndicale",
-        "orgc": 250000,
-        "paris": "46,000 official · 75,000 youth intersyndicale",
-        "policeInj": null,
-        "protInj": null,
-        "reach": "national",
-        "src": [
-          [
-            "Quartz FR / AFP, 7 Nov 2026",
-            "https://fr.qz.com/manifestants-france-ministere-interieur-intersyndicale-jeunesse-110726"
-          ],
-          [
-            "Sud Radio live, 7 Nov 2026",
-            "https://www.sudradio.fr/sud-radio/en-direct-lacte-4-des-gilets-jaunes-avec-90-mobilisations-dans-toute-la-france"
-          ],
-          [
-            "Interior Ministry release (provisional 18:00 tally), 7 Nov 2026",
-            "https://www.interieur.gouv.fr/actualites/actualites-du-ministere/bilan-de-mobilisation-du-7-novembre-2026-des-corteges-emailles-de-nombreux-incidents-dans-grandes"
-          ]
-        ],
-        "title": "Gilets jaunes \"Acte IV\" and youth march",
-        "warn": "Evening tallies; injury figures not yet reported."
-      },
-      {
-        "arrests": 448,
-        "arrestsNote": "Ministry tally as of 18:00 on the day; provisional and may rise.",
-        "cause": "Minimum wage, pay, tax fairness, public services, study conditions",
-        "date": "2026-11-05",
-        "deaths": null,
-        "extra": "15.8% of teachers and 9.9% of state civil servants on strike; about 60 of 184 universities disrupted",
-        "form": "both",
-        "off": 575000,
-        "org": "All major unions (CGT, CFDT…), student unions, gilets jaunes",
-        "orgc": 1600000,
-        "paris": "65,000 official · 350,000 CGT",
-        "policeInj": 53,
-        "protInj": null,
-        "reach": "national",
-        "src": [
-          [
-            "Interior Ministry release, 5 Nov 2026",
-            "https://www.interieur.gouv.fr/actualites/communiques-de-presse/bilan-de-mobilisation-lyceenne-et-de-journee-nationale-daction-du-5-novembre-2026"
-          ],
-          [
-            "L'essentiel, 5 Nov 2026",
-            "https://www.lessentiel.lu/fr/story/crises-en-france-si-vous-voulez-manifester-quittez-immediatement-les-lieux-103644650"
-          ],
-          [
-            "Sud Radio, 6 Nov 2026",
-            "https://www.sudradio.fr/sud-radio/acte-4-des-gilets-jaunes-90-mobilisations-sous-haute-surveillance-ce-samedi-7-novembre"
-          ],
-          [
-            "France 24 live (Interior Ministry 18:00 tally), 5 Nov 2026",
-            "https://www.france24.com/fr/france/20261105-en-direct-grogne-sociale-monte-cran-greve-manifestations-interprofessionnelle-france-syndicat-police-lycee-fonctionnaires-retraites"
-          ]
-        ],
-        "strike": true,
-        "title": "Interprofessional strike and demonstrations",
-        "warn": "Ministry figures are provisional (18:00 tally, 'to be consolidated'); no consolidated official figure found (checked: France 24, interieur.gouv.fr listings HTTP 403). Organisers' count is the unions' own."
-      },
-      {
-        "arrests": 565,
-        "arrestsNote": "565 arrests at 21:00 on the demonstration day (Interior Ministry); the ministry's full total of 779 also includes the Halloween evening, so it is not counted here",
-        "cause": "Cost of living and inequality",
-        "date": "2026-10-31",
-        "deaths": null,
-        "extra": "70,000 police and gendarmes deployed",
-        "form": "street",
-        "off": 320000,
-        "org": "Gilets jaunes, unions, students",
-        "orgc": 500000,
-        "paris": "70,000 (official)",
-        "policeInj": 5,
-        "protInj": null,
-        "reach": "national",
-        "src": [
-          [
-            "Paris Match Belgique, 1 Nov 2026",
-            "https://www.parismatch.be/actualites/monde/2026/11/01/manifestations-en-france-565-interpellations-au-niveau-national-SKZ7WZC245DYJE2CNC4TAFBOVQ/"
-          ],
-          [
-            "Interior Ministry: report on 31 Oct and Halloween evening",
-            "https://www.interieur.gouv.fr/actualites/communiques-de-presse/bilan-de-journee-de-mobilisation-du-31-octobre-2026-et-de-soiree-dhalloween"
-          ]
-        ],
-        "title": "Act III against the high cost of living"
-      },
-      {
-        "arrests": 1435,
-        "arrestsNote": "1,435 final figure announced on 26 Oct (Interior Ministry); 1,314 provisional on 25 Oct",
-        "cause": "Cost of living",
-        "date": "2026-10-24",
-        "deaths": null,
-        "form": "street",
-        "off": 410000,
-        "org": "Unions, students, gilets jaunes",
-        "orgc": 800000,
         "paris": null,
-        "policeInj": 267,
-        "protInj": 150,
-        "protInjNote": "3 seriously",
+        "policeInj": null,
+        "protInj": null,
         "reach": "national",
         "src": [
           [
-            "franceinfo",
-            "https://www.franceinfo.fr/societe/manifestations/pres-de-410-000-personnes-ont-manifeste-en-france-d-apres-le-ministere-de-l-interieur-800-000-selon-la-cgt-des-tensions-dans-plusieurs-grandes-villes_8252440.html"
+            "Euronews, 2 Oct 2026",
+            "https://fr.euronews.com/video/2026/10/02/400-lycees-fermes-plus-de-2-000-interpellations-la-mobilisation-lyceenne-ne-faiblit-pas"
           ],
           [
-            "La Libre / Belga, 26 Oct 2026",
-            "https://www.lalibre.be/dernieres-depeches/2026/10/26/manifestations-en-france-france-1435-personnes-interpellees-samedi-267-policiers-et-gendarmes-blesses-2-J46VVCXHLNFMRCDJHNIMTECJHQ/"
-          ],
-          [
-            "Interior Ministry: report on 24 Oct",
-            "https://www.interieur.gouv.fr/actualites/communiques-de-presse/bilan-de-journee-de-mobilisation-nationale-du-24-octobre-2026"
+            "DH, 2 Oct 2026",
+            "https://www.dhnet.be/dernieres-depeches/2026/10/02/le-mouvement-de-blocage-des-lycees-devrait-se-poursuivre-vendredi-BXWYF663HZGKDA3FBDJOQSRCQ4/"
           ]
         ],
-        "title": "Second national day of mobilisation"
+        "title": "High-school blockades: about 400 lycées closed",
+        "warn": "Figures from press reports; no consolidated ministry release found"
+      },
+      {
+        "arrests": 488,
+        "arrestsNote": "488 arrested on the day (Interior Ministry); 6,059 since 28 Sep, cumulative",
+        "cause": "Teacher shortages, overcrowded classes and school buildings; reaction to the blockades",
+        "date": "2026-10-06",
+        "deaths": null,
+        "extra": "More than 80 cities. Blockades at several Paris lycées (Hélène-Boucher, Voltaire, Louis-le-Grand, Henry IV) and at the Sorbonne and ENS Paris-Saclay. Education Ministry: 891 establishments (250 in Île-de-France) had classes suspended, fully or partly, all causes combined",
+        "form": "street",
+        "gatherings": null,
+        "off": 256000,
+        "org": "High-school and student unions (USL, Union étudiante), joined by the parents' federation FCPE and education unions",
+        "orgc": 450000,
+        "paris": "56,000 official · 100,000 organisers",
+        "policeInj": 43,
+        "protInj": null,
+        "protInjNote": "235 injured since the start of the movement (Education Ministry): 65 staff, 160 pupils",
+        "reach": "national",
+        "src": [
+          [
+            "Euronews (FR), 6 Oct 2026: 891 lycées perturbés (ministère)",
+            "https://fr.euronews.com/2026/10/06/mobilisation-lyceenne-acte-iii-891-lycees-perturbes-annonce-le-ministere-de-linterieur"
+          ],
+          [
+            "Paris Match Belgique, 6 Oct 2026",
+            "https://www.parismatch.be/actualites/monde/2026/10/06/mouvement-lyceen-en-france-plus-de-250000-manifestants-dans-les-rues-la-mobilisation-appelee-a-se-poursuivre-EOPSKOPQAVAJBHRVJAMTH5CY5M/"
+          ]
+        ],
+        "title": "National day of high-school and student demonstrations (\"Acte III\")"
       },
       {
         "arrests": 2628,
@@ -2184,123 +2277,186 @@
         "title": "\"Convergence des colères\": youth, gilets jaunes and unions join"
       },
       {
-        "arrests": 488,
-        "arrestsNote": "488 arrested on the day (Interior Ministry); 6,059 since 28 Sep, cumulative",
-        "cause": "Teacher shortages, overcrowded classes and school buildings; reaction to the blockades",
-        "date": "2026-10-06",
+        "arrests": 1435,
+        "arrestsNote": "1,435 final figure announced on 26 Oct (Interior Ministry); 1,314 provisional on 25 Oct",
+        "cause": "Cost of living",
+        "date": "2026-10-24",
         "deaths": null,
-        "extra": "More than 80 cities. Blockades at several Paris lycées (Hélène-Boucher, Voltaire, Louis-le-Grand, Henry IV) and at the Sorbonne and ENS Paris-Saclay. Education Ministry: 891 establishments (250 in Île-de-France) had classes suspended, fully or partly, all causes combined",
         "form": "street",
-        "gatherings": null,
-        "off": 256000,
-        "org": "High-school and student unions (USL, Union étudiante), joined by the parents' federation FCPE and education unions",
-        "orgc": 450000,
-        "paris": "56,000 official · 100,000 organisers",
-        "policeInj": 43,
-        "protInj": null,
-        "protInjNote": "235 injured since the start of the movement (Education Ministry): 65 staff, 160 pupils",
-        "reach": "national",
-        "src": [
-          [
-            "Euronews (FR), 6 Oct 2026: 891 lycées perturbés (ministère)",
-            "https://fr.euronews.com/2026/10/06/mobilisation-lyceenne-acte-iii-891-lycees-perturbes-annonce-le-ministere-de-linterieur"
-          ],
-          [
-            "Paris Match Belgique, 6 Oct 2026",
-            "https://www.parismatch.be/actualites/monde/2026/10/06/mouvement-lyceen-en-france-plus-de-250000-manifestants-dans-les-rues-la-mobilisation-appelee-a-se-poursuivre-EOPSKOPQAVAJBHRVJAMTH5CY5M/"
-          ]
-        ],
-        "title": "National day of high-school and student demonstrations (\"Acte III\")"
-      },
-      {
-        "arrests": null,
-        "cause": "Teacher shortages and overcrowded classes",
-        "date": "2026-10-02",
-        "deaths": null,
-        "extra": "Nearly 2,000 arrests by 1 Oct (Interior Ministry); unions received by the education minister; class suspensions expected in 400–500 lycées on 5 Oct",
-        "form": "street",
-        "gatherings": null,
-        "off": null,
-        "org": "High-school pupils, supported by education unions",
-        "orgc": null,
+        "off": 410000,
+        "org": "Unions, students, gilets jaunes",
+        "orgc": 800000,
         "paris": null,
-        "policeInj": null,
+        "policeInj": 267,
+        "protInj": 150,
+        "protInjNote": "3 seriously",
+        "reach": "national",
+        "src": [
+          [
+            "franceinfo",
+            "https://www.franceinfo.fr/societe/manifestations/pres-de-410-000-personnes-ont-manifeste-en-france-d-apres-le-ministere-de-l-interieur-800-000-selon-la-cgt-des-tensions-dans-plusieurs-grandes-villes_8252440.html"
+          ],
+          [
+            "La Libre / Belga, 26 Oct 2026",
+            "https://www.lalibre.be/dernieres-depeches/2026/10/26/manifestations-en-france-france-1435-personnes-interpellees-samedi-267-policiers-et-gendarmes-blesses-2-J46VVCXHLNFMRCDJHNIMTECJHQ/"
+          ],
+          [
+            "Interior Ministry: report on 24 Oct",
+            "https://www.interieur.gouv.fr/actualites/communiques-de-presse/bilan-de-journee-de-mobilisation-nationale-du-24-octobre-2026"
+          ]
+        ],
+        "title": "Second national day of mobilisation"
+      },
+      {
+        "arrests": 565,
+        "arrestsNote": "565 arrests at 21:00 on the demonstration day (Interior Ministry); the ministry's full total of 779 also includes the Halloween evening, so it is not counted here",
+        "cause": "Cost of living and inequality",
+        "date": "2026-10-31",
+        "deaths": null,
+        "extra": "70,000 police and gendarmes deployed",
+        "form": "street",
+        "off": 320000,
+        "org": "Gilets jaunes, unions, students",
+        "orgc": 500000,
+        "paris": "70,000 (official)",
+        "policeInj": 5,
         "protInj": null,
         "reach": "national",
         "src": [
           [
-            "Euronews, 2 Oct 2026",
-            "https://fr.euronews.com/video/2026/10/02/400-lycees-fermes-plus-de-2-000-interpellations-la-mobilisation-lyceenne-ne-faiblit-pas"
+            "Paris Match Belgique, 1 Nov 2026",
+            "https://www.parismatch.be/actualites/monde/2026/11/01/manifestations-en-france-565-interpellations-au-niveau-national-SKZ7WZC245DYJE2CNC4TAFBOVQ/"
           ],
           [
-            "DH, 2 Oct 2026",
-            "https://www.dhnet.be/dernieres-depeches/2026/10/02/le-mouvement-de-blocage-des-lycees-devrait-se-poursuivre-vendredi-BXWYF663HZGKDA3FBDJOQSRCQ4/"
+            "Interior Ministry: report on 31 Oct and Halloween evening",
+            "https://www.interieur.gouv.fr/actualites/communiques-de-presse/bilan-de-journee-de-mobilisation-du-31-octobre-2026-et-de-soiree-dhalloween"
           ]
         ],
-        "title": "High-school blockades: about 400 lycées closed",
-        "warn": "Figures from press reports; no consolidated ministry release found"
+        "title": "Act III against the high cost of living"
       },
       {
-        "arrests": 440,
-        "arrestsNote": "440 arrests linked to the high-school mobilisation that day, per Interior Minister Laurent Nuñez; 164 arrests had been reported the day before (28 Sep, Interior Ministry)",
-        "cause": "Freeze of the public-sector pay index (point d'indice) in the 2027 budget, and wages",
-        "date": "2026-09-29",
+        "arrests": 448,
+        "arrestsNote": "Ministry tally as of 18:00 on the day; provisional and may rise.",
+        "cause": "Minimum wage, pay, tax fairness, public services, study conditions",
+        "date": "2026-11-05",
         "deaths": null,
-        "extra": "About 170 gatherings; strike rate 9.64% in the state civil service at midday (ministry); public sector only, not a general strike. In parallel, high-school pupils took action: 338 schools still affected at the end of the day, 45 fully blocked",
+        "extra": "15.8% of teachers and 9.9% of state civil servants on strike; about 60 of 184 universities disrupted",
         "form": "both",
-        "gatherings": 170,
-        "off": 206000,
-        "org": "Eight public-service unions: CGT, FO, CFDT, UNSA, FSU, Solidaires, CFE-CGC, FA-FP",
-        "orgc": 300000,
-        "paris": "30,000 official · 70,000 CGT",
+        "off": 575000,
+        "org": "All major unions (CGT, CFDT…), student unions, gilets jaunes",
+        "orgc": 1600000,
+        "paris": "65,000 official · 350,000 CGT",
+        "policeInj": 53,
+        "protInj": null,
+        "reach": "national",
+        "src": [
+          [
+            "Interior Ministry release, 5 Nov 2026",
+            "https://www.interieur.gouv.fr/actualites/communiques-de-presse/bilan-de-mobilisation-lyceenne-et-de-journee-nationale-daction-du-5-novembre-2026"
+          ],
+          [
+            "L'essentiel, 5 Nov 2026",
+            "https://www.lessentiel.lu/fr/story/crises-en-france-si-vous-voulez-manifester-quittez-immediatement-les-lieux-103644650"
+          ],
+          [
+            "Sud Radio, 6 Nov 2026",
+            "https://www.sudradio.fr/sud-radio/acte-4-des-gilets-jaunes-90-mobilisations-sous-haute-surveillance-ce-samedi-7-novembre"
+          ],
+          [
+            "France 24 live (Interior Ministry 18:00 tally), 5 Nov 2026",
+            "https://www.france24.com/fr/france/20261105-en-direct-grogne-sociale-monte-cran-greve-manifestations-interprofessionnelle-france-syndicat-police-lycee-fonctionnaires-retraites"
+          ]
+        ],
+        "strike": true,
+        "title": "Interprofessional strike and demonstrations",
+        "warn": "Ministry figures are provisional (18:00 tally, 'to be consolidated'); no consolidated official figure found (checked: France 24, interieur.gouv.fr listings HTTP 403). Organisers' count is the unions' own."
+      },
+      {
+        "arrests": 360,
+        "arrestsNote": "as of 19:00 (Interior Ministry); includes two gilets jaunes figures held near the Assemblée nationale; 232 at 18:00, 360 at 19:00",
+        "cause": "Cost of living, youth and education",
+        "date": "2026-11-07",
+        "deaths": null,
+        "extra": "Main union confederations did not officially take part. Mostly calm; clashes at the end of the Paris march at Nation and in Lyon; banned rally held at Concorde.",
+        "form": "street",
+        "off": 146000,
+        "org": "Gilets jaunes national coordination, youth intersyndicale",
+        "orgc": 250000,
+        "paris": "46,000 official · 75,000 youth intersyndicale",
         "policeInj": null,
         "protInj": null,
         "reach": "national",
         "src": [
           [
-            "BFMTV: CGT claims over 300,000 demonstrators, 70,000 in Paris",
-            "https://www.bfmtv.com/societe/greves/greve-de-la-fonction-publique-la-cgt-revendique-plus-de-300-000-manifestants-en-france-et-70-000-a-paris_AD-202609290674.html"
+            "Quartz FR / AFP, 7 Nov 2026",
+            "https://fr.qz.com/manifestants-france-ministere-interieur-intersyndicale-jeunesse-110726"
           ],
           [
-            "BFMTV live blog, 29 Sep 2026 (ministry figure, schools, arrests)",
-            "https://www.bfmtv.com/societe/greves/direct-une-journee-de-greve-pour-peser-sur-le-budget-les-agents-de-la-fonction-publique-manifestent-partout-en-france-pour-reclamer-de-meilleurs-salaires_LN-202609290058.html"
+            "Sud Radio live, 7 Nov 2026",
+            "https://www.sudradio.fr/sud-radio/en-direct-lacte-4-des-gilets-jaunes-avec-90-mobilisations-dans-toute-la-france"
           ],
           [
-            "Acteurs publics (strike rates)",
-            "https://acteurspublics.fr/articles/la-greve-dans-la-fonction-publique-reste-limitee-avec-une-mobilisation-plus-forte-au-sein-de-letat-que-dans-les-autres-versants/"
+            "Interior Ministry release (provisional 18:00 tally), 7 Nov 2026",
+            "https://www.interieur.gouv.fr/actualites/actualites-du-ministere/bilan-de-mobilisation-du-7-novembre-2026-des-corteges-emailles-de-nombreux-incidents-dans-grandes"
           ]
         ],
-        "title": "Public-service strike and demonstrations over pay (first joint call by all eight public-sector unions since 2018)"
+        "title": "Gilets jaunes \"Acte IV\" and youth march",
+        "warn": "Evening tallies; injury figures not yet reported."
       },
       {
         "arrests": null,
-        "arrestsNote": "625 arrests and 119 injured by 30 Sep, per Euronews",
-        "cause": "Teacher shortages, cancelled classes and overcrowded classes",
-        "date": "2026-09-21",
+        "cause": "Education funding and the minimum wage, after the 9 November conference",
+        "date": "2026-11-10",
         "deaths": null,
-        "extra": "Sources differ on the exact start date (18 to 21 Sep); the Créteil education authority counted a dozen new blockades on 25 Sep",
-        "form": "street",
-        "gatherings": null,
-        "minor": true,
+        "extra": "Education ministry: 49 of about 3,700 lycées blocked at 09:30 and 1.55% of education staff on strike at midday. Toulouse 3,500 per the prefecture. The interprofessional intersyndicale did not call a march. A regional councillor was splashed with petrol outside a blocked lycée in Chelles; an investigation was opened and the President condemned the attack.",
+        "form": "both",
         "off": null,
-        "org": "High-school pupils",
+        "org": "15 education, research and youth organisations (FSU, FERC-CGT, FO, SUD éducation, USL, Union étudiante, UNEF, FAGE…)",
         "orgc": null,
-        "paris": null,
+        "paris": "5,900 Paris police · 10,000 Interfac IDF",
         "policeInj": null,
         "protInj": null,
-        "reach": "local",
+        "reach": "national",
         "src": [
           [
-            "Euronews, 30 Sep 2026",
-            "https://fr.euronews.com/2026/09/30/blocage-des-lycees-625-interpellations-et-119-blesses-depuis-le-debut-de-la-contestation"
+            "franceinfo live, 10 Nov 2026",
+            "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-du-10-novembre-etudiants-lyceens-et-enseignants-appellent-a-une-nouvelle-journee-d-action-mardi_8275703.html"
           ],
           [
-            "Euronews, 29 Sep 2026",
-            "https://fr.euronews.com/2026/09/29/blocus-des-lycees-le-mouvement-setend-des-affrontements-avec-la-police-dautres-professions"
+            "Sortiraparis, 10 Nov 2026",
+            "https://www.sortiraparis.com/actualites/a-paris/articles/357741-greve-dans-l-education-et-manifestation-etudiante-ce-mardi-10-novembre-le-point"
           ]
         ],
-        "title": "High-school blockades start in Créteil and spread across Île-de-France",
-        "warn": "Start date and counts vary between sources"
+        "title": "Education strike day: students, high-school pupils and teachers march",
+        "warn": "No nationwide Interior Ministry count found (checked: franceinfo live, web searches on 13 Nov; interieur.gouv.fr listings returned HTTP 403 on 10 and 13 Nov); Paris police and Toulouse prefecture figures only; arrests not reported."
+      },
+      {
+        "arrests": 219,
+        "arrestsNote": "Interior Ministry tally at 18:00",
+        "cause": "Cost of living, youth demands, police powers bill",
+        "date": "2026-11-14",
+        "deaths": null,
+        "extra": "Turnout down from 7 November. Incidents in Marseille, Grenoble, Lyon, Bordeaux and Poitiers per the ministry; Nantes accounted for 52 arrests (prefecture). Unions did not file routes.",
+        "form": "street",
+        "off": 106000,
+        "org": "Gilets jaunes national coordination, youth intersyndicale",
+        "orgc": 200000,
+        "paris": "24,000 official · nearly 100,000 youth intersyndicale",
+        "policeInj": 10,
+        "protInj": null,
+        "reach": "national",
+        "src": [
+          [
+            "franceinfo live, 14 Nov 2026",
+            "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-du-14-novembre-suivez-la-journee-de-mobilisation-a-l-appel-de-gilets-jaunes-et-d-organisations-de-jeunesse_8281187.html"
+          ],
+          [
+            "Ouest-France live, 14 Nov 2026",
+            "https://www.ouest-france.fr/societe/manifestation/direct-manifestations-gilets-jaunes-lyceens-et-etudiants-attendus-pour-une-nouvelle-journee-de-mobilisation-c5d38d0c-611f-469f-84f8-359c1e72ed9f"
+          ]
+        ],
+        "title": "Gilets jaunes \"Acte V\" and youth marches",
+        "warn": "Evening tallies quoted by franceinfo; ministry release not found (checked: interieur.gouv.fr communiqués and actualités pages refuse automated readers)."
       },
       {
         "arrests": null,
@@ -2524,7 +2680,7 @@
       "Public services",
       "Violence against women"
     ],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "story": [
       {
         "big": true,
@@ -2675,7 +2831,7 @@
     "updatedAt": "2026-12-04T06:47:02+01:00"
   },
   "GB": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "United Kingdom",
     "events": [
       {
@@ -2783,7 +2939,7 @@
       "Military spending",
       "Cost of living"
     ],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "summary": "Students walked out of hundreds of schools, colleges and universities on 20 November in a youth strike against higher defence spending and for education funding, alongside a UCU day of action against university job cuts; thousands marched in central London. NHS consultants paused a planned strike in November to allow negotiations.",
     "themes": [
       "education",
@@ -2795,35 +2951,32 @@
     "updatedAt": "2026-12-08T06:46:39+01:00"
   },
   "GR": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Greece",
     "events": [
       {
         "arrests": null,
-        "cause": "Education funding",
-        "date": "2026-11-05",
+        "cause": "Rising rents and lack of affordable student housing",
+        "date": "2026-10-20",
         "deaths": null,
-        "extra": "Rally at the Propylaea in Athens, with marches in Thessaloniki, Patras, Heraklion and other cities; no official or organisers' count.",
         "form": "street",
+        "gatherings": null,
+        "minor": true,
         "off": null,
-        "org": "Student associations, school committees and teachers' organisations; OLME (secondary teachers) four-hour stoppage",
+        "org": "University students",
         "orgc": null,
         "paris": null,
         "policeInj": null,
         "protInj": null,
-        "reach": "national",
+        "reach": "local",
         "src": [
           [
-            "Greek Reporter, 5 Nov 2026",
-            "https://greekreporter.com/2026/11/05/greece-education-protests-public-funding/"
-          ],
-          [
-            "CGTN, 6 Nov 2026",
-            "https://newseu.cgtn.com/news/2026-11-06/Greek-students-and-teachers-join-forces-in-protest-marches-1RPIBcLXRLO/p.html"
+            "Outlook India (AP photos)",
+            "https://www.outlookindia.com/international/greece-protest-in-photos-teachers-students-rally-in-athens-against-rising-cost-of-living"
           ]
         ],
-        "title": "Students and teachers rally for public education",
-        "warn": "Press sources only; no official count found."
+        "title": "Students camp in Syntagma Square overnight over rents and student housing",
+        "warn": "Single source (photo caption); no turnout reported"
       },
       {
         "arrests": null,
@@ -2854,27 +3007,30 @@
       },
       {
         "arrests": null,
-        "cause": "Rising rents and lack of affordable student housing",
-        "date": "2026-10-20",
+        "cause": "Education funding",
+        "date": "2026-11-05",
         "deaths": null,
+        "extra": "Rally at the Propylaea in Athens, with marches in Thessaloniki, Patras, Heraklion and other cities; no official or organisers' count.",
         "form": "street",
-        "gatherings": null,
-        "minor": true,
         "off": null,
-        "org": "University students",
+        "org": "Student associations, school committees and teachers' organisations; OLME (secondary teachers) four-hour stoppage",
         "orgc": null,
         "paris": null,
         "policeInj": null,
         "protInj": null,
-        "reach": "local",
+        "reach": "national",
         "src": [
           [
-            "Outlook India (AP photos)",
-            "https://www.outlookindia.com/international/greece-protest-in-photos-teachers-students-rally-in-athens-against-rising-cost-of-living"
+            "Greek Reporter, 5 Nov 2026",
+            "https://greekreporter.com/2026/11/05/greece-education-protests-public-funding/"
+          ],
+          [
+            "CGTN, 6 Nov 2026",
+            "https://newseu.cgtn.com/news/2026-11-06/Greek-students-and-teachers-join-forces-in-protest-marches-1RPIBcLXRLO/p.html"
           ]
         ],
-        "title": "Students camp in Syntagma Square overnight over rents and student housing",
-        "warn": "Single source (photo caption); no turnout reported"
+        "title": "Students and teachers rally for public education",
+        "warn": "Press sources only; no official count found."
       },
       {
         "arrests": null,
@@ -2963,7 +3119,7 @@
         "type": "unions"
       }
     ],
-    "next": "Labour centres, federations and PAME call a rally at Syntagma Square on Tuesday 15 December, the day of the 2027 budget vote; GSEE and ADEDY had not announced action as of 29 November.",
+    "next": "Labour centres, federations and PAME call a rally at Syntagma Square at 18:30 on Tuesday 15 December, the day of the 2027 budget vote, and the municipalities' union KEDE plans a symbolic closure of town halls; GSEE and ADEDY had not called a 24-hour strike as of 9 December.",
     "nextDate": "2026-12-15",
     "nextFor": {
       "by": "Athens and Piraeus labour centres with sector federations; PAME calls rallies in Athens and other cities",
@@ -2976,6 +3132,10 @@
         [
           "Powergame, 29 Nov 2026",
           "https://www.powergame.gr/ellada/1461594/apergia-15-dekemvri-poioi-katevainoun-stous-dromous/"
+        ],
+        [
+          "Powergame, 9 Dec 2026",
+          "https://www.powergame.gr/ellada/1468055/apergia-15-dekemvriou-ti-tha-ginei-me-scholeia-kai-mmm/"
         ]
       ]
     },
@@ -3009,7 +3169,7 @@
       "Public-sector staffing",
       "Education funding"
     ],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "summary": "Public-sector workers held a 24-hour nationwide strike on 25 November, called by ADEDY with hospital, teachers' and seafarers' unions, over pay, the 13th and 14th salaries, living costs and housing, with rallies in more than 60 cities. Students and teachers had protested over education funding and rents in October and November.",
     "themes": [
       "wages",
@@ -3019,12 +3179,35 @@
       "education"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-04T06:47:02+01:00"
+    "updatedAt": "2026-12-11T06:48:54+01:00"
   },
   "HR": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Croatia",
     "events": [
+      {
+        "arrests": null,
+        "cause": "Cost of living, housing, education and healthcare, demilitarisation",
+        "date": "2026-11-20",
+        "deaths": null,
+        "extra": "Gatherings in Zagreb, Rijeka, Pula, Zadar and Osijek, with Split, Varaždin, Slavonski Brod and others on the organisers' list; turnout reported as uneven. The education ministry said morning absences were lower than a year earlier.",
+        "form": "both",
+        "off": null,
+        "org": "Štrajk mladih u Hrvatskoj (part of the International Youth Strike)",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "national",
+        "src": [
+          [
+            "Index.hr, 20 Nov 2026",
+            "https://www.index.hr/vijesti/clanak/danas-strajk-mladih-diljem-zemlje/2858840.aspx"
+          ]
+        ],
+        "title": "Youth strike: class boycott and gatherings in about a dozen cities",
+        "warn": "No participant count in our sources"
+      },
       {
         "arrests": null,
         "cause": "Death of a 32-year-old patient at the Sveti Ivan psychiatric clinic in Zagreb after staff allegedly beat him and held a pillow over his face; calls for accountability and safer psychiatric care",
@@ -3059,29 +3242,6 @@
         ],
         "title": "Rallies in Zagreb and Rijeka over a patient's death in a psychiatric hospital",
         "warn": "No official count. Two cities only; listed as national by editorial decision given its scale and nationwide attention."
-      },
-      {
-        "arrests": null,
-        "cause": "Cost of living, housing, education and healthcare, demilitarisation",
-        "date": "2026-11-20",
-        "deaths": null,
-        "extra": "Gatherings in Zagreb, Rijeka, Pula, Zadar and Osijek, with Split, Varaždin, Slavonski Brod and others on the organisers' list; turnout reported as uneven. The education ministry said morning absences were lower than a year earlier.",
-        "form": "both",
-        "off": null,
-        "org": "Štrajk mladih u Hrvatskoj (part of the International Youth Strike)",
-        "orgc": null,
-        "paris": null,
-        "policeInj": null,
-        "protInj": null,
-        "reach": "national",
-        "src": [
-          [
-            "Index.hr, 20 Nov 2026",
-            "https://www.index.hr/vijesti/clanak/danas-strajk-mladih-diljem-zemlje/2858840.aspx"
-          ]
-        ],
-        "title": "Youth strike: class boycott and gatherings in about a dozen cities",
-        "warn": "No participant count in our sources"
       }
     ],
     "groups": [
@@ -3170,7 +3330,7 @@
       "Education & health",
       "Patient abuse in psychiatric care"
     ],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "summary": "Several thousand people rallied in Zagreb and about 1,000 in Rijeka on 21 November over the death of a patient allegedly beaten and smothered by staff at a psychiatric clinic, a day after students boycotted classes in about a dozen cities over living costs, housing and education. A civic initiative has called anti-corruption protests in several cities for 12 December.",
     "themes": [
       "cost",
@@ -3183,7 +3343,7 @@
     "updatedAt": "2026-11-28T17:26:27+01:00"
   },
   "HU": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Hungary",
     "events": [],
     "lastProtest": {
@@ -3198,13 +3358,13 @@
       "warn": "Single aggregator source"
     },
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "IE": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Ireland",
     "events": [
       {
@@ -3316,7 +3476,7 @@
     "reasons": [
       "Public sector pay"
     ],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "story": [
       {
         "big": false,
@@ -3350,57 +3510,53 @@
     "updatedAt": "2026-12-08T06:46:39+01:00"
   },
   "IS": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Iceland",
     "events": [],
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "IT": {
-    "checkedAt": "2026-12-08T06:49:34+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Italy",
     "events": [
       {
         "arrests": null,
-        "cause": "Budget law: wages, pensions, health, schools and housing; against rearmament",
-        "date": "2026-11-20",
+        "cause": "Response to the assault on a student",
+        "date": "2026-10-07",
         "deaths": null,
-        "extra": "About 1.5 million in more than 100 squares and 60% average strike adhesion per CGIL; about 20,000 students in Milan, about 7,000 in Genoa, 6,000-8,000 in Bari per organisers. Police used water cannon and tear gas in Turin; firecrackers thrown at the education ministry in Rome. PD leader Elly Schlein joined the march.",
-        "form": "both",
+        "form": "street",
+        "gatherings": null,
+        "minor": true,
         "off": null,
-        "org": "CGIL (Cobas held a separate strike the same day)",
-        "orgc": 1500000,
+        "org": "Students, ANPI, CGIL, PD and AVS",
+        "orgc": null,
         "paris": null,
         "policeInj": null,
         "protInj": null,
-        "reach": "national",
+        "reach": "local",
         "src": [
           [
-            "ANSA, 20 Nov 2026",
-            "https://www.ansa.it/sito/notizie/cronaca/2026/11/20/oggi-lo-sciopero-generale.-in-piazza-lavoratori-e-studenti.-landini-ascoltare-le-piazze-non_599c502c-b0d3-44aa-8e7b-cdf04b274aeb.html"
-          ],
-          [
-            "Fanpage live, 20 Nov 2026",
-            "https://www.fanpage.it/live/sciopero-generale-20-novembre-cgil-manifestazioni-italia-diretta/"
+            "L'Espresso, 7 Oct 2026",
+            "https://lespresso.it/c/attualita/2026/10/07/milano-corteo-liceo-einstein-ragazzo-aggredito-blocco-studentesco-casapound-video/65183"
           ]
         ],
-        "strike": true,
-        "title": "CGIL general strike with marches in more than 100 cities",
-        "warn": "No questura count found; turnout and adhesion are CGIL figures"
+        "title": "Students, ANPI, CGIL and parties march from Liceo Einstein to the Statale in Milan",
+        "warn": "No turnout figure in our sources"
       },
       {
         "arrests": null,
-        "cause": "Cost of living, rearmament and the right to study",
-        "date": "2026-10-30",
+        "cause": "Gaza solidarity",
+        "date": "2026-10-10",
         "deaths": null,
-        "extra": "About 5,000 students in Milan and about 500 in Rome (Sapienza); marches also in Turin, Florence, Pisa and Chieti",
-        "form": "both",
+        "extra": "Thousands in the streets; tension in Turin",
+        "form": "street",
         "gatherings": null,
         "off": null,
-        "org": "USB (grassroots union) and student groups",
+        "org": "Palestinian communities, student and activist groups",
         "orgc": null,
         "paris": null,
         "policeInj": null,
@@ -3408,17 +3564,12 @@
         "reach": "national",
         "src": [
           [
-            "Tecnica della Scuola",
-            "https://www.tecnicadellascuola.it/sciopero-scuola-30-ottobre-2026"
-          ],
-          [
-            "Newsistruzione, 30 Oct 2026",
-            "https://www.newsistruzione.it/2026/10/30/milano-corteo-studenti-riprendiamoci-il-futuro/amp"
+            "La Sicilia",
+            "https://www.lasicilia.it/news/italia-mondo/3080605/ondata-di-proteste-in-oltre-cinquanta-citta-italiane-per-la-palestina-migliaia-in-piazza-tensioni-a-torino-e-striscioni-pro-7-ottobre.html"
           ]
         ],
-        "strike": true,
-        "title": "USB general strike with student marches in Milan, Rome and other cities",
-        "warn": "Student figures from a school-news site; no official count"
+        "title": "Pro-Palestine demonstrations in more than 50 Italian cities, march from the Colosseum to Sapienza in Rome",
+        "warn": "No turnout figures in our sources"
       },
       {
         "arrests": null,
@@ -3467,14 +3618,14 @@
       },
       {
         "arrests": null,
-        "cause": "Gaza solidarity",
-        "date": "2026-10-10",
+        "cause": "Cost of living, rearmament and the right to study",
+        "date": "2026-10-30",
         "deaths": null,
-        "extra": "Thousands in the streets; tension in Turin",
-        "form": "street",
+        "extra": "About 5,000 students in Milan and about 500 in Rome (Sapienza); marches also in Turin, Florence, Pisa and Chieti",
+        "form": "both",
         "gatherings": null,
         "off": null,
-        "org": "Palestinian communities, student and activist groups",
+        "org": "USB (grassroots union) and student groups",
         "orgc": null,
         "paris": null,
         "policeInj": null,
@@ -3482,36 +3633,45 @@
         "reach": "national",
         "src": [
           [
-            "La Sicilia",
-            "https://www.lasicilia.it/news/italia-mondo/3080605/ondata-di-proteste-in-oltre-cinquanta-citta-italiane-per-la-palestina-migliaia-in-piazza-tensioni-a-torino-e-striscioni-pro-7-ottobre.html"
+            "Tecnica della Scuola",
+            "https://www.tecnicadellascuola.it/sciopero-scuola-30-ottobre-2026"
+          ],
+          [
+            "Newsistruzione, 30 Oct 2026",
+            "https://www.newsistruzione.it/2026/10/30/milano-corteo-studenti-riprendiamoci-il-futuro/amp"
           ]
         ],
-        "title": "Pro-Palestine demonstrations in more than 50 Italian cities, march from the Colosseum to Sapienza in Rome",
-        "warn": "No turnout figures in our sources"
+        "strike": true,
+        "title": "USB general strike with student marches in Milan, Rome and other cities",
+        "warn": "Student figures from a school-news site; no official count"
       },
       {
         "arrests": null,
-        "cause": "Response to the assault on a student",
-        "date": "2026-10-07",
+        "cause": "Budget law: wages, pensions, health, schools and housing; against rearmament",
+        "date": "2026-11-20",
         "deaths": null,
-        "form": "street",
-        "gatherings": null,
-        "minor": true,
+        "extra": "About 1.5 million in more than 100 squares and 60% average strike adhesion per CGIL; about 20,000 students in Milan, about 7,000 in Genoa, 6,000-8,000 in Bari per organisers. Police used water cannon and tear gas in Turin; firecrackers thrown at the education ministry in Rome. PD leader Elly Schlein joined the march.",
+        "form": "both",
         "off": null,
-        "org": "Students, ANPI, CGIL, PD and AVS",
-        "orgc": null,
+        "org": "CGIL (Cobas held a separate strike the same day)",
+        "orgc": 1500000,
         "paris": null,
         "policeInj": null,
         "protInj": null,
-        "reach": "local",
+        "reach": "national",
         "src": [
           [
-            "L'Espresso, 7 Oct 2026",
-            "https://lespresso.it/c/attualita/2026/10/07/milano-corteo-liceo-einstein-ragazzo-aggredito-blocco-studentesco-casapound-video/65183"
+            "ANSA, 20 Nov 2026",
+            "https://www.ansa.it/sito/notizie/cronaca/2026/11/20/oggi-lo-sciopero-generale.-in-piazza-lavoratori-e-studenti.-landini-ascoltare-le-piazze-non_599c502c-b0d3-44aa-8e7b-cdf04b274aeb.html"
+          ],
+          [
+            "Fanpage live, 20 Nov 2026",
+            "https://www.fanpage.it/live/sciopero-generale-20-novembre-cgil-manifestazioni-italia-diretta/"
           ]
         ],
-        "title": "Students, ANPI, CGIL and parties march from Liceo Einstein to the Statale in Milan",
-        "warn": "No turnout figure in our sources"
+        "strike": true,
+        "title": "CGIL general strike with marches in more than 100 cities",
+        "warn": "No questura count found; turnout and adhesion are CGIL figures"
       },
       {
         "arrests": null,
@@ -3580,6 +3740,34 @@
         "strike": true,
         "title": "Grassroots unions' 24-hour general strike with marches in 11 cities",
         "warn": "No national turnout or official count found; the Florence detention is reported by the press only (Newsistruzione), not by police or a wire."
+      },
+      {
+        "arrests": null,
+        "cause": "Underfunding of the national health service in the 2027 budget",
+        "date": "2026-12-05",
+        "deaths": null,
+        "extra": "Doctors, nurses, students and patients marched from Piazza Vittorio to the Fori Imperiali; no turnout figure, so tagged local under our rule. The government then signalled about €600 million more for health in the budget; Anaao warned of a strike without talks.",
+        "form": "street",
+        "minor": true,
+        "off": null,
+        "org": "More than 60 organisations, including Anaao Assomed, Cimo-Fesmed, Fp Cgil, Cisl Medici, Nursind and Nursing Up, with students' unions",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "local",
+        "src": [
+          [
+            "Newsistruzione, 5 Dec 2026",
+            "https://www.newsistruzione.it/2026/12/05/sanita-protesta-roma-ssn/amp"
+          ],
+          [
+            "Quotidiano.net, 6 Dec 2026",
+            "https://www.quotidiano.net/politica/manovra-sanita-ea8ded5e"
+          ]
+        ],
+        "title": "National health-sector march in Rome for public healthcare",
+        "warn": "Specialist and regional press only; no turnout figure found."
       }
     ],
     "groups": [
@@ -3665,7 +3853,7 @@
       "Military spending",
       "Violence against women"
     ],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "story": [
       {
         "big": true,
@@ -3692,10 +3880,10 @@
       "rights"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-08T06:49:34+01:00"
+    "updatedAt": "2026-12-11T06:48:54+01:00"
   },
   "LT": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Lithuania",
     "events": [
       {
@@ -3817,7 +4005,7 @@
     "reasons": [
       "Teachers' pay"
     ],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "summary": "The LŠDPS teachers' union held an indefinite national strike from 16 November, demanding at least a 10% pay rise from 2027; it ended the strike on 2 December without agreement, with the government keeping its 7.56% offer. Several hundred people rallied by the Seimas on 1 December.",
     "themes": [
       "wages",
@@ -3827,39 +4015,39 @@
     "updatedAt": "2026-12-08T06:46:39+01:00"
   },
   "LV": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Latvia",
     "events": [],
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "MD": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Moldova",
     "events": [],
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "ME": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Montenegro",
     "events": [],
     "groups": [],
     "next": "No new date announced in our sources yet.",
     "reasons": [],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "summary": "",
     "themes": [],
     "tier": "screen"
   },
   "MK": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "North Macedonia",
     "events": [],
     "lastProtest": {
@@ -3873,13 +4061,13 @@
       "title": "Trade union blockade of Parliament in Skopje over wages"
     },
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "NL": {
-    "checkedAt": "2026-12-08T06:49:34+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Netherlands",
     "events": [
       {
@@ -3964,6 +4152,41 @@
         ],
         "title": "Two-day nationwide strike in regional public transport",
         "warn": "Regional public broadcaster and trade press only; no NOS or NL Times report of the day found."
+      },
+      {
+        "arrests": null,
+        "cause": "Collective agreement for mental health care: pay and working conditions",
+        "date": "2026-12-10",
+        "deaths": null,
+        "extra": "Work stoppages or Sunday-service rosters at more than 200 locations of more than ten large mental health providers (including Parnassia, Fivoor, Arkin and Mondriaan); outpatient clinics closed and planned care postponed (NOS). Employers' chair said the funds available were fully used in the final offer; four providers withheld pay for stoppage hours. No participation figure.",
+        "form": "strike",
+        "off": null,
+        "org": "FNV, CNV, FBZ and NU'91",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "national",
+        "src": [
+          [
+            "NOS, 10 Dec 2026",
+            "https://nos.nl/artikel/2643143-landelijke-actiedag-ggz-medewerkers-voor-betere-cao"
+          ],
+          [
+            "FNV, 9 Dec 2026",
+            "https://www.fnv.nl/nieuwsbericht/sectornieuws/zorg-welzijn/2026/12/duizenden-ggz-werknemers-komen-landelijk-in-actie"
+          ],
+          [
+            "Hart van Nederland, 24 Nov 2026",
+            "https://www.hartvannederland.nl/politiek/demonstratie/artikelen/grote-staking-ggz-medewerkers-op-10-december-duidelijk-signaal"
+          ],
+          [
+            "NL Times, 10 Dec 2026",
+            "https://nltimes.nl/2026/12/10/mental-health-workers-strike-better-working-conditions-thursday"
+          ]
+        ],
+        "title": "National action day and strike in mental health care",
+        "warn": "No participation figure reported."
       }
     ],
     "groups": [
@@ -3977,6 +4200,17 @@
         "name": "FNV and CNV (regional public transport workers)",
         "short": "transport unions",
         "since": "Strikes since October",
+        "type": "sector"
+      },
+      {
+        "items": [
+          "A better collective agreement than the employers' final offer (2.2% in 2027, 2.5% in 2028 per NOS)",
+          "Pay for unscheduled hours of doctors in training",
+          "More say for employees"
+        ],
+        "name": "FNV, CNV, FBZ and NU'91 (mental health care workers)",
+        "short": "mental health care unions",
+        "since": "December 2026",
         "type": "sector"
       }
     ],
@@ -4010,18 +4244,20 @@
     },
     "reasons": [
       "Working conditions in public transport",
+      "Pay in mental health care",
       "Collective agreements"
     ],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
-    "summary": "Regional bus and train drivers struck nationwide on 23 and 24 November over their collective agreement; on 1 December FNV and CNV reached a negotiated result (wage rises of about 9.5% to 2028) and suspended the December strikes pending a member vote. Earlier, a \"Gen Z\" youth protest in The Hague turned chaotic on 31 October.",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "summary": "Mental health care workers held a national action day with work stoppages at more than 200 locations on 10 December over their collective agreement. Earlier, regional bus and train drivers struck nationwide on 23 and 24 November; on 1 December FNV and CNV reached a deal and suspended the December transport strikes pending a member vote.",
     "themes": [
-      "wages"
+      "wages",
+      "services"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-08T06:49:34+01:00"
+    "updatedAt": "2026-12-11T06:48:54+01:00"
   },
   "NO": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Norway",
     "events": [
       {
@@ -4087,7 +4323,7 @@
       "Postal service cuts",
       "Jobs"
     ],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "summary": "Fagforbundet held its first nationwide political strike on 16 November against 2027 budget cuts that would cut about 2,000 of 3,000 postal delivery jobs, with rallies at 40 locations.",
     "themes": [
       "services",
@@ -4097,7 +4333,7 @@
     "updatedAt": "2026-11-20T06:49:10+01:00"
   },
   "PL": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Poland",
     "events": [
       {
@@ -4154,7 +4390,7 @@
     "reasons": [
       "Abortion rights"
     ],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "summary": "Thousands of women protested in Warsaw and about 25 other cities on 22 October, the sixth anniversary of the near-total abortion ban, against stalled reforms.",
     "themes": [
       "rights"
@@ -4163,174 +4399,9 @@
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "PT": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Portugal",
     "events": [
-      {
-        "arrests": null,
-        "cause": "Pay, careers and staffing in health and schools",
-        "date": "2026-11-30",
-        "deaths": null,
-        "extra": "About 80% adhesion in health and about 70% among non-teaching staff by the Stts union's count; hospitals on minimum services. Workers gathered outside Hospital de Santa Maria in Lisbon.",
-        "form": "both",
-        "off": null,
-        "org": "Stts (health workers) and STMO (non-teaching staff), both FESINAP unions",
-        "orgc": null,
-        "paris": null,
-        "policeInj": null,
-        "protInj": null,
-        "reach": "national",
-        "src": [
-          [
-            "DN / Lusa, 30 Nov 2026",
-            "https://www.dn.pt/sociedade/sindicato-diz-que-greve-na-sade-atingiu-80-de-adeso-e-nos-no-docentes-70"
-          ],
-          [
-            "Euronews, 30 Nov 2026",
-            "https://www.euronews.com/2026/11/30/health-and-school-staff-24-hour-national-strike-sees-80-and-70-turnout"
-          ]
-        ],
-        "title": "24-hour national strike of health workers and non-teaching school staff",
-        "warn": "Adhesion figures are the union's; no official figure found."
-      },
-      {
-        "arrests": null,
-        "cause": "Purchasing power, working conditions and rail safety",
-        "date": "2026-11-23",
-        "deaths": null,
-        "extra": "242 of 1,062 scheduled trains (22.8%) cancelled by 19:00 on the first day per CP. On 24 November, the first full-stoppage day, 795 of 1,062 trains (74.9%) were cancelled by 19:00 per CP; only the 267 minimum-service trains ran. On 26 November, a partial day, 225 of 1,063 trains (21.2%) were cancelled by 19:00 per CP data reported by Lusa. The strike ends on 27 November.",
-        "form": "strike",
-        "off": null,
-        "org": "SMAQ (national train drivers' union)",
-        "orgc": null,
-        "paris": null,
-        "policeInj": null,
-        "protInj": null,
-        "reach": "national",
-        "src": [
-          [
-            "Público, 23 Nov 2026",
-            "https://www.publico.pt/2026/11/23/economia/noticia/greve-maquinistas-cp-30-comboios-suprimidos-ate-8h-paralisacao-total-terca-quarta-2195917"
-          ],
-          [
-            "Observador, 23 Nov 2026",
-            "https://observador.pt/2026/11/23/30-comboios-suprimidos-devido-a-greve-dos-maquinistas-da-cp"
-          ],
-          [
-            "Jornal Económico, 24 Nov 2026",
-            "https://jornaleconomico.sapo.pt/noticias/greve-dos-maquinistas-da-cp-cancela-quase-75-dos-comboios-ate-as-1900/"
-          ],
-          [
-            "RTP, 24 Nov 2026",
-            "https://www.rtp.pt/noticias/economia/suprimidos-70-dos-comboios-durante-a-manha-maquinistas-da-cp-cumprem-segundo-dia-de-greve_n1781294"
-          ],
-          [
-            "DN / Lusa, 26 Nov 2026",
-            "https://www.dn.pt/sociedade/greve-dos-maquinistas-da-cp-leva-supresso-de-21-dos-comboios-at-s-1900"
-          ]
-        ],
-        "title": "Train drivers' strike at CP (23-27 November)"
-      },
-      {
-        "arrests": null,
-        "cause": "Wages, pensions, prices of essentials and public services, against the 2027 budget",
-        "date": "2026-11-21",
-        "deaths": null,
-        "extra": "Several thousand marched in heavy rain from Saldanha to Restauradores (Lusa); 'tens of thousands' per CGTP. No official count.",
-        "form": "street",
-        "minor": true,
-        "off": null,
-        "org": "CGTP-IN (union confederation)",
-        "orgc": null,
-        "paris": null,
-        "policeInj": null,
-        "protInj": null,
-        "reach": "local",
-        "src": [
-          [
-            "Diário de Coimbra (Lusa), 21 Nov 2026",
-            "https://www.diariocoimbra.pt/2026/11/21/milhares-de-pessoas-em-manifestacao-debaixo-de-chuva/"
-          ],
-          [
-            "CGTP-IN, 21 Nov 2026",
-            "https://cgtp.pt/informacao/comunicacao-sindical/22933-cgtp-in-realiza-manifestacao-nacional-memoravel-e-inesquecivel"
-          ]
-        ],
-        "title": "CGTP national demonstration in Lisbon"
-      },
-      {
-        "arrests": null,
-        "cause": "2027 budget: public-sector pay, wages and public services",
-        "date": "2026-11-20",
-        "deaths": null,
-        "extra": "About 90% in schools and 100% at some hospitals per Frente Comum; about 75% of doctors per FNAM. Schools closed in several districts, waste collection stopped in several municipalities, and monuments including the Jerónimos Monastery closed. No official national figure.",
-        "form": "strike",
-        "off": null,
-        "org": "Frente Comum (public administration unions)",
-        "orgc": null,
-        "paris": null,
-        "policeInj": null,
-        "protInj": null,
-        "reach": "national",
-        "src": [
-          [
-            "Público, 20 Nov 2026",
-            "https://www.publico.pt/2026/11/20/sociedade/noticia/greve-funcao-publica-comeca-afectar-recolha-lixo-consultas-servicos-2195661"
-          ],
-          [
-            "Esquerda.net, 20 Nov 2026",
-            "https://www.esquerda.net/artigo/greve-na-funcao-publica-com-forte-adesao-em-vespera-de-manifestacao-nacional/99533"
-          ]
-        ],
-        "strike": true,
-        "title": "National public administration strike",
-        "warn": "Adhesion figures from unions; no official count"
-      },
-      {
-        "arrests": null,
-        "cause": "Housing: new rental law, evictions, rents",
-        "date": "2026-11-14",
-        "deaths": null,
-        "extra": "Decentralised actions across the country, including Lisbon (Alameda) and Porto (Praça do Marquês) at 15:00, the Azores and Madeira.",
-        "form": "street",
-        "off": null,
-        "org": "Casa para Viver, Porta a Porta",
-        "orgc": null,
-        "paris": null,
-        "policeInj": null,
-        "protInj": null,
-        "reach": "national",
-        "src": [
-          [
-            "RTP, Nov 2026",
-            "https://www.rtp.pt/noticias/pais/novembro-promete-ser-mes-de-luta-com-varias-greves-e-manifestacoes-agendadas_n1775808"
-          ]
-        ],
-        "title": "National Day of Struggle for Housing",
-        "warn": "Source is a pre-event notice; turnout not found"
-      },
-      {
-        "arrests": null,
-        "cause": "Housing, cost of living",
-        "date": "2026-10-31",
-        "deaths": null,
-        "extra": "Thousands marched peacefully; no official count.",
-        "form": "street",
-        "off": null,
-        "org": "Students and residents",
-        "orgc": null,
-        "paris": null,
-        "policeInj": null,
-        "protInj": null,
-        "reach": "national",
-        "src": [
-          [
-            "AP via ABC News, 31 Oct 2026",
-            "https://abcnews.com/International/wireStory/france-heads-weekend-protests-youth-led-rallies-sweep-137729925"
-          ]
-        ],
-        "title": "Second housing march"
-      },
       {
         "arrests": null,
         "cause": "Housing, wages",
@@ -4380,6 +4451,171 @@
         ],
         "title": "CGTP national demonstrations in Lisbon, Porto and Coimbra",
         "warn": "Source is a pre-event notice; turnout not found"
+      },
+      {
+        "arrests": null,
+        "cause": "Housing, cost of living",
+        "date": "2026-10-31",
+        "deaths": null,
+        "extra": "Thousands marched peacefully; no official count.",
+        "form": "street",
+        "off": null,
+        "org": "Students and residents",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "national",
+        "src": [
+          [
+            "AP via ABC News, 31 Oct 2026",
+            "https://abcnews.com/International/wireStory/france-heads-weekend-protests-youth-led-rallies-sweep-137729925"
+          ]
+        ],
+        "title": "Second housing march"
+      },
+      {
+        "arrests": null,
+        "cause": "Housing: new rental law, evictions, rents",
+        "date": "2026-11-14",
+        "deaths": null,
+        "extra": "Decentralised actions across the country, including Lisbon (Alameda) and Porto (Praça do Marquês) at 15:00, the Azores and Madeira.",
+        "form": "street",
+        "off": null,
+        "org": "Casa para Viver, Porta a Porta",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "national",
+        "src": [
+          [
+            "RTP, Nov 2026",
+            "https://www.rtp.pt/noticias/pais/novembro-promete-ser-mes-de-luta-com-varias-greves-e-manifestacoes-agendadas_n1775808"
+          ]
+        ],
+        "title": "National Day of Struggle for Housing",
+        "warn": "Source is a pre-event notice; turnout not found"
+      },
+      {
+        "arrests": null,
+        "cause": "2027 budget: public-sector pay, wages and public services",
+        "date": "2026-11-20",
+        "deaths": null,
+        "extra": "About 90% in schools and 100% at some hospitals per Frente Comum; about 75% of doctors per FNAM. Schools closed in several districts, waste collection stopped in several municipalities, and monuments including the Jerónimos Monastery closed. No official national figure.",
+        "form": "strike",
+        "off": null,
+        "org": "Frente Comum (public administration unions)",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "national",
+        "src": [
+          [
+            "Público, 20 Nov 2026",
+            "https://www.publico.pt/2026/11/20/sociedade/noticia/greve-funcao-publica-comeca-afectar-recolha-lixo-consultas-servicos-2195661"
+          ],
+          [
+            "Esquerda.net, 20 Nov 2026",
+            "https://www.esquerda.net/artigo/greve-na-funcao-publica-com-forte-adesao-em-vespera-de-manifestacao-nacional/99533"
+          ]
+        ],
+        "strike": true,
+        "title": "National public administration strike",
+        "warn": "Adhesion figures from unions; no official count"
+      },
+      {
+        "arrests": null,
+        "cause": "Wages, pensions, prices of essentials and public services, against the 2027 budget",
+        "date": "2026-11-21",
+        "deaths": null,
+        "extra": "Several thousand marched in heavy rain from Saldanha to Restauradores (Lusa); 'tens of thousands' per CGTP. No official count.",
+        "form": "street",
+        "minor": true,
+        "off": null,
+        "org": "CGTP-IN (union confederation)",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "local",
+        "src": [
+          [
+            "Diário de Coimbra (Lusa), 21 Nov 2026",
+            "https://www.diariocoimbra.pt/2026/11/21/milhares-de-pessoas-em-manifestacao-debaixo-de-chuva/"
+          ],
+          [
+            "CGTP-IN, 21 Nov 2026",
+            "https://cgtp.pt/informacao/comunicacao-sindical/22933-cgtp-in-realiza-manifestacao-nacional-memoravel-e-inesquecivel"
+          ]
+        ],
+        "title": "CGTP national demonstration in Lisbon"
+      },
+      {
+        "arrests": null,
+        "cause": "Purchasing power, working conditions and rail safety",
+        "date": "2026-11-23",
+        "deaths": null,
+        "extra": "242 of 1,062 scheduled trains (22.8%) cancelled by 19:00 on the first day per CP. On 24 November, the first full-stoppage day, 795 of 1,062 trains (74.9%) were cancelled by 19:00 per CP; only the 267 minimum-service trains ran. On 26 November, a partial day, 225 of 1,063 trains (21.2%) were cancelled by 19:00 per CP data reported by Lusa. The strike ends on 27 November.",
+        "form": "strike",
+        "off": null,
+        "org": "SMAQ (national train drivers' union)",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "national",
+        "src": [
+          [
+            "Público, 23 Nov 2026",
+            "https://www.publico.pt/2026/11/23/economia/noticia/greve-maquinistas-cp-30-comboios-suprimidos-ate-8h-paralisacao-total-terca-quarta-2195917"
+          ],
+          [
+            "Observador, 23 Nov 2026",
+            "https://observador.pt/2026/11/23/30-comboios-suprimidos-devido-a-greve-dos-maquinistas-da-cp"
+          ],
+          [
+            "Jornal Económico, 24 Nov 2026",
+            "https://jornaleconomico.sapo.pt/noticias/greve-dos-maquinistas-da-cp-cancela-quase-75-dos-comboios-ate-as-1900/"
+          ],
+          [
+            "RTP, 24 Nov 2026",
+            "https://www.rtp.pt/noticias/economia/suprimidos-70-dos-comboios-durante-a-manha-maquinistas-da-cp-cumprem-segundo-dia-de-greve_n1781294"
+          ],
+          [
+            "DN / Lusa, 26 Nov 2026",
+            "https://www.dn.pt/sociedade/greve-dos-maquinistas-da-cp-leva-supresso-de-21-dos-comboios-at-s-1900"
+          ]
+        ],
+        "title": "Train drivers' strike at CP (23-27 November)"
+      },
+      {
+        "arrests": null,
+        "cause": "Pay, careers and staffing in health and schools",
+        "date": "2026-11-30",
+        "deaths": null,
+        "extra": "About 80% adhesion in health and about 70% among non-teaching staff by the Stts union's count; hospitals on minimum services. Workers gathered outside Hospital de Santa Maria in Lisbon.",
+        "form": "both",
+        "off": null,
+        "org": "Stts (health workers) and STMO (non-teaching staff), both FESINAP unions",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "national",
+        "src": [
+          [
+            "DN / Lusa, 30 Nov 2026",
+            "https://www.dn.pt/sociedade/sindicato-diz-que-greve-na-sade-atingiu-80-de-adeso-e-nos-no-docentes-70"
+          ],
+          [
+            "Euronews, 30 Nov 2026",
+            "https://www.euronews.com/2026/11/30/health-and-school-staff-24-hour-national-strike-sees-80-and-70-turnout"
+          ]
+        ],
+        "title": "24-hour national strike of health workers and non-teaching school staff",
+        "warn": "Adhesion figures are the union's; no official figure found."
       }
     ],
     "groups": [
@@ -4471,7 +4707,7 @@
       "Cost of living",
       "Housing"
     ],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "story": [
       {
         "big": true,
@@ -4535,7 +4771,7 @@
     "updatedAt": "2026-12-04T06:47:02+01:00"
   },
   "RO": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Romania",
     "events": [],
     "lastProtest": {
@@ -4550,13 +4786,13 @@
       "warn": "Single aggregator source"
     },
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "RS": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Serbia",
     "events": [],
     "lastProtest": {
@@ -4571,7 +4807,7 @@
     },
     "next": "No new date announced in our sources yet.",
     "reasons": [],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "src": [
       [
         "CNN, 25 Oct 2026",
@@ -4584,7 +4820,7 @@
     "updatedAt": "2026-11-09T08:00:00+01:00"
   },
   "SE": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Sweden",
     "events": [
       {
@@ -4615,7 +4851,7 @@
     "reasons": [
       "Opposition to the far right"
     ],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "summary": "A few hundred people counter-protested a far-right torchlight march in Stockholm on 30 November.",
     "themes": [
       "rights"
@@ -4624,7 +4860,7 @@
     "updatedAt": "2026-12-04T06:47:02+01:00"
   },
   "SI": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Slovenia",
     "events": [],
     "lastProtest": {
@@ -4639,13 +4875,13 @@
       "warn": "Single source (Wikipedia list)"
     },
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "SK": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Slovakia",
     "events": [
       {
@@ -4713,7 +4949,7 @@
       "Ties with Russia",
       "Rule of law & freedoms"
     ],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "summary": "Opposition parties led by Progressive Slovakia rallied on 17 November, the Velvet Revolution anniversary, in Bratislava and dozens of other towns against the Fico government, angered by the foreign minister's trip to Moscow to renew economic ties and by what they call curbs on freedoms.",
     "themes": [
       "governance",
@@ -4723,7 +4959,7 @@
     "updatedAt": "2026-11-20T06:49:10+01:00"
   },
   "TR": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Türkiye",
     "events": [
       {
@@ -4794,7 +5030,7 @@
       "Corruption",
       "Workplace deaths"
     ],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "summary": "Unions rallied in Istanbul on 29 November against poverty and corruption and for fair taxes, wages and an end to workplace deaths; a union rally against the 2027 budget is called in Ankara on 12 December.",
     "themes": [
       "cost",
@@ -4805,7 +5041,7 @@
     "updatedAt": "2026-12-01T06:48:36+01:00"
   },
   "UA": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Ukraine",
     "events": [
       {
@@ -4855,7 +5091,7 @@
       "Winter heating and power preparations in Kyiv",
       "Accountability of city leadership"
     ],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
     "summary": "Hundreds rallied in Kyiv on 17 October demanding Mayor Vitali Klitschko resign over the city's winter preparations. Protest takes place under martial law.",
     "themes": [
       "services",
@@ -4865,7 +5101,7 @@
     "updatedAt": "2026-11-27T06:49:44+01:00"
   },
   "XK": {
-    "checkedAt": "2026-12-08T06:46:39+01:00",
+    "checkedAt": "2026-12-11T06:48:54+01:00",
     "country": "Kosovo",
     "events": [
       {
@@ -4891,19 +5127,47 @@
         ],
         "title": "Protest in Pristina; police used tear gas and water cannon",
         "warn": "Single source so far (Euronews video report)"
+      },
+      {
+        "arrests": null,
+        "cause": "Arrest and transfer to The Hague of a former KLA veterans' organisation leader by the Specialist Chambers",
+        "date": "2026-12-07",
+        "deaths": null,
+        "extra": "March from Zahir Pajaziti Square to the EU office; no turnout figure and no incidents reported.",
+        "form": "street",
+        "minor": true,
+        "off": null,
+        "org": "KLA War Veterans Organisation, with associations of political prisoners, war invalids and martyrs' families; PDK and AAK backed the march",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "local",
+        "src": [
+          [
+            "Balkanweb, 7 Dec 2026",
+            "https://www.balkanweb.com/en/jo-ne-emrin-tim-nis-marshimi-ne-prishtine-ne-mbeshtetje-te-nasim-haradinajt-protestuesit-drejt-zyrave-te-be-se/"
+          ],
+          [
+            "Albeu, 7 Dec 2026 (call)",
+            "https://albeu.com/english/nationwide-march-today-in-pristina-against-the-special-court-appeal-for-participation/1130830/"
+          ]
+        ],
+        "title": "March in Pristina in support of a detained KLA veterans' leader",
+        "warn": "No report of turnout found after the march."
       }
     ],
     "groups": [],
     "next": "No new date announced in our sources yet.",
     "reasons": [
-      "War-crimes verdicts (reported)"
+      "Kosovo Specialist Chambers' war-crimes cases"
     ],
-    "screenedAt": "2026-12-08T06:46:39+01:00",
-    "summary": "Protesters clashed with police in Pristina on 5 October, with police using tear gas and water cannon; reports link the protest to war-crimes verdicts, and a separate demonstration took place near parliament on 6 October before the presidential vote.",
+    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "summary": "War veterans' groups marched in Pristina on 7 December against the Specialist Chambers' arrest of a former KLA veterans' leader, with the opposition PDK and AAK backing the march. Earlier, protesters clashed with police in Pristina on 5 October.",
     "themes": [
       "governance"
     ],
     "tier": "watch",
-    "updatedAt": "2026-11-09T11:45:10+01:00"
+    "updatedAt": "2026-12-11T06:48:54+01:00"
   }
 }
