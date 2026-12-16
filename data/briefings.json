@@ -1,6 +1,6 @@
 {
   "AL": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Albania",
     "events": [
       {
@@ -310,7 +310,7 @@
       "Jobs",
       "Healthcare"
     ],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "story": [
       {
         "big": true,
@@ -375,7 +375,7 @@
     "updatedAt": "2026-12-11T06:48:54+01:00"
   },
   "AT": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Austria",
     "events": [
       {
@@ -560,25 +560,7 @@
         "type": "students"
       }
     ],
-    "next": "No national date announced in our sources yet. GPA holds a retail warning-strike focus day in Deutschlandsberg (Styria) on 12 December, after Hallein (9 Dec) and Wörgl (10 Dec); the next bargaining round is on 15 December.",
-    "nextDate": "2026-12-12",
-    "nextFor": {
-      "by": "GPA union (retail collective bargaining)",
-      "demands": [
-        "A 3.5% pay rise for retail employees"
-      ],
-      "src": [
-        [
-          "ORF, 3 Dec 2026",
-          "https://orf.at/stories/3450020/"
-        ],
-        [
-          "weekend.at, 9 Dec 2026",
-          "https://www.weekend.at/bundesland/salzburg/streik-supermarkt-hallein"
-        ]
-      ]
-    },
-    "nextReach": "local",
+    "next": "No national date announced in our sources yet. Retail pay talks between GPA and employers were set to continue on 15 December after warning strikes in individual stores.",
     "pressure": {
       "assessedAt": "2026-11-24",
       "crackdown": false,
@@ -602,17 +584,17 @@
       "Military spending",
       "Education"
     ],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "summary": "Students and university staff marched in Vienna on 22 October for more university funding, and young people rallied in 14 cities on 20 November against rearmament and for education and social spending; police detained dozens in Vienna. About 2,500 men rallied in Vienna on 28 November against violence towards women. Retail staff have held warning strikes in individual stores since 2 December over pay.",
     "themes": [
       "education",
       "war"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-11T06:48:54+01:00"
+    "updatedAt": "2026-12-16T15:15:03+01:00"
   },
   "BA": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Bosnia & Herzegovina",
     "events": [],
     "lastProtest": {
@@ -626,13 +608,13 @@
       "title": "Several days of protests in Sarajevo and other cities after a fatal tram accident"
     },
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "BE": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Belgium",
     "events": [
       {
@@ -912,7 +894,7 @@
       "VAT increase",
       "Working time"
     ],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "story": [
       {
         "big": true,
@@ -1007,7 +989,7 @@
     "updatedAt": "2026-12-11T06:48:54+01:00"
   },
   "BG": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Bulgaria",
     "events": [
       {
@@ -1078,7 +1060,7 @@
       "Foreign policy toward Russia",
       "2027 budget: wages & pensions"
     ],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "summary": "A large crowd rallied outside the Presidency in Sofia on 20 October, accusing Prime Minister Roumen Radev and President Iliana Yotova of a soft response to Black Sea ship attacks blamed on Russia.",
     "themes": [
       "war",
@@ -1090,7 +1072,7 @@
     "updatedAt": "2026-11-27T06:49:44+01:00"
   },
   "CH": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Switzerland",
     "events": [
       {
@@ -1234,7 +1216,7 @@
       "Education",
       "Climate action"
     ],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "summary": "Young people demonstrated in about ten cities on 20 November in a nationwide youth strike against rearmament and austerity, with about 40,000 taking part by the organisers' count; police used rubber bullets in Basel and Zurich. Earlier, climate and pro-Palestinian protests took place in September and October.",
     "themes": [
       "war",
@@ -1246,7 +1228,7 @@
     "updatedAt": "2026-11-24T06:50:04+01:00"
   },
   "CY": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Cyprus",
     "events": [
       {
@@ -1277,7 +1259,7 @@
     "reasons": [
       "Job security"
     ],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "summary": "Education ministry support-programme staff began an indefinite strike on 2 November and marched to the presidential palace on 5 November over job security and benefits.",
     "themes": [
       "wages"
@@ -1286,7 +1268,7 @@
     "updatedAt": "2026-11-24T06:50:04+01:00"
   },
   "CZ": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Czechia",
     "events": [
       {
@@ -1414,7 +1396,7 @@
       "Public media independence",
       "Government accountability"
     ],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "summary": "Organisers said about 400,000 people rallied on Letná plain in Prague on 15 November, the largest protest yet against the Babiš government's plan to scrap licence fees and fund Czech Television and Radio from the state budget; public media staff had struck on 3 November.",
     "themes": [
       "media",
@@ -1424,7 +1406,7 @@
     "updatedAt": "2026-12-04T06:47:02+01:00"
   },
   "DE": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Germany",
     "events": [
       {
@@ -1558,6 +1540,45 @@
         ],
         "title": "Protest in Magdeburg against the election of an AfD state premier",
         "warn": "Police figure as reported by dpa, not from a police release."
+      },
+      {
+        "arrests": null,
+        "cause": "Election of an AfD minister-president in Saxony-Anhalt; calls for AfD ban proceedings",
+        "date": "2026-12-12",
+        "deaths": null,
+        "extra": "Police counted more than 20,000 in Hamburg (about 30,000 per organisers), about 8,000 in Berlin (about 30,000 per organisers), about 6,000 each in Munich and Oldenburg, about 4,000 in Düsseldorf, about 2,500 in Stuttgart, up to 1,750 in Mainz, 1,500 in Dortmund, about 1,000 in Bremen and about 600 in Magdeburg. Organisers put the nationwide total at more than 130,000. Protests reported as peaceful.",
+        "form": "street",
+        "off": null,
+        "org": "Campact, Fridays for Future, the \"Zeit zum Handeln\" platform (with ver.di in Berlin) and the \"Prüf\" initiative, with churches and local alliances",
+        "orgc": 130000,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "national",
+        "src": [
+          [
+            "ZDFheute, 12 Dec 2026",
+            "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-proteste-afd-landesregierung-100.html"
+          ],
+          [
+            "deutschland.de (dpa), 13 Dec 2026",
+            "https://www.deutschland.de/de/news/zehntausende-protestieren-gegen-afd"
+          ],
+          [
+            "evangelisch.de (epd), 12 Dec 2026",
+            "https://www.evangelisch.de/inhalte/261942/12-12-2026/zehntausende-bei-bundesweiten-protesten-gegen-die-afd"
+          ],
+          [
+            "Euronews, 12 Dec 2026",
+            "https://euronews.com/2026/12/12/protests-across-germany-call-for-constitutional-review-of-afd"
+          ],
+          [
+            "ver.di Berlin-Brandenburg call, 11 Dec 2026",
+            "https://www.verdi.de/bb/lasst-uns-flagge-zeigen-nie-wieder-jetzt"
+          ]
+        ],
+        "title": "Protests in more than 40 cities against the AfD after its first state premier was elected",
+        "warn": "Police figures per city via ZDF, dpa and epd; no national official count"
       }
     ],
     "groups": [
@@ -1581,14 +1602,25 @@
         "short": "youth initiative",
         "since": "Since 31 October",
         "type": "citizens"
+      },
+      {
+        "items": [
+          "Start proceedings to ban the AfD",
+          "CDU to rule out any cooperation with the AfD",
+          "Have the Constitutional Court review parties classed as right-wing extremist"
+        ],
+        "name": "Campact, Fridays for Future, \"Zeit zum Handeln\" and the \"Prüf\" initiative",
+        "short": "civic alliances",
+        "since": "12 December",
+        "type": "citizens"
       }
     ],
     "next": "No new date announced in our sources yet. The Bundestag votes on the federal budget on 27 November.",
     "pressure": {
-      "assessedAt": "2026-11-24",
+      "assessedAt": "2026-12-16",
       "crackdown": false,
       "demand": "policy",
-      "demandNote": "stop the return of military service",
+      "demandNote": "stop the return of military service; start AfD ban proceedings",
       "opposition": false,
       "response": "none",
       "src": [
@@ -1599,17 +1631,21 @@
         [
           "Berliner Zeitung, 20 Nov 2026",
           "https://www.berliner-zeitung.de/article/berlin-demonstrationen-schulstreik-gegen-wehrpflicht-10617029"
+        ],
+        [
+          "deutschland.de (dpa), 13 Dec 2026",
+          "https://www.deutschland.de/de/news/zehntausende-protestieren-gegen-afd"
         ]
       ]
     },
     "reasons": [
+      "Far right in government",
+      "Military conscription",
       "Education",
       "Cost of living",
-      "Military conscription",
-      "Climate",
-      "Health"
+      "Climate"
     ],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "src": [
       [
         "Der Paritätische, Pflege-Demonstration 11 Nov 2026",
@@ -1634,20 +1670,36 @@
         ],
         "text": "Tens of thousands per organisers; no official count yet. Clashes and water cannon in Frankfurt, Cologne and Hamburg.",
         "title": "\"Gen Z regelt\" rallies in 30+ cities"
+      },
+      {
+        "big": true,
+        "date": "12 Dec",
+        "src": [
+          [
+            "deutschland.de (dpa)",
+            "https://www.deutschland.de/de/news/zehntausende-protestieren-gegen-afd"
+          ]
+        ],
+        "tags": [
+          "Far right",
+          "Democracy"
+        ],
+        "text": "After the first AfD state premier was elected in Saxony-Anhalt, about 130,000 marched by the organisers' count; police counted more than 20,000 in Hamburg.",
+        "title": "Anti-AfD protests in 40+ cities"
       }
     ],
-    "summary": "Youth-led protests against a return of military conscription and for education, affordable living and climate protection: \"Gen Z regelt\" rallies in more than 30 cities on 31 October, and a fifth nationwide school strike and youth protests on 20 November, about 90,000 by the organisers' count. A Berlin march on 14 November ended with 20 detentions. On 8 December about 2,000 people protested in Magdeburg against the election of Germany's first AfD state premier.",
+    "summary": "Tens of thousands protested in more than 40 cities on 12 December after the AfD's Ulrich Siegmund was elected Saxony-Anhalt's minister-president, calling for AfD ban proceedings (about 130,000 by Campact's count; police counted more than 20,000 in Hamburg and about 8,000 in Berlin). Youth-led protests continue against a return of military conscription and for education and affordable living, with a fifth nationwide school strike on 20 November.",
     "themes": [
+      "rights",
       "war",
       "education",
-      "cost",
-      "services"
+      "cost"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-11T06:48:54+01:00"
+    "updatedAt": "2026-12-16T15:15:03+01:00"
   },
   "DK": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Denmark",
     "events": [
       {
@@ -1708,7 +1760,7 @@
       "Student grant (SU) cuts",
       "Education funding"
     ],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "summary": "Students struck and marched to Parliament on 4 November against government plans to cut the SU student grant for students with higher-earning parents, to free money for defence.",
     "themes": [
       "education",
@@ -1746,17 +1798,17 @@
       "tier": "screen",
       "updatedAt": "2026-11-09T08:00:00+01:00"
     },
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Estonia",
     "events": [],
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "ES": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Spain",
     "events": [
       {
@@ -2024,7 +2076,7 @@
       "Rail safety after the Urda crash",
       "Labour rights"
     ],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "story": [
       {
         "big": false,
@@ -2057,7 +2109,7 @@
     "updatedAt": "2026-12-04T06:47:02+01:00"
   },
   "FI": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Finland",
     "events": [
       {
@@ -2105,7 +2157,7 @@
     "reasons": [
       "Far right"
     ],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "summary": "On Independence Day (6 December) about 3,500 people joined an anti-fascist march in Helsinki, by the police estimate, alongside nationalist marches.",
     "themes": [
       "rights"
@@ -2114,7 +2166,7 @@
     "updatedAt": "2026-12-11T06:48:54+01:00"
   },
   "FR": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "France",
     "events": [
       {
@@ -2680,7 +2732,7 @@
       "Public services",
       "Violence against women"
     ],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "story": [
       {
         "big": true,
@@ -2831,7 +2883,7 @@
     "updatedAt": "2026-12-04T06:47:02+01:00"
   },
   "GB": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "United Kingdom",
     "events": [
       {
@@ -2939,7 +2991,7 @@
       "Military spending",
       "Cost of living"
     ],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "summary": "Students walked out of hundreds of schools, colleges and universities on 20 November in a youth strike against higher defence spending and for education funding, alongside a UCU day of action against university job cuts; thousands marched in central London. NHS consultants paused a planned strike in November to allow negotiations.",
     "themes": [
       "education",
@@ -2951,7 +3003,7 @@
     "updatedAt": "2026-12-08T06:46:39+01:00"
   },
   "GR": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Greece",
     "events": [
       {
@@ -3071,6 +3123,37 @@
         "strike": true,
         "title": "24-hour nationwide public-sector strike with rallies in 60+ cities",
         "warn": "Official count covers Athens only."
+      },
+      {
+        "arrests": null,
+        "cause": "Taxes, low wages and cuts to social spending and public services in the 2027 budget",
+        "date": "2026-12-15",
+        "deaths": null,
+        "extra": "Hundreds rallied outside Parliament during the vote and hundreds of public-sector workers at the finance ministry, per ERT; ERT says protests also took place in other large cities (rallies had been called in Chalkida, Patras and elsewhere). Mayors from across Greece suspended municipal operations symbolically. Attica taxi drivers struck for 24 hours over a separate dispute.",
+        "form": "both",
+        "off": null,
+        "org": "PAME, Athens Labour Centre and federations (rallies); ADEDY (3-hour stoppage across Attica); KEDE and mayors (symbolic suspension of municipal services)",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "national",
+        "src": [
+          [
+            "ERT, 15 Dec 2026",
+            "https://www.ertnews.gr/eidiseis/ellada/sygkentroseis-ekso-apo-ti-vouli-tin-ora-tis-psifisis-tou-proypologismou-apergiakes-kinitopoiiseis-kai-antidraseis-gia-tis-kratikes-dapanes/"
+          ],
+          [
+            "To Vima, 14 Dec 2026",
+            "https://www.tovima.com/politics/public-sector-taxi-unions-call-strike-on-tues-over-2027-tabled-budget/"
+          ],
+          [
+            "Powergame, 2 Dec 2026",
+            "https://www.powergame.gr/ellada/1463491/apergia-15-dekemvriou-ta-aitimata-ton-ergazomenon/"
+          ]
+        ],
+        "title": "Budget-vote rallies in Athens and other cities; Attica public-sector stoppage",
+        "warn": "No official count; turnout described only as hundreds"
       }
     ],
     "groups": [
@@ -3117,29 +3200,21 @@
         "short": "public-sector unions",
         "since": "Strike on 25 November",
         "type": "unions"
+      },
+      {
+        "items": [
+          "Restore the 13th and 14th salaries and pensions",
+          "Wage and pension rises in line with inflation",
+          "Cap fuel, heating and food prices",
+          "Rent caps and an end to home foreclosures"
+        ],
+        "name": "Athens Labour Centre, sector federations and PAME",
+        "short": "labour centres",
+        "since": "15 December",
+        "type": "unions"
       }
     ],
-    "next": "Labour centres, federations and PAME call a rally at Syntagma Square at 18:30 on Tuesday 15 December, the day of the 2027 budget vote, and the municipalities' union KEDE plans a symbolic closure of town halls; GSEE and ADEDY had not called a 24-hour strike as of 9 December.",
-    "nextDate": "2026-12-15",
-    "nextFor": {
-      "by": "Athens and Piraeus labour centres with sector federations; PAME calls rallies in Athens and other cities",
-      "demands": [
-        "Restore the 13th and 14th salaries",
-        "Higher wages and pensions",
-        "Lower electricity costs and taxes for small businesses"
-      ],
-      "src": [
-        [
-          "Powergame, 29 Nov 2026",
-          "https://www.powergame.gr/ellada/1461594/apergia-15-dekemvri-poioi-katevainoun-stous-dromous/"
-        ],
-        [
-          "Powergame, 9 Dec 2026",
-          "https://www.powergame.gr/ellada/1468055/apergia-15-dekemvriou-ti-tha-ginei-me-scholeia-kai-mmm/"
-        ]
-      ]
-    },
-    "nextReach": "local",
+    "next": "No new date announced in our sources yet.",
     "pressure": {
       "assessedAt": "2026-11-27",
       "crackdown": false,
@@ -3169,8 +3244,8 @@
       "Public-sector staffing",
       "Education funding"
     ],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
-    "summary": "Public-sector workers held a 24-hour nationwide strike on 25 November, called by ADEDY with hospital, teachers' and seafarers' unions, over pay, the 13th and 14th salaries, living costs and housing, with rallies in more than 60 cities. Students and teachers had protested over education funding and rents in October and November.",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
+    "summary": "Unions, pensioners and mayors protested outside Parliament and in other cities on 15 December as the 2027 budget was voted, with a 3-hour public-sector stoppage across Attica, over taxes, wages, defence spending and public services. Public-sector workers had held a 24-hour nationwide strike on 25 November; students and teachers protested over education funding and rents in October and November.",
     "themes": [
       "wages",
       "cost",
@@ -3179,10 +3254,10 @@
       "education"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-11T06:48:54+01:00"
+    "updatedAt": "2026-12-16T15:15:03+01:00"
   },
   "HR": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Croatia",
     "events": [
       {
@@ -3242,6 +3317,29 @@
         ],
         "title": "Rallies in Zagreb and Rijeka over a patient's death in a psychiatric hospital",
         "warn": "No official count. Two cities only; listed as national by editorial decision given its scale and nationwide attention."
+      },
+      {
+        "arrests": null,
+        "cause": "Corruption, and problems in health care, education and housing",
+        "date": "2026-12-12",
+        "deaths": null,
+        "extra": "Small turnout per the Hina news agency: about 100 in Zagreb, about 50 each in Osijek and Split, about 20 in Zadar; no incidents.",
+        "form": "street",
+        "off": null,
+        "org": "\"Vrijeme za promjene\" (civic initiative)",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "national",
+        "src": [
+          [
+            "Novi list (Hina), 12 Dec 2026",
+            "https://www.novilist.hr/?p=1815451"
+          ]
+        ],
+        "title": "Anti-corruption protests in Zagreb, Osijek, Split and Zadar",
+        "warn": "Single agency report; no official count"
       }
     ],
     "groups": [
@@ -3278,28 +3376,7 @@
         "type": "citizens"
       }
     ],
-    "next": "The civic initiative \"Vrijeme za promjene\" has moved its anti-corruption protests in several cities (including Zagreb, Split, Rijeka, Osijek, Zadar and Pula) from 21 November to Saturday 12 December, citing safety and higher-than-expected interest; the youth strike organisers say they will continue.",
-    "nextDate": "2026-12-12",
-    "nextFor": {
-      "by": "\"Vrijeme za promjene\" (civic initiative that says it has no party ties)",
-      "demands": [
-        "Fight corruption and abuse of power",
-        "Transparent spending of public money",
-        "Fair public tenders",
-        "Institutions accountable to citizens"
-      ],
-      "src": [
-        [
-          "N1 Hrvatska, 31 Oct 2026",
-          "https://n1info.hr/vijesti/spremaju-se-prosvjedi-diljem-hrvatske-ovo-vise-nije-samo-ideja/"
-        ],
-        [
-          "Međimurske novine",
-          "https://www.mnovine.hr/hrvatska/gradanska-inicijativa-vrijeme-za-promjene-najavljuje-prosvjede-u-vise-hrvatskih-gradova-okupljanja-odgodena-za-prosinac/"
-        ]
-      ]
-    },
-    "nextReach": "national",
+    "next": "No new date announced in our sources yet.",
     "pressure": {
       "assessedAt": "2026-11-28",
       "crackdown": false,
@@ -3330,8 +3407,8 @@
       "Education & health",
       "Patient abuse in psychiatric care"
     ],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
-    "summary": "Several thousand people rallied in Zagreb and about 1,000 in Rijeka on 21 November over the death of a patient allegedly beaten and smothered by staff at a psychiatric clinic, a day after students boycotted classes in about a dozen cities over living costs, housing and education. A civic initiative has called anti-corruption protests in several cities for 12 December.",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
+    "summary": "Several thousand people rallied in Zagreb and about 1,000 in Rijeka on 21 November over the death of a patient allegedly beaten and smothered by staff at a psychiatric clinic, a day after students boycotted classes in about a dozen cities over living costs, housing and education. A civic initiative has called anti-corruption protests in several cities for 12 December. The civic initiative \"Vrijeme za promjene\" held small anti-corruption protests in four cities on 12 December.",
     "themes": [
       "cost",
       "housing",
@@ -3340,10 +3417,10 @@
       "services"
     ],
     "tier": "watch",
-    "updatedAt": "2026-11-28T17:26:27+01:00"
+    "updatedAt": "2026-12-16T15:15:03+01:00"
   },
   "HU": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Hungary",
     "events": [],
     "lastProtest": {
@@ -3358,13 +3435,13 @@
       "warn": "Single aggregator source"
     },
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "IE": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Ireland",
     "events": [
       {
@@ -3435,21 +3512,7 @@
         "type": "unions"
       }
     ],
-    "next": "The IFA holds farmers' rallies against proposed CAP cuts in Galway on 14 December, Cork on 15 December and Dublin on 16 December, before the EU summit; no national strike date announced.",
-    "nextDate": "2026-12-14",
-    "nextFor": {
-      "by": "Irish Farmers' Association (IFA)",
-      "demands": [
-        "No cut to the EU's 2028-2034 CAP budget"
-      ],
-      "src": [
-        [
-          "Galway Bay FM, 1 Dec 2026",
-          "https://www.galwaybayfm.ie/galway-bay-fm-news-desk/ifa-to-hold-galway-city-protest-against-proposed-cap-cuts-235904"
-        ]
-      ]
-    },
-    "nextReach": "local",
+    "next": "No new date announced in our sources yet. The IFA postponed its CAP rallies planned for 14–16 December after EU budget talks moved to January, and says its campaign will continue in the new year.",
     "pressure": {
       "assessedAt": "2026-12-08",
       "crackdown": false,
@@ -3476,7 +3539,7 @@
     "reasons": [
       "Public sector pay"
     ],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "story": [
       {
         "big": false,
@@ -3507,20 +3570,20 @@
       "wages"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-08T06:46:39+01:00"
+    "updatedAt": "2026-12-16T15:15:03+01:00"
   },
   "IS": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Iceland",
     "events": [],
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "IT": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Italy",
     "events": [
       {
@@ -3768,6 +3831,40 @@
         ],
         "title": "National health-sector march in Rome for public healthcare",
         "warn": "Specialist and regional press only; no turnout figure found."
+      },
+      {
+        "arrests": 1,
+        "arrestsNote": "One arrest and a minor reported to prosecutors; 22 people identified after the clashes and about 130 identified in preventive checks",
+        "cause": "Cost of living, wages, housing and military spending",
+        "date": "2026-12-12",
+        "deaths": null,
+        "extra": "About 100,000 per organisers, not confirmed by official estimates; police used water cannon near the Colosseum after hooded groups left the agreed route and threw firecrackers and bottles.",
+        "form": "street",
+        "minor": true,
+        "off": null,
+        "org": "USB (grassroots union) with Potere al Popolo, housing movements and student groups",
+        "orgc": 100000,
+        "paris": null,
+        "policeInj": 8,
+        "protInj": null,
+        "protInjNote": "Some students injured, number not reported",
+        "reach": "local",
+        "src": [
+          [
+            "Avvenire, 12 Dec 2026",
+            "https://www.avvenire.it/roma-scontri-al-corteo-contro-il-carovita-un-arresto-un-minorenne-denunciato-e-otto-agenti-feriti_117126"
+          ],
+          [
+            "Reuters via Internazionale, 12 Dec 2026",
+            "https://www.internazionale.it/ultime-notizie-reuters/2026/12/12/rome-police-use-water-cannon-to-disperse-protesters-near-the-colosseum"
+          ],
+          [
+            "Euronews, 12 Dec 2026",
+            "https://euronews.com/2026/12/12/lisbon-and-rome-see-mass-protests-over-housing-crisis-and-soaring-living-costs"
+          ]
+        ],
+        "title": "USB national march in Rome against living costs, rearmament and the government; clashes",
+        "warn": "No Questura crowd figure; arrest and injury figures via press, not an official release"
       }
     ],
     "groups": [
@@ -3807,23 +3904,15 @@
         "type": "citizens"
       }
     ],
-    "next": "Taxi drivers' organisations hold a national taxi strike on Tuesday 15 December (08:00–22:00). The CGIL holds a national demonstration in Cosenza on 12 December; USB calls a national road-haulage strike on 18 December. The Christmas no-strike period for rail runs from 18 December to 7 January.",
-    "nextDate": "2026-12-15",
+    "next": "USB Lavoro Privato calls a 24-hour national road-haulage strike on Friday 18 December; Italo high-speed rail crews strike on 16 December and the CGIL holds a sit-in at Montecitorio on 17–18 December against the budget. The national taxi strike set for 15 December was revoked.",
+    "nextDate": "2026-12-18",
     "nextFor": {
-      "by": "Taxi drivers' unions and associations, including Uti, Ugl Taxi, Federtaxi Cisal, USB Taxi, Filt-CGIL Taxi and Uiltrasporti",
-      "demands": [
-        "Effective rules against irregular competition from unlicensed hire cars",
-        "More checks on abusive operators",
-        "Economic support for the sector, including on fuel costs"
-      ],
+      "by": "USB Lavoro Privato (grassroots union), for road-haulage employees",
+      "demands": [],
       "src": [
         [
-          "Il Sole 24 Ore, December strike calendar",
-          "https://en.ilsole24ore.com/art/strikes-here-is-the-december-calendar-a-wave-of-industrial-action-on-the-4th-and-18th-AJcqZUZC"
-        ],
-        [
-          "Affaritaliani, Oct 2026 (demands)",
-          "https://www.affaritaliani.it/roma/i-tassisti-scelgono-la-linea-dura-e-spegneranno-i-motori-il-prossimo-15-dicembre.html"
+          "BusinessOnline strike calendar, 14 Dec 2026",
+          "https://www.businessonline.it/news/scioperi-dal-14-al-20-dicembre-italo-aerei-scuola-e-sanita-il-calendario-giorno-per-giorno-e-le-fasce-garantite_n89710.html"
         ]
       ]
     },
@@ -3853,7 +3942,7 @@
       "Military spending",
       "Violence against women"
     ],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "story": [
       {
         "big": true,
@@ -3871,7 +3960,7 @@
         "title": "Cost-of-living marches"
       }
     ],
-    "summary": "The CGIL union is mobilising against the Meloni government's budget law over wages, pensions and public services; its general strike on 20 November drew about 1.5 million people in more than 100 cities by the union's count. Grassroots unions held a second general strike on 4 December with marches in 11 cities over wages, living costs and rearmament. Non Una Di Meno marched in Rome on 28 November against gender violence (about 100,000 per organisers).",
+    "summary": "The CGIL union is mobilising against the Meloni government's budget law over wages, pensions and public services; its general strike on 20 November drew about 1.5 million people in more than 100 cities by the union's count. Grassroots unions held a second general strike on 4 December with marches in 11 cities over wages, living costs and rearmament. Non Una Di Meno marched in Rome on 28 November against gender violence (about 100,000 per organisers). On 12 December a USB march in Rome against living costs and rearmament ended in clashes (about 100,000 per organisers; eight police officers injured).",
     "themes": [
       "wages",
       "austerity",
@@ -3880,10 +3969,10 @@
       "rights"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-11T06:48:54+01:00"
+    "updatedAt": "2026-12-16T15:15:03+01:00"
   },
   "LT": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Lithuania",
     "events": [
       {
@@ -4005,7 +4094,7 @@
     "reasons": [
       "Teachers' pay"
     ],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "summary": "The LŠDPS teachers' union held an indefinite national strike from 16 November, demanding at least a 10% pay rise from 2027; it ended the strike on 2 December without agreement, with the government keeping its 7.56% offer. Several hundred people rallied by the Seimas on 1 December.",
     "themes": [
       "wages",
@@ -4015,39 +4104,39 @@
     "updatedAt": "2026-12-08T06:46:39+01:00"
   },
   "LV": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Latvia",
     "events": [],
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "MD": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Moldova",
     "events": [],
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "ME": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Montenegro",
     "events": [],
     "groups": [],
     "next": "No new date announced in our sources yet.",
     "reasons": [],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "summary": "",
     "themes": [],
     "tier": "screen"
   },
   "MK": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "North Macedonia",
     "events": [],
     "lastProtest": {
@@ -4061,13 +4150,13 @@
       "title": "Trade union blockade of Parliament in Skopje over wages"
     },
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "NL": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Netherlands",
     "events": [
       {
@@ -4214,7 +4303,22 @@
         "type": "sector"
       }
     ],
-    "next": "No national date announced in our sources. FNV and CNV cancelled all five December regional transport strike days after the 1 December agreement; strike action stays suspended while members vote on the deal.",
+    "next": "No national date announced in our sources. Striking cleaners hold a large action day in Utrecht on Thursday 17 December, with buses from across the country. The regional transport strikes stay suspended after the 1 December agreement.",
+    "nextDate": "2026-12-17",
+    "nextFor": {
+      "by": "FNV Schoonmaak (cleaners on strike)",
+      "demands": [
+        "Better working conditions",
+        "A fair collective agreement"
+      ],
+      "src": [
+        [
+          "FNV, 10 Dec 2026",
+          "https://www.fnv.nl/nieuwsbericht/sectornieuws/schoonmaak/2026/12/staking-schoonmakers-volop-in-het-nieuws"
+        ]
+      ]
+    },
+    "nextReach": "local",
     "pressure": {
       "assessedAt": "2026-12-08",
       "crackdown": false,
@@ -4247,17 +4351,17 @@
       "Pay in mental health care",
       "Collective agreements"
     ],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "summary": "Mental health care workers held a national action day with work stoppages at more than 200 locations on 10 December over their collective agreement. Earlier, regional bus and train drivers struck nationwide on 23 and 24 November; on 1 December FNV and CNV reached a deal and suspended the December transport strikes pending a member vote.",
     "themes": [
       "wages",
       "services"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-11T06:48:54+01:00"
+    "updatedAt": "2026-12-16T15:15:03+01:00"
   },
   "NO": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Norway",
     "events": [
       {
@@ -4323,7 +4427,7 @@
       "Postal service cuts",
       "Jobs"
     ],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "summary": "Fagforbundet held its first nationwide political strike on 16 November against 2027 budget cuts that would cut about 2,000 of 3,000 postal delivery jobs, with rallies at 40 locations.",
     "themes": [
       "services",
@@ -4333,7 +4437,7 @@
     "updatedAt": "2026-11-20T06:49:10+01:00"
   },
   "PL": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Poland",
     "events": [
       {
@@ -4390,7 +4494,7 @@
     "reasons": [
       "Abortion rights"
     ],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "summary": "Thousands of women protested in Warsaw and about 25 other cities on 22 October, the sixth anniversary of the near-total abortion ban, against stalled reforms.",
     "themes": [
       "rights"
@@ -4399,7 +4503,7 @@
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "PT": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Portugal",
     "events": [
       {
@@ -4616,6 +4720,33 @@
         ],
         "title": "24-hour national strike of health workers and non-teaching school staff",
         "warn": "Adhesion figures are the union's; no official figure found."
+      },
+      {
+        "arrests": null,
+        "cause": "Housing costs, the new rental law and housing cuts in the 2027 budget",
+        "date": "2026-12-12",
+        "deaths": null,
+        "extra": "Thousands marched in Lisbon from Praça Luís de Camões and hundreds in Porto; protests also in Coimbra and other cities (18 by the organisers' count). Early on 13 December Lisbon municipal police, backed by PSP rapid intervention officers, removed about 10 tents from a protest camp outside the city hall.",
+        "form": "street",
+        "off": null,
+        "org": "Casa para Viver platform (Porta a Porta, 1.º Esquerdo, Vida Justa) and Acampada de Lisboa",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "national",
+        "src": [
+          [
+            "DN, 12 Dec 2026",
+            "https://www.dn.pt/sociedade/sem-respostas-na-habitao-manifestantes-prometem-voltar-s-ruas-em-2027"
+          ],
+          [
+            "Euronews, 12 Dec 2026",
+            "https://euronews.com/2026/12/12/lisbon-and-rome-see-mass-protests-over-housing-crisis-and-soaring-living-costs"
+          ]
+        ],
+        "title": "National housing day of action in 18 cities",
+        "warn": "No police or organisers' count in our sources"
       }
     ],
     "groups": [
@@ -4677,11 +4808,11 @@
         "type": "sector"
       }
     ],
-    "next": "FESINAP called a 24-hour public administration strike for Wednesday 2 December; no report of its turnout found yet. No later national date announced in our sources.",
+    "next": "No new national date announced in our sources yet. Casa para Viver says it will return to the streets in the first days of 2027 if the government does not respond.",
     "pressure": {
-      "assessedAt": "2026-12-04",
+      "assessedAt": "2026-12-16",
       "crackdown": true,
-      "crackdownNote": "police cleared housing encampments, with injuries and arrests",
+      "crackdownNote": "police cleared housing encampments, with injuries and arrests; tents removed again in Lisbon on 13 December",
       "demand": "programme",
       "demandNote": "2027 budget: wages, pensions, public services, and the housing law",
       "opposition": false,
@@ -4698,6 +4829,10 @@
         [
           "Esquerda.net, 20 Nov 2026",
           "https://www.esquerda.net/artigo/greve-na-funcao-publica-com-forte-adesao-em-vespera-de-manifestacao-nacional/99533"
+        ],
+        [
+          "DN, 12 Dec 2026",
+          "https://www.dn.pt/sociedade/sem-respostas-na-habitao-manifestantes-prometem-voltar-s-ruas-em-2027"
         ]
       ]
     },
@@ -4707,7 +4842,7 @@
       "Cost of living",
       "Housing"
     ],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "story": [
       {
         "big": true,
@@ -4760,7 +4895,7 @@
         "title": "Encampments cleared; November dates set"
       }
     ],
-    "summary": "Unions are protesting the 2027 budget over pay, pensions and public services: public administration workers struck on 20 November, CP train drivers struck from 23 to 27 November, and health workers and non-teaching school staff held a 24-hour national strike on 30 November. Housing movements held a national day of action on 14 November; the CGTP marched in Lisbon on 21 November.",
+    "summary": "Housing movements held a national day of action in 18 cities on 12 December against high rents, the new rental law and housing cuts in the 2027 budget, after a first one on 14 November. Unions protested the 2027 budget over pay, pensions and public services, with public administration, train drivers' and health strikes in late November.",
     "themes": [
       "wages",
       "services",
@@ -4768,10 +4903,10 @@
       "housing"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-04T06:47:02+01:00"
+    "updatedAt": "2026-12-16T15:15:03+01:00"
   },
   "RO": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Romania",
     "events": [],
     "lastProtest": {
@@ -4786,13 +4921,13 @@
       "warn": "Single aggregator source"
     },
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "RS": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Serbia",
     "events": [],
     "lastProtest": {
@@ -4807,7 +4942,7 @@
     },
     "next": "No new date announced in our sources yet.",
     "reasons": [],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "src": [
       [
         "CNN, 25 Oct 2026",
@@ -4820,7 +4955,7 @@
     "updatedAt": "2026-11-09T08:00:00+01:00"
   },
   "SE": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Sweden",
     "events": [
       {
@@ -4851,7 +4986,7 @@
     "reasons": [
       "Opposition to the far right"
     ],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "summary": "A few hundred people counter-protested a far-right torchlight march in Stockholm on 30 November.",
     "themes": [
       "rights"
@@ -4860,7 +4995,7 @@
     "updatedAt": "2026-12-04T06:47:02+01:00"
   },
   "SI": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Slovenia",
     "events": [],
     "lastProtest": {
@@ -4875,13 +5010,13 @@
       "warn": "Single source (Wikipedia list)"
     },
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "SK": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Slovakia",
     "events": [
       {
@@ -4949,7 +5084,7 @@
       "Ties with Russia",
       "Rule of law & freedoms"
     ],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "summary": "Opposition parties led by Progressive Slovakia rallied on 17 November, the Velvet Revolution anniversary, in Bratislava and dozens of other towns against the Fico government, angered by the foreign minister's trip to Moscow to renew economic ties and by what they call curbs on freedoms.",
     "themes": [
       "governance",
@@ -4959,7 +5094,7 @@
     "updatedAt": "2026-11-20T06:49:10+01:00"
   },
   "TR": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Türkiye",
     "events": [
       {
@@ -4989,59 +5124,67 @@
         ],
         "title": "\"Justice, bread, freedom\" union rally at Kartal Square, Istanbul",
         "warn": "Only partisan press sources so far."
+      },
+      {
+        "arrests": null,
+        "cause": "2027 budget, taxes, low wages and pensions",
+        "date": "2026-12-12",
+        "deaths": null,
+        "extra": "Thousands per press reports; no police or organisers' count. No detentions reported.",
+        "form": "street",
+        "minor": true,
+        "off": null,
+        "org": "DİSK, KESK, TMMOB and TTB",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "local",
+        "src": [
+          [
+            "Diken, 12 Dec 2026",
+            "https://www.diken.com.tr/tandogan-mitingi-buyuk-soyguna-artik-yeter/"
+          ],
+          [
+            "Oman Observer, 12 Dec 2026",
+            "https://www.omanobserver.om/article/1201041/world/europe/thousands-rally-in-turkish-capital"
+          ]
+        ],
+        "title": "Union rally against the 2027 budget at Tandoğan Square, Ankara",
+        "warn": "No wire or public-broadcaster report found; turnout from press descriptions only"
       }
     ],
     "lastProtest": {
-      "date": "2026-11-29",
+      "date": "2026-12-12",
       "src": [
         [
-          "Evrensel, 29 Nov 2026",
-          "https://www.evrensel.net/haber/6011670/konfederasyon-sinirlarini-asan-bulusma-kartal-da-birlesik-mucadelenin-isaret-fisegi"
+          "Diken, 12 Dec 2026",
+          "https://www.diken.com.tr/tandogan-mitingi-buyuk-soyguna-artik-yeter/"
         ]
       ],
-      "title": "Union rally against poverty and corruption at Kartal Square, Istanbul",
-      "warn": "Partisan press sources only"
+      "title": "Union rally against the 2027 budget at Tandoğan Square, Ankara",
+      "warn": "Press sources only; no wire or broadcaster report"
     },
-    "next": "DİSK, KESK, TMMOB and TTB call a rally at Tandoğan Square in Ankara on Saturday 12 December against the 2027 budget and for decent wages.",
-    "nextDate": "2026-12-12",
-    "nextFor": {
-      "by": "Confederations DİSK and KESK with the engineers' chamber union TMMOB and the Turkish Medical Association (TTB)",
-      "demands": [
-        "A 2027 budget built around people's needs",
-        "Wages that allow a dignified life",
-        "Move interest spending to workers, retirees and public services",
-        "Free school meals and quality health care and education"
-      ],
-      "src": [
-        [
-          "Karar, 6 Nov 2026",
-          "https://www.karar.com/guncel-haberler/2027-butcesine-karsi-meslek-orgutleri-ve-konfederasyonlar-harekete-2082668"
-        ],
-        [
-          "Evrensel, 29 Nov 2026",
-          "https://www.evrensel.net/haber/6011670/konfederasyon-sinirlarini-asan-bulusma-kartal-da-birlesik-mucadelenin-isaret-fisegi"
-        ]
-      ]
-    },
-    "nextReach": "local",
+    "next": "No new date announced in our sources yet.",
     "reasons": [
       "Poverty",
       "Wages",
-      "Corruption",
-      "Workplace deaths"
+      "Taxes & budget",
+      "Corruption"
     ],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
-    "summary": "Unions rallied in Istanbul on 29 November against poverty and corruption and for fair taxes, wages and an end to workplace deaths; a union rally against the 2027 budget is called in Ankara on 12 December.",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
+    "summary": "Unions rallied in Ankara on 12 December against the 2027 budget and for fair taxes, decent wages and pensions, after an Istanbul rally on 29 November against poverty and corruption.",
     "themes": [
       "cost",
       "wages",
+      "austerity",
       "governance"
     ],
     "tier": "screen",
-    "updatedAt": "2026-12-01T06:48:36+01:00"
+    "updatedAt": "2026-12-16T15:15:03+01:00"
   },
   "UA": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Ukraine",
     "events": [
       {
@@ -5091,7 +5234,7 @@
       "Winter heating and power preparations in Kyiv",
       "Accountability of city leadership"
     ],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "summary": "Hundreds rallied in Kyiv on 17 October demanding Mayor Vitali Klitschko resign over the city's winter preparations. Protest takes place under martial law.",
     "themes": [
       "services",
@@ -5101,7 +5244,7 @@
     "updatedAt": "2026-11-27T06:49:44+01:00"
   },
   "XK": {
-    "checkedAt": "2026-12-11T06:48:54+01:00",
+    "checkedAt": "2026-12-16T15:15:03+01:00",
     "country": "Kosovo",
     "events": [
       {
@@ -5162,7 +5305,7 @@
     "reasons": [
       "Kosovo Specialist Chambers' war-crimes cases"
     ],
-    "screenedAt": "2026-12-11T06:48:54+01:00",
+    "screenedAt": "2026-12-16T15:15:03+01:00",
     "summary": "War veterans' groups marched in Pristina on 7 December against the Specialist Chambers' arrest of a former KLA veterans' leader, with the opposition PDK and AAK backing the march. Earlier, protesters clashed with police in Pristina on 5 October.",
     "themes": [
       "governance"

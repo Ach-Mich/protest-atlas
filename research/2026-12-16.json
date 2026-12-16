@@ -1,0 +1,732 @@
+{
+  "date": "2026-12-16",
+  "sweep": [
+    {
+      "q": "general strike national strike Europe December 2026",
+      "lang": "en"
+    },
+    {
+      "q": "grève générale journée de mobilisation décembre 2026 manifestation",
+      "lang": "fr"
+    },
+    {
+      "q": "huelga general convocada diciembre 2026 manifestación miles",
+      "lang": "es"
+    },
+    {
+      "q": "sciopero generale 15 dicembre 2026 corteo",
+      "lang": "it"
+    },
+    {
+      "q": "Generalstreik Warnstreik Tausende Demonstration Dezember 2026",
+      "lang": "de"
+    },
+    {
+      "q": "greve geral dezembro 2026 sindicatos convocam manifestação nacional",
+      "lang": "pt"
+    },
+    {
+      "q": "thousands march protesters demand resignation Balkans December 2026",
+      "lang": "en"
+    },
+    {
+      "q": "thousands protest rally Nordic Baltic Central Europe Türkiye Ukraine December 2026",
+      "lang": "en"
+    },
+    {
+      "q": "Lisbon Rome mass protests housing living costs 12 December 2026",
+      "lang": "en"
+    }
+  ],
+  "calendars": [
+    {
+      "country": "IT",
+      "url": "https://scioperi.mit.gov.it/mit2/public/scioperi",
+      "ok": false,
+      "note": "HTTP 503"
+    },
+    {
+      "country": "IT",
+      "url": "https://www.cgsse.it/calendario-scioperi",
+      "ok": false,
+      "note": "HTTP 503"
+    },
+    {
+      "country": "IT",
+      "url": "https://www.businessonline.it/news/scioperi-dal-14-al-20-dicembre-italo-aerei-scuola-e-sanita-il-calendario-giorno-per-giorno-e-le-fasce-garantite_n89710.html",
+      "ok": true,
+      "note": "press calendar citing MIT: taxi 15 Dec revoked; USB national road-haulage strike 18 Dec"
+    }
+  ],
+  "quick": {
+    "AL": {
+      "q": "Shqipëri protestë Tiranë dhjetor 2026 opozita studentët",
+      "lang": "sq",
+      "found": "Nothing new after 8 Dec; Rama rejects resignation."
+    },
+    "AT": {
+      "q": "Österreich Warnstreik Handel Demonstration Kundgebung 15. Dezember 2026",
+      "lang": "de",
+      "found": "Retail talks set for 15 Dec; no report of the 12 Dec Deutschlandsberg action."
+    },
+    "BA": {
+      "q": "protest Sarajevo Banja Luka prosvjed štrajk decembar 2026",
+      "lang": "bs",
+      "found": "Nothing dated in the period."
+    },
+    "BE": {
+      "q": "grève manifestation Belgique décembre 2026 syndicats action nationale",
+      "lang": "fr",
+      "found": "Only the skeyes strike notice (9 Dec–9 Jan); no national date."
+    },
+    "BG": {
+      "q": "протест София декември 2026 стачка",
+      "lang": "bg",
+      "found": "Only Dec 2025 items; nothing in the period."
+    },
+    "CH": {
+      "q": "Schweiz Demonstration Kundgebung Streik Dezember 2026 Bern Zürich",
+      "lang": "de",
+      "found": "Nothing after the 20 Nov youth strike."
+    },
+    "CY": {
+      "q": "Κύπρος διαμαρτυρία απεργία Λευκωσία Δεκέμβριος 2026",
+      "lang": "el",
+      "found": "Nothing after 5 Nov."
+    },
+    "CZ": {
+      "q": "demonstrace protest stávka Praha prosinec 2026 vláda Babiš",
+      "lang": "cs",
+      "found": "Nothing in the period."
+    },
+    "DE": {
+      "q": "Demonstration Tausende AfD Ministerpräsident Proteste bundesweit 12. Dezember 2026 Polizei Teilnehmer",
+      "lang": "de",
+      "found": "12 Dec anti-AfD protests in 40+ cities (130,000 per Campact; 20,000+ Hamburg per police)."
+    },
+    "DK": {
+      "q": "demonstration strejke København december 2026",
+      "lang": "da",
+      "found": "Nothing in the period."
+    },
+    "EE": {
+      "q": "meeleavaldus streik Tallinn detsember 2026",
+      "lang": "et",
+      "found": "Nothing in the period."
+    },
+    "ES": {
+      "q": "manifestación huelga España 13 diciembre 2026 miles convocatoria",
+      "lang": "es",
+      "found": "Nothing new; GDELT spike was Puigdemont's return."
+    },
+    "FI": {
+      "q": "mielenosoitus lakko Helsinki joulukuu 2026",
+      "lang": "fi",
+      "found": "Nothing after 6 Dec."
+    },
+    "FR": {
+      "q": "intersyndicale grève manifestation France après réunion Matignon 11 décembre 2026 nouvelle date",
+      "lang": "fr",
+      "found": "No report of the 11 Dec Matignon meeting outcome; no new national date."
+    },
+    "GB": {
+      "q": "Unite the Kingdom Christmas rally London 12 December 2026 police arrests",
+      "lang": "en",
+      "found": "12 Dec far-right Christmas rally in London (headline only, page not reachable)."
+    },
+    "GR": {
+      "q": "συλλαλητήριο Σύνταγμα 15 Δεκεμβρίου 2026 προϋπολογισμός ψήφιση",
+      "lang": "el",
+      "found": "15 Dec budget-vote rallies and Attica ADEDY stoppage."
+    },
+    "HR": {
+      "q": "prosvjed \"Vrijeme za promjene\" 12. prosinca 2026 Zagreb Split Rijeka okupilo",
+      "lang": "hr",
+      "found": "12 Dec small protests in Zagreb, Osijek, Split, Zadar."
+    },
+    "HU": {
+      "q": "tüntetés sztrájk Budapest december 2026",
+      "lang": "hu",
+      "found": "Nothing dated in the period."
+    },
+    "IE": {
+      "q": "IFA farmers protest Dublin CAP cuts 16 December 2026 tractors",
+      "lang": "en",
+      "found": "IFA rallies of 14–16 Dec postponed (Irish Examiner, 11 Dec)."
+    },
+    "IS": {
+      "q": "mótmæli verkfall Reykjavík desember 2026",
+      "lang": "is",
+      "found": "ATC strike notice for 18 Dec found, but it matches December 2023; not confirmed for 2026."
+    },
+    "IT": {
+      "q": "corteo Roma 12 dicembre 2026 scontri manifestazione partecipanti questura",
+      "lang": "it",
+      "found": "12 Dec USB march in Rome with clashes; taxi strike 15 Dec revoked; USB road-haulage strike 18 Dec."
+    },
+    "LT": {
+      "q": "mokytojų streikas protestas Vilnius gruodis 2026",
+      "lang": "lt",
+      "found": "Teachers' strike ended earlier; nothing new."
+    },
+    "LV": {
+      "q": "protests streiks Rīga decembris 2026",
+      "lang": "lv",
+      "found": "Nothing in the period."
+    },
+    "MD": {
+      "q": "protest Chișinău decembrie 2026 grevă",
+      "lang": "ro",
+      "found": "Farmers threaten protests after a 31 Dec deadline; no date."
+    },
+    "ME": {
+      "q": "protest Podgorica decembar 2026 štrajk",
+      "lang": "sr",
+      "found": "Nothing in the period."
+    },
+    "MK": {
+      "q": "протест Скопје штрајк декември 2026",
+      "lang": "mk",
+      "found": "Nothing in the period."
+    },
+    "NL": {
+      "q": "demonstratie staking Nederland december 2026 actiedag duizenden",
+      "lang": "nl",
+      "found": "Cleaners' action day in Utrecht 17 Dec; transport strikes stay suspended."
+    },
+    "NO": {
+      "q": "demonstrasjon streik Oslo desember 2026",
+      "lang": "no",
+      "found": "Private kindergarten strike (5 municipalities) from 8 Dec, escalation 14 Dec; local."
+    },
+    "PL": {
+      "q": "protest manifestacja strajk Warszawa grudzień 2026 tysiące",
+      "lang": "pl",
+      "found": "Nothing new in the period."
+    },
+    "PT": {
+      "q": "manifestação Lisboa 12 dezembro 2026 habitação custo de vida milhares",
+      "lang": "pt",
+      "found": "12 Dec housing day of action in 18 cities."
+    },
+    "RO": {
+      "q": "protest București grevă decembrie 2026 sindicate",
+      "lang": "ro",
+      "found": "Nothing dated in the period."
+    },
+    "RS": {
+      "q": "protest Beograd studenti decembar 2026 skup",
+      "lang": "sr",
+      "found": "Only 2025 items."
+    },
+    "SE": {
+      "q": "demonstration strejk Stockholm december 2026",
+      "lang": "sv",
+      "found": "Small pro-Palestine rally 12 Dec (low-quality listing only); single-company strike."
+    },
+    "SI": {
+      "q": "protest stavka Ljubljana december 2026",
+      "lang": "sl",
+      "found": "Nothing in the period."
+    },
+    "SK": {
+      "q": "protest zhromaždenie Bratislava december 2026 opozícia",
+      "lang": "sk",
+      "found": "Nothing after 17 Nov."
+    },
+    "TR": {
+      "q": "Tandoğan mitingi 12 Aralık 2026 DİSK KESK bütçe binlerce",
+      "lang": "tr",
+      "found": "12 Dec union rally in Ankara, thousands."
+    },
+    "UA": {
+      "q": "протест мітинг Київ грудень 2026",
+      "lang": "uk",
+      "found": "Nothing in the period."
+    },
+    "XK": {
+      "q": "protestë Prishtinë dhjetor 2026",
+      "lang": "sq",
+      "found": "Only the 7 Dec march already on file."
+    }
+  },
+  "candidates": [
+    {
+      "country": "DE",
+      "date": "2026-12-12",
+      "title": "Anti-AfD protests in 40+ cities",
+      "kind": "held",
+      "reach": "national",
+      "rule": "3+ cities, common call",
+      "searches": [
+        {
+          "q": "Demonstration Tausende AfD Ministerpräsident Proteste bundesweit 12. Dezember 2026",
+          "lang": "de"
+        },
+        {
+          "q": "ZDF heute Proteste gegen AfD bundesweit Zehntausende Hamburg Polizei 12. Dezember 2026",
+          "lang": "de"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-proteste-afd-landesregierung-100.html",
+          "ok": true
+        },
+        {
+          "url": "https://www.evangelisch.de/inhalte/261942/12-12-2026/zehntausende-bei-bundesweiten-protesten-gegen-die-afd",
+          "ok": true
+        },
+        {
+          "url": "https://www.deutschland.de/de/news/zehntausende-protestieren-gegen-afd",
+          "ok": true
+        },
+        {
+          "url": "https://www.verdi.de/bb/lasst-uns-flagge-zeigen-nie-wieder-jetzt",
+          "ok": true,
+          "note": "ver.di call for the Berlin demo"
+        },
+        {
+          "url": "https://www.tagesschau.de/inland/",
+          "ok": false
+        },
+        {
+          "url": "https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830",
+          "ok": false
+        }
+      ],
+      "outcome": "added event",
+      "answers": {
+        "what": "ok",
+        "size": "ok",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "gap",
+        "response": "gap"
+      },
+      "gaps": [
+        "no national police total",
+        "no new national date",
+        "no government response reported"
+      ]
+    },
+    {
+      "country": "PT",
+      "date": "2026-12-12",
+      "title": "Housing day of action in 18 cities",
+      "kind": "held",
+      "reach": "national",
+      "rule": "3+ cities, common call",
+      "searches": [
+        {
+          "q": "manifestação Lisboa 12 dezembro 2026 habitação custo de vida milhares",
+          "lang": "pt"
+        },
+        {
+          "q": "Casa para Viver manifestação 12 dezembro 18 cidades Lisboa Porto Coimbra milhares Lusa",
+          "lang": "pt"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.dn.pt/sociedade/sem-respostas-na-habitao-manifestantes-prometem-voltar-s-ruas-em-2027",
+          "ok": true
+        },
+        {
+          "url": "https://euronews.com/2026/12/12/lisbon-and-rome-see-mass-protests-over-housing-crisis-and-soaring-living-costs",
+          "ok": true
+        }
+      ],
+      "outcome": "added event",
+      "answers": {
+        "what": "ok",
+        "size": "gap",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "ok",
+        "response": "ok"
+      },
+      "gaps": [
+        "no police or organisers' count"
+      ]
+    },
+    {
+      "country": "HR",
+      "date": "2026-12-12",
+      "title": "Vrijeme za promjene anti-corruption protests in four cities",
+      "kind": "held",
+      "reach": "national",
+      "rule": "3+ cities, common call",
+      "searches": [
+        {
+          "q": "prosvjed \"Vrijeme za promjene\" 12. prosinca 2026 Zagreb Split Rijeka okupilo",
+          "lang": "hr"
+        },
+        {
+          "q": "prosvjed Vrijeme za promjene subota 12. prosinca Zagreb Trg bana Jelačića okupilo se",
+          "lang": "hr"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.novilist.hr/?p=1815451",
+          "ok": true
+        }
+      ],
+      "outcome": "added event",
+      "answers": {
+        "what": "ok",
+        "size": "ok",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "gap",
+        "response": "gap"
+      },
+      "gaps": [
+        "no next date",
+        "no government response reported",
+        "wire sites refuse the search tool",
+        "profile lists no official, wire or press domains; reuters.com, apnews.com and afp.com refuse the search tool; figures rest on Hina via Novi list"
+      ]
+    },
+    {
+      "country": "GR",
+      "date": "2026-12-15",
+      "title": "Budget-vote rallies and Attica public-sector stoppage",
+      "kind": "held",
+      "reach": "national",
+      "rule": "3+ cities, common call",
+      "searches": [
+        {
+          "q": "συλλαλητήριο Σύνταγμα 15 Δεκεμβρίου 2026 προϋπολογισμός ψήφιση",
+          "lang": "el"
+        },
+        {
+          "q": "συλλαλητήριο προϋπολογισμός 2027 Σύνταγμα στάση εργασίας ΑΔΕΔΥ",
+          "lang": "el"
+        },
+        {
+          "q": "Greece parliament approves 2027 budget protest Syntagma unions December 15 2026",
+          "lang": "en"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.ertnews.gr/eidiseis/ellada/sygkentroseis-ekso-apo-ti-vouli-tin-ora-tis-psifisis-tou-proypologismou-apergiakes-kinitopoiiseis-kai-antidraseis-gia-tis-kratikes-dapanes/",
+          "ok": true
+        },
+        {
+          "url": "https://www.tovima.com/politics/public-sector-taxi-unions-call-strike-on-tues-over-2027-tabled-budget/",
+          "ok": true
+        },
+        {
+          "url": "https://www.powergame.gr/ellada/1463491/apergia-15-dekemvriou-ta-aitimata-ton-ergazomenon/",
+          "ok": true
+        }
+      ],
+      "outcome": "added event",
+      "answers": {
+        "what": "ok",
+        "size": "gap",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "gap",
+        "response": "gap"
+      },
+      "gaps": [
+        "only 'hundreds' reported",
+        "cities other than Athens not named in post-event report",
+        "no next date"
+      ]
+    },
+    {
+      "country": "IT",
+      "date": "2026-12-12",
+      "title": "USB national march in Rome",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "corteo Roma 12 dicembre 2026 scontri manifestazione partecipanti questura",
+          "lang": "it"
+        },
+        {
+          "q": "corteo nazionale Usb Roma 12 dicembre decine di migliaia carovita riarmo",
+          "lang": "it"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.avvenire.it/roma-scontri-al-corteo-contro-il-carovita-un-arresto-un-minorenne-denunciato-e-otto-agenti-feriti_117126",
+          "ok": true
+        },
+        {
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/12/rome-police-use-water-cannon-to-disperse-protesters-near-the-colosseum",
+          "ok": true
+        }
+      ],
+      "outcome": "added event (local: one city, organisers' count only, no official count or tier A/B 'tens of thousands')"
+    },
+    {
+      "country": "IT",
+      "date": "2026-12-15",
+      "title": "National taxi strike",
+      "kind": "announced",
+      "reach": "national",
+      "rule": "strike nationwide",
+      "searches": [
+        {
+          "q": "sciopero taxi 15 dicembre 2026 adesione nazionale",
+          "lang": "it"
+        },
+        {
+          "q": "Italy taxi drivers nationwide strike December 15 2026 Rome protest",
+          "lang": "en"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.businessonline.it/news/scioperi-dal-14-al-20-dicembre-italo-aerei-scuola-e-sanita-il-calendario-giorno-per-giorno-e-le-fasce-garantite_n89710.html",
+          "ok": true
+        },
+        {
+          "url": "https://www.greenme.it/?p=1505426",
+          "ok": true
+        },
+        {
+          "url": "https://en.ilsole24ore.com/art/strikes-here-is-the-december-calendar-a-wave-of-industrial-action-on-the-4th-and-18th-AJcqZUZC",
+          "ok": true
+        }
+      ],
+      "outcome": "dropped: strike revoked",
+      "answers": {
+        "what": "n/a",
+        "size": "n/a",
+        "who": "n/a",
+        "demands": "n/a",
+        "why": "n/a",
+        "next": "n/a",
+        "response": "n/a"
+      }
+    },
+    {
+      "country": "IT",
+      "date": "2026-12-18",
+      "title": "USB national road-haulage strike",
+      "kind": "announced",
+      "reach": "national",
+      "rule": "strike nationwide",
+      "searches": [
+        {
+          "q": "scioperi nazionali dicembre 2026 gennaio 2027 calendario 18 dicembre autotrasporto Usb",
+          "lang": "it"
+        },
+        {
+          "q": "sciopero generale 15 dicembre 2026 corteo",
+          "lang": "it"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.businessonline.it/news/scioperi-dal-14-al-20-dicembre-italo-aerei-scuola-e-sanita-il-calendario-giorno-per-giorno-e-le-fasce-garantite_n89710.html",
+          "ok": true
+        },
+        {
+          "url": "https://scioperi.mit.gov.it/mit2/public/scioperi",
+          "ok": false
+        },
+        {
+          "url": "https://en.ilsole24ore.com/art/strikes-here-is-the-december-calendar-a-wave-of-industrial-action-on-the-4th-and-18th-AJcqZUZC",
+          "ok": true
+        }
+      ],
+      "outcome": "set nextDate",
+      "answers": {
+        "what": "ok",
+        "size": "n/a",
+        "who": "ok",
+        "demands": "gap",
+        "why": "gap",
+        "next": "ok",
+        "response": "n/a"
+      },
+      "gaps": [
+        "demands of the road-haulage strike not stated in our sources"
+      ]
+    },
+    {
+      "country": "TR",
+      "date": "2026-12-12",
+      "title": "Union rally at Tandoğan, Ankara",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "Tandoğan mitingi 12 Aralık 2026 DİSK KESK bütçe binlerce",
+          "lang": "tr"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.diken.com.tr/tandogan-mitingi-buyuk-soyguna-artik-yeter/",
+          "ok": true
+        }
+      ],
+      "outcome": "added event (local: capital, 'thousands', no official count)"
+    },
+    {
+      "country": "AT",
+      "date": "2026-12-12",
+      "title": "Retail warning-strike focus day in Deutschlandsberg",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "Österreich Warnstreik Handel Demonstration Kundgebung 15. Dezember 2026",
+          "lang": "de"
+        },
+        {
+          "q": "Handels-KV Einigung 15. Dezember 2026 GPA Abschluss",
+          "lang": "de"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.news.at/wirtschaft/handels-kv-am-15-dezember-geht-das-feilschen-weiter",
+          "ok": true
+        }
+      ],
+      "outcome": "dropped: no report that the Deutschlandsberg action took place; nextDate removed"
+    },
+    {
+      "country": "IE",
+      "date": "2026-12-14",
+      "title": "IFA CAP rallies in Galway, Cork and Dublin",
+      "kind": "announced",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "IFA CAP protest Galway Cork December 2026 farmers rally turnout",
+          "lang": "en"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.irishexaminer.com/farming/arid-41949235.html",
+          "ok": true
+        }
+      ],
+      "outcome": "dropped: rallies postponed to 2027; nextDate removed"
+    },
+    {
+      "country": "NL",
+      "date": "2026-12-17",
+      "title": "Cleaners' strike action day in Utrecht",
+      "kind": "announced",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "demonstratie staking Nederland december 2026 actiedag duizenden",
+          "lang": "nl"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.fnv.nl/nieuwsbericht/sectornieuws/schoonmaak/2026/12/staking-schoonmakers-volop-in-het-nieuws",
+          "ok": true
+        }
+      ],
+      "outcome": "set nextDate"
+    },
+    {
+      "country": "NL",
+      "date": "2026-12-14",
+      "title": "Regional transport strike days",
+      "kind": "announced",
+      "reach": "national",
+      "rule": "strike nationwide",
+      "searches": [
+        {
+          "q": "staking streekvervoer 14 15 december 2026 FNV bussen landelijk NOS",
+          "lang": "nl"
+        },
+        {
+          "q": "demonstratie staking Nederland december 2026 actiedag duizenden",
+          "lang": "nl"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.fnv.nl/nieuwsbericht/sectornieuws/vervoer/2026/11/onderhandelingsresultaat-streekvervoer-stakingen-v",
+          "ok": true
+        },
+        {
+          "url": "https://nos.nl/l/2466683",
+          "ok": true,
+          "note": "article is from March 2023, not relevant; outcome rests on FNV"
+        }
+      ],
+      "outcome": "dropped: strike days suspended after the 1 December agreement",
+      "answers": {
+        "what": "n/a",
+        "size": "n/a",
+        "who": "n/a",
+        "demands": "n/a",
+        "why": "n/a",
+        "next": "n/a",
+        "response": "n/a"
+      }
+    },
+    {
+      "country": "IS",
+      "date": "2026-12-18",
+      "title": "Air traffic controllers' stoppage at Keflavík",
+      "kind": "announced",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "flugumferðarstjórar verkfall 18. desember 2026",
+          "lang": "is"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://isavia.is/en/corporate/news-and-media/news/impact-of-air-traffic-controller-strikes",
+          "ok": false
+        }
+      ],
+      "outcome": "dropped: notice appears to date from December 2023; no 2026 confirmation"
+    },
+    {
+      "country": "GB",
+      "date": "2026-12-12",
+      "title": "Unite the Kingdom Christmas rally, London",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "Unite the Kingdom Christmas rally London 12 December 2026 police arrests",
+          "lang": "en"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.cravenherald.co.uk/news/national/26813508.tommy-robinson-no-show-unite-kingdom-christmas-rally/",
+          "ok": false
+        }
+      ],
+      "outcome": "dropped: no readable report of turnout or police figures"
+    }
+  ]
+}

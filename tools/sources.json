@@ -663,7 +663,8 @@
     "notes": [
       "ekathimerini.com cannot be fetched from the sandbox (10 Nov 2026); search results for Greek strikes often return older years (2020, 2024): check the year.",
       "adedy.gr home page can be opened (10 Nov 2026) but older strike calls drop off it quickly; protothema.gr reported the 25 Nov 2026 ADEDY call.",
-      "newsbeast.gr answers HTTP 403 to automated readers (27 Nov 2026); athens24.gr and ieidiseis.gr post-strike reports can be read, and adedy.gr posts rally coverage on the day."
+      "newsbeast.gr answers HTTP 403 to automated readers (27 Nov 2026); athens24.gr and ieidiseis.gr post-strike reports can be read, and adedy.gr posts rally coverage on the day.",
+      "ADEDY 'panattiki' stoppages cover Attica only, not the whole country; check ertnews.gr after the day (16 Dec 2026)."
     ]
   },
   "HR": {
@@ -677,7 +678,8 @@
     "press": [],
     "crowdCount": "unknown",
     "notes": [
-      "Profile has no official, wire or press domains, so coverage.py cannot credit Croatian pages (Index.hr, N1 Hrvatska); add domains in a profile review (noted 24 Nov 2026)."
+      "Profile has no official, wire or press domains, so coverage.py cannot credit Croatian pages (Index.hr, N1 Hrvatska); add domains in a profile review (noted 24 Nov 2026).",
+      "Profile lists no official, wire or press domains, so national candidates cannot pass the coverage check; on 16 Dec 2026 Hina reports via novilist.hr were used (reuters.com, apnews.com and afp.com refuse the search tool)."
     ]
   },
   "HU": {
@@ -759,7 +761,8 @@
     "notes": [
       "scioperi.mit.gov.it and commissionegaranziasciopero.it both returned HTTP 503 to automated readers (10 Nov 2026); fall back to press calendars quoting them (e.g. quifinanza.it) and keep retrying.",
       "scioperi.mit.gov.it and commissionegaranziasciopero.it returned HTTP 503 on 24 Nov 2026; transport-news sites citing the MIT register were used instead.",
-      "scioperi.mit.gov.it and commissionegaranziasciopero.it returned HTTP 503 again on 8 Dec 2026; Il Sole 24 Ore's English monthly strike calendar (en.ilsole24ore.com) lists national strikes with the calling organisations. corriere.it and repubblica.it are refused by the search tool."
+      "scioperi.mit.gov.it and commissionegaranziasciopero.it returned HTTP 503 again on 8 Dec 2026; Il Sole 24 Ore's English monthly strike calendar (en.ilsole24ore.com) lists national strikes with the calling organisations. corriere.it and repubblica.it are refused by the search tool.",
+      "scioperi.mit.gov.it and cgsse.it returned HTTP 503 again on 16 Dec 2026; businessonline.it weekly calendar and Il Sole 24 Ore English calendar used."
     ],
     "calendars": [
       "scioperi.mit.gov.it (Ministry of Infrastructure and Transport strike register)",
