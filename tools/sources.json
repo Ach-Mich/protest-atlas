@@ -621,19 +621,23 @@
       "reuters.com",
       "theguardian.com"
     ],
-    "organisers": [],
+    "organisers": [
+      "pcs.org.uk"
+    ],
     "languages": [
       "en"
     ],
     "press": [
       "theguardian.com",
       "bbc.co.uk",
-      "thetimes.co.uk"
+      "thetimes.co.uk",
+      "civilserviceworld.com"
     ],
     "crowdCount": "sometimes",
     "notes": [
       "BMA releases (bma.org.uk/bma-media-centre) state strike dates and pauses; check them before keeping a doctors' strike date (17 Nov 2026).",
-      "bbc.co.uk, theguardian.com, reuters.com, thetimes.co.uk, news.sky.com, independent.co.uk and standard.co.uk are refused by the search tool and the Guardian refuses WebFetch (8 Dec 2026): use timeshighereducation.com, itv.com or the Met's news.met.police.uk, and flag GB coverage as incomplete if no profile page opens."
+      "bbc.co.uk, theguardian.com, reuters.com, thetimes.co.uk, news.sky.com, independent.co.uk and standard.co.uk are refused by the search tool and the Guardian refuses WebFetch (8 Dec 2026): use timeshighereducation.com, itv.com or the Met's news.met.police.uk, and flag GB coverage as incomplete if no profile page opens.",
+      "18 Dec 2026: the search tool refuses bbc.co.uk, theguardian.com, reuters.com, apnews.com, independent.co.uk and inews.co.uk, and pcs.org.uk returns 403 to WebFetch; Civil Service World (civilserviceworld.com, trade press) and LBC were readable for civil service strikes."
     ]
   },
   "GR": {
@@ -762,7 +766,8 @@
       "scioperi.mit.gov.it and commissionegaranziasciopero.it both returned HTTP 503 to automated readers (10 Nov 2026); fall back to press calendars quoting them (e.g. quifinanza.it) and keep retrying.",
       "scioperi.mit.gov.it and commissionegaranziasciopero.it returned HTTP 503 on 24 Nov 2026; transport-news sites citing the MIT register were used instead.",
       "scioperi.mit.gov.it and commissionegaranziasciopero.it returned HTTP 503 again on 8 Dec 2026; Il Sole 24 Ore's English monthly strike calendar (en.ilsole24ore.com) lists national strikes with the calling organisations. corriere.it and repubblica.it are refused by the search tool.",
-      "scioperi.mit.gov.it and cgsse.it returned HTTP 503 again on 16 Dec 2026; businessonline.it weekly calendar and Il Sole 24 Ore English calendar used."
+      "scioperi.mit.gov.it and cgsse.it returned HTTP 503 again on 16 Dec 2026; businessonline.it weekly calendar and Il Sole 24 Ore English calendar used.",
+      "scioperi.mit.gov.it returned HTTP 503 again on 18 Dec 2026; trans.info/it reported the MIT-registered USB road-haulage strike dates and demands."
     ],
     "calendars": [
       "scioperi.mit.gov.it (Ministry of Infrastructure and Transport strike register)",
@@ -929,7 +934,8 @@
     ],
     "crowdCount": "sometimes",
     "notes": [
-      "Renascença (rr.pt) answers HTTP 403 to automated readers (24 Nov 2026); Lusa copy is available via regional papers such as Diário de Coimbra."
+      "Renascença (rr.pt) answers HTTP 403 to automated readers (24 Nov 2026); Lusa copy is available via regional papers such as Diário de Coimbra.",
+      "18 Dec 2026: cgtp.pt/accao-e-luta lists CGTP unions' strike calls (e.g. CESP retail strikes) and is readable; sitese.pt and theportugalnews.com returned bot checks or empty pages."
     ]
   },
   "RO": {

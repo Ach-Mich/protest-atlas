@@ -1,0 +1,507 @@
+{
+  "date": "2026-12-18",
+  "sweep": [
+    {
+      "q": "general strike national strike Europe December 2026",
+      "lang": "en"
+    },
+    {
+      "q": "grève générale journée de mobilisation manifestation 17 décembre 2026",
+      "lang": "fr"
+    },
+    {
+      "q": "huelga general convocada enero 2027 manifestación miles",
+      "lang": "es"
+    },
+    {
+      "q": "sciopero generale dicembre 2026 manifestazione",
+      "lang": "it"
+    },
+    {
+      "q": "Generalstreik Warnstreik Kundgebung Dezember 2026 tausende",
+      "lang": "de"
+    },
+    {
+      "q": "greve geral manifestação dezembro 2026",
+      "lang": "pt"
+    },
+    {
+      "q": "thousands march protesters demand resignation Balkans December 2026",
+      "lang": "en"
+    },
+    {
+      "q": "national demonstration strike Nordic Baltic Central Europe December 2026 protest",
+      "lang": "en"
+    },
+    {
+      "q": "UK strike protest march December 2026 thousands",
+      "lang": "en"
+    }
+  ],
+  "calendars": [
+    {
+      "country": "IT",
+      "url": "https://scioperi.mit.gov.it/mit2/public/scioperi",
+      "ok": false,
+      "note": "HTTP 503"
+    },
+    {
+      "country": "IT",
+      "url": "https://trans.info/it/sciopero-autisti-7-dicembre-2026-spedizioni-518628",
+      "ok": true,
+      "note": "press report of the MIT-registered USB road-haulage strikes (7 and 18 Dec); no January 2027 national strike found in press calendars"
+    }
+  ],
+  "quick": {
+    "AL": {
+      "q": "protestë Tiranë opozita dhjetor 2026",
+      "lang": "sq",
+      "found": "nothing new since the 8 Dec youth protest"
+    },
+    "AT": {
+      "q": "Demonstration Streik Kundgebung Wien Dezember 2026",
+      "lang": "de",
+      "found": "small union rallies (IT and advertising collective agreements); no national action"
+    },
+    "BA": {
+      "q": "protest štrajk Sarajevo Banja Luka decembar 2026",
+      "lang": "bs",
+      "found": "nothing dated in the window"
+    },
+    "BE": {
+      "q": "manifestation grève Belgique syndicats 16 décembre 2026",
+      "lang": "fr",
+      "found": "nothing new; no national date"
+    },
+    "BG": {
+      "q": "протест София стачка декември 2026",
+      "lang": "bg",
+      "found": "results are December 2025; nothing in the window"
+    },
+    "CH": {
+      "q": "Demonstration Kundgebung Streik Schweiz Bern Dezember 2026",
+      "lang": "de",
+      "found": "nothing in the window"
+    },
+    "CY": {
+      "q": "διαμαρτυρία απεργία Λευκωσία Δεκέμβριος 2026",
+      "lang": "el",
+      "found": "nothing in the window"
+    },
+    "CZ": {
+      "q": "demonstrace protest stávka Praha prosinec 2026",
+      "lang": "cs",
+      "found": "nothing in the window"
+    },
+    "DE": {
+      "q": "Demonstration Protest Magdeburg Dezember 2026 Ministerpräsident AfD",
+      "lang": "de",
+      "found": "coverage of the 8 and 12 Dec anti-AfD protests already on file; nothing new"
+    },
+    "DK": {
+      "q": "demonstration strejke protest København december 2026",
+      "lang": "da",
+      "found": "nothing in the window"
+    },
+    "EE": {
+      "q": "meeleavaldus streik Tallinn detsember 2026",
+      "lang": "et",
+      "found": "nothing in the window"
+    },
+    "ES": {
+      "q": "manifestación huelga España 16 17 diciembre 2026 miles",
+      "lang": "es",
+      "found": "nothing new; no national date"
+    },
+    "FI": {
+      "q": "mielenosoitus lakko joulukuu 2026 Helsinki",
+      "lang": "fi",
+      "found": "nothing after 6 Dec"
+    },
+    "FR": {
+      "q": "grève manifestation France 16 décembre 2026 intersyndicale",
+      "lang": "fr",
+      "found": "no new national date found"
+    },
+    "GB": {
+      "q": "UK strike protest march December 2026 thousands",
+      "lang": "en",
+      "found": "PCS national civil service strike on 17 December"
+    },
+    "GR": {
+      "q": "απεργία συλλαλητήριο Δεκεμβρίου 2026 ΑΔΕΔΥ ΓΣΕΕ",
+      "lang": "el",
+      "found": "15 Dec budget rallies already on file; no new date"
+    },
+    "HR": {
+      "q": "prosvjed štrajk Zagreb prosinac 2026",
+      "lang": "hr",
+      "found": "nothing in the window"
+    },
+    "HU": {
+      "q": "tüntetés sztrájk Budapest 2026 december",
+      "lang": "hu",
+      "found": "nothing in the window"
+    },
+    "IE": {
+      "q": "Ireland protest strike rally Dublin December 2026",
+      "lang": "en",
+      "found": "nothing in the window"
+    },
+    "IS": {
+      "q": "mótmæli verkfall Reykjavík desember 2026",
+      "lang": "is",
+      "found": "nothing in the window"
+    },
+    "IT": {
+      "q": "sciopero 18 dicembre 2026 autotrasporto USB adesione",
+      "lang": "it",
+      "found": "USB road-haulage strike today; no turnout yet"
+    },
+    "LT": {
+      "q": "mokytojų streikas protestas Vilnius gruodžio 2026",
+      "lang": "lt",
+      "found": "nothing new after the teachers' strike ended"
+    },
+    "LV": {
+      "q": "protests streiks Rīga 2026 decembris",
+      "lang": "lv",
+      "found": "nothing in the window"
+    },
+    "MD": {
+      "q": "protest Chișinău grevă decembrie 2026",
+      "lang": "ro",
+      "found": "farmers set the government a 31 December deadline, threatening protests afterwards; no date"
+    },
+    "ME": {
+      "q": "protest Podgorica štrajk decembar 2026",
+      "lang": "sr",
+      "found": "nothing in the window"
+    },
+    "MK": {
+      "q": "протест штрајк Скопје декември 2026",
+      "lang": "mk",
+      "found": "nothing in the window"
+    },
+    "NL": {
+      "q": "schoonmakers staking Utrecht 17 december actiedag FNV",
+      "lang": "nl",
+      "found": "cleaners' action day in Utrecht on 17 Dec, about 200 per ANP"
+    },
+    "NO": {
+      "q": "demonstrasjon streik Oslo desember 2026",
+      "lang": "no",
+      "found": "private kindergarten strike since 8 Dec (sector, local scale); nothing national"
+    },
+    "PL": {
+      "q": "protest demonstracja strajk Warszawa grudzień 2026",
+      "lang": "pl",
+      "found": "nothing in the window"
+    },
+    "PT": {
+      "q": "greve comércio 24 dezembro CESP trabalhadores comércio Natal 2026",
+      "lang": "pt",
+      "found": "CESP calls a nationwide retail strike on 24 December; SITESE notice for 24 and 31 Dec"
+    },
+    "RO": {
+      "q": "protest grevă București decembrie 2026 sindicate",
+      "lang": "ro",
+      "found": "nothing dated in the window"
+    },
+    "RS": {
+      "q": "protest studenti Beograd decembar 2026 blokada",
+      "lang": "sr",
+      "found": "results are December 2025; nothing in the window"
+    },
+    "SE": {
+      "q": "demonstration strejk Stockholm december 2026",
+      "lang": "sv",
+      "found": "small pro-Palestinian rally 12 Dec; nothing national"
+    },
+    "SI": {
+      "q": "protest stavka Ljubljana december 2026",
+      "lang": "sl",
+      "found": "nothing dated in the window"
+    },
+    "SK": {
+      "q": "protest štrajk Bratislava december 2026 zhromaždenie",
+      "lang": "sk",
+      "found": "results are December 2025; nothing in the window"
+    },
+    "TR": {
+      "q": "protesto miting grev Aralık 2026 sendika",
+      "lang": "tr",
+      "found": "12 Dec Ankara rally already on file; nothing new"
+    },
+    "UA": {
+      "q": "протест мітинг Київ грудень 2026",
+      "lang": "uk",
+      "found": "nothing in the window"
+    },
+    "XK": {
+      "q": "protestë Prishtinë dhjetor 2026",
+      "lang": "sq",
+      "found": "nothing new after 7 Dec march"
+    }
+  },
+  "candidates": [
+    {
+      "country": "GB",
+      "date": "2026-12-17",
+      "title": "PCS national civil service strike",
+      "kind": "held",
+      "reach": "national",
+      "rule": "strike nationwide",
+      "searches": [
+        {
+          "q": "PCS civil service strike 17 December 2026",
+          "lang": "en"
+        },
+        {
+          "q": "PCS strike civil servants December 17 walkout pay",
+          "lang": "en"
+        },
+        {
+          "q": "civil servants strike 17 December PCS DWP HMRC",
+          "lang": "en"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.pcs.org.uk/contact-us/press-media-contacts/more-100000-pcs-members-strike-national-campaign",
+          "ok": false
+        },
+        {
+          "url": "https://www.civilserviceworld.com/professions/article/pcs-announces-crossdepartment-strike-next-week",
+          "ok": true
+        },
+        {
+          "url": "https://www.lbc.co.uk/article/civil-servants-stage-christmas-strike-5HjdpbB_2/",
+          "ok": true
+        },
+        {
+          "url": "https://www.wsws.org/en/articles/2026/12/09/hrby-d09.html",
+          "ok": true
+        }
+      ],
+      "outcome": "added event",
+      "answers": {
+        "what": "ok",
+        "size": "gap",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "ok",
+        "response": "ok"
+      },
+      "gaps": [
+        "no count of strikers or turnout reported; only the union's figure of members called out (in extra)",
+        "BBC, Guardian and Reuters refuse our tools; no public-broadcaster report opened"
+      ]
+    },
+    {
+      "country": "PT",
+      "date": "2026-12-24",
+      "title": "Nationwide retail workers' strike on Christmas Eve",
+      "kind": "announced",
+      "reach": "national",
+      "rule": "strike nationwide",
+      "searches": [
+        {
+          "q": "greve comércio 24 dezembro CESP trabalhadores comércio Natal 2026",
+          "lang": "pt"
+        },
+        {
+          "q": "CESP greve 24 dezembro 2026 pré-aviso supermercados APED",
+          "lang": "pt"
+        },
+        {
+          "q": "greve comércio véspera de Natal 2026 CESP",
+          "lang": "pt"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.theportugalnews.com/news/2026-12-16/portugal-retail-workers-announce-christmas-eve-strike/1131932",
+          "ok": false
+        },
+        {
+          "url": "https://executivedigest.sapo.pt/comercio-prepara-greve-para-24-de-dezembro-trabalhadores-contestam-horarios-e-salarios-e-anunciam-acoes-em-todo-o-pais/",
+          "ok": true
+        },
+        {
+          "url": "https://www.cgtp.pt/accao-e-luta",
+          "ok": true
+        },
+        {
+          "url": "https://sitese.pt/2026/12/15/sitese-declara-greve-nas-empresas-de-distribuicao-a-24-e-31-de-dezembro/",
+          "ok": false
+        }
+      ],
+      "outcome": "set nextDate",
+      "answers": {
+        "what": "ok",
+        "size": "n/a",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "ok",
+        "response": "gap"
+      },
+      "gaps": [
+        "no response from APED or the government found yet"
+      ]
+    },
+    {
+      "country": "GR",
+      "date": "2026-12-15",
+      "title": "Budget-vote rallies: outcome follow-up",
+      "kind": "held",
+      "reach": "national",
+      "rule": "3+ cities, common call",
+      "searches": [
+        {
+          "q": "απεργία συλλαλητήριο Δεκεμβρίου 2026 ΑΔΕΔΥ ΓΣΕΕ",
+          "lang": "el"
+        },
+        {
+          "q": "συλλαλητήριο Σύνταγμα προϋπολογισμός 15 Δεκεμβρίου 2026 χιλιάδες αστυνομία",
+          "lang": "el"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.ertnews.gr/eidiseis/ellada/sygkentroseis-ekso-apo-ti-vouli-tin-ora-tis-psifisis-tou-proypologismou-apergiakes-kinitopoiiseis-kai-antidraseis-gia-tis-kratikes-dapanes/",
+          "ok": true
+        }
+      ],
+      "outcome": "updated event: no new figures found; event kept as recorded on 16 December",
+      "answers": {
+        "what": "ok",
+        "size": "gap",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "ok",
+        "response": "n/a"
+      },
+      "gaps": [
+        "no official or organisers' count published after the day"
+      ]
+    },
+    {
+      "country": "IT",
+      "date": "2026-12-18",
+      "title": "USB national road-haulage strike",
+      "kind": "announced",
+      "reach": "national",
+      "rule": "strike nationwide",
+      "searches": [
+        {
+          "q": "sciopero 18 dicembre 2026 autotrasporto USB adesione",
+          "lang": "it"
+        },
+        {
+          "q": "USB autotrasporto sciopero 18 dicembre lavoro notturno straordinari carico scarico",
+          "lang": "it"
+        },
+        {
+          "q": "sciopero autotrasporto merci 18 dicembre USB",
+          "lang": "it"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://trans.info/it/sciopero-autisti-7-dicembre-2026-spedizioni-518628",
+          "ok": true
+        },
+        {
+          "url": "https://scioperi.mit.gov.it/mit2/public/scioperi",
+          "ok": false
+        },
+        {
+          "url": "https://www.ilsole24ore.com/art/scioperi-domani-proteste-scuola-e-nell-autotrasporto-AJWnsUpC",
+          "ok": true
+        }
+      ],
+      "outcome": "set nextDate: strike is today, outcome to be recorded next run; nextFor demands filled",
+      "answers": {
+        "what": "ok",
+        "size": "gap",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "gap",
+        "response": "gap"
+      },
+      "gaps": [
+        "strike under way today, no turnout yet",
+        "no January date announced",
+        "no government response reported"
+      ]
+    },
+    {
+      "country": "NL",
+      "date": "2026-12-17",
+      "title": "Striking cleaners' action day in Utrecht",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "schoonmakers Utrecht 17 december staking duizenden manifestatie",
+          "lang": "nl"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://nieuws.nl/economie/schoonmakers-staken-door-voor-betere-cao-is-boodschap-in-utrecht",
+          "ok": true
+        }
+      ],
+      "outcome": "added event (local: one city, about 200 per ANP); nextDate removed"
+    },
+    {
+      "country": "DE",
+      "date": "2026-12-16",
+      "title": "GDELT lead: Magdeburg/Berlin protest coverage",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "Magdeburg Demonstration 16. Dezember 2026",
+          "lang": "de"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.volksstimme.de/panorama/protest-gegen-afd-600-menschen-bei-pruf-demo-in-magdeburg-4372954",
+          "ok": false
+        }
+      ],
+      "outcome": "dropped: no protest on 16 December found; coverage spike is about the new AfD state government and the 8/12 December protests already on file"
+    },
+    {
+      "country": "AT",
+      "date": "2026-12-14",
+      "title": "GDELT lead: Austria rally coverage",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "Demonstration Streik Kundgebung Wien Dezember 2026",
+          "lang": "de"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://wgxa.tv/news/nation-world/melania-trump-announces-iaea-partnership-teach-students-peaceful-nuclear-science-technology-education-miami-g20-summit-florida-news",
+          "ok": true
+        }
+      ],
+      "outcome": "dropped: linked article is a US story miscoded as Austria; no Austrian protest found"
+    }
+  ]
+}
