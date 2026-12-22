@@ -421,7 +421,9 @@
     ],
     "press": [],
     "crowdCount": "unknown",
-    "notes": []
+    "notes": [
+      "22 Dec 2026: cyprus-mail.com, en.politis.com.cy, sigmalive.com and paideia-news.com can be read and cover strikes; the profile has no wire/press domains and the default wires refuse automated readers."
+    ]
   },
   "CZ": {
     "official": [
@@ -606,7 +608,8 @@
     "crowdCount": "official",
     "notes": [
       "interieur.gouv.fr answers HTTP 403 to automated readers (checked 10 Nov 2026): use the ministry figures as quoted by AFP, franceinfo or Le Monde, citing that article, and keep trying the listing pages.",
-      "ouest-france.fr article pages answered HTTP 403 (1 Dec 2026); france24.com (AFP copy) can be opened and quotes Interior Ministry national counts."
+      "ouest-france.fr article pages answered HTTP 403 (1 Dec 2026); france24.com (AFP copy) can be opened and quotes Interior Ministry national counts.",
+      "22 Dec 2026: interieur.gouv.fr listings still return HTTP 403; ici.fr (Radio France) and france24.com carry ministry counts and arrests. Weekly Saturday cost-of-living 'actes' continued after 14 Nov: check every Saturday."
     ]
   },
   "GB": {
@@ -767,7 +770,8 @@
       "scioperi.mit.gov.it and commissionegaranziasciopero.it returned HTTP 503 on 24 Nov 2026; transport-news sites citing the MIT register were used instead.",
       "scioperi.mit.gov.it and commissionegaranziasciopero.it returned HTTP 503 again on 8 Dec 2026; Il Sole 24 Ore's English monthly strike calendar (en.ilsole24ore.com) lists national strikes with the calling organisations. corriere.it and repubblica.it are refused by the search tool.",
       "scioperi.mit.gov.it and cgsse.it returned HTTP 503 again on 16 Dec 2026; businessonline.it weekly calendar and Il Sole 24 Ore English calendar used.",
-      "scioperi.mit.gov.it returned HTTP 503 again on 18 Dec 2026; trans.info/it reported the MIT-registered USB road-haulage strike dates and demands."
+      "scioperi.mit.gov.it returned HTTP 503 again on 18 Dec 2026; trans.info/it reported the MIT-registered USB road-haulage strike dates and demands.",
+      "22 Dec 2026: scioperi.mit.gov.it returned HTTP 404 and commissionegaranziasciopero.it HTTP 503; treniamo.it republishes the MIT rail strike register by date and sicurauto.it has a monthly national/local calendar."
     ],
     "calendars": [
       "scioperi.mit.gov.it (Ministry of Infrastructure and Transport strike register)",
@@ -842,7 +846,9 @@
     ],
     "press": [],
     "crowdCount": "unknown",
-    "notes": []
+    "notes": [
+      "22 Dec 2026: strikes in Albanian-speaking towns surface in Albanian (monitor.mk), not Macedonian, searches."
+    ]
   },
   "NL": {
     "official": [

@@ -1,0 +1,839 @@
+{
+  "date": "2026-12-22",
+  "sweep": [
+    {
+      "q": "France 19 décembre 2026 manifestation vie chère interdite bilan ministère de l'Intérieur interpellations",
+      "lang": "fr"
+    },
+    {
+      "q": "general strike national strike called Europe January 2027",
+      "lang": "en"
+    },
+    {
+      "q": "sciopero generale nazionale gennaio 2027 proclamato sindacati",
+      "lang": "it"
+    },
+    {
+      "q": "huelga general convocada enero 2027 manifestación 20 diciembre 2026 miles",
+      "lang": "es"
+    },
+    {
+      "q": "Demonstration tausende 19. Dezember 2026 20. Dezember 2026 Warnstreik bundesweit Januar 2027",
+      "lang": "de"
+    },
+    {
+      "q": "greve geral greve nacional janeiro 2027 manifestação dezembro 2026",
+      "lang": "pt"
+    },
+    {
+      "q": "thousands march protesters demand resignation Balkans Türkiye Ukraine 20 December 2026",
+      "lang": "en"
+    },
+    {
+      "q": "national demonstration strike Nordic Baltic Poland Czech Hungary 18-21 December 2026 protest",
+      "lang": "en"
+    }
+  ],
+  "calendars": [
+    {
+      "country": "IT",
+      "url": "https://scioperi.mit.gov.it/mit2/public/scioperi",
+      "ok": false,
+      "note": "HTTP 404"
+    },
+    {
+      "country": "IT",
+      "url": "https://www.commissionegaranziasciopero.it/calendario-scioperi/",
+      "ok": false,
+      "note": "HTTP 503"
+    },
+    {
+      "country": "IT",
+      "url": "https://www.sicurauto.it/news/traffico-e-viabilita/sciopero-trasporti-gennaio-2027-gli-stop-di-bus-treni-e-aerei/",
+      "ok": true,
+      "note": "press calendar: national strikes on 10, 15 and 19-20 January 2027"
+    },
+    {
+      "country": "IT",
+      "url": "https://treniamo.it/it/sciopero-treni/2027-01-10",
+      "ok": true,
+      "note": "republishes the MIT register; confirms national scope on 10 January"
+    }
+  ],
+  "quick": {
+    "AL": {
+      "q": "protestë kombëtare Tiranë 19 dhjetor 2026 arrestuar plagosur polici",
+      "lang": "sq",
+      "found": "19 Dec national protest in Tirana: added (local, no turnout figure)"
+    },
+    "AT": {
+      "q": "Streik Demonstration Österreich Handel KV Dezember 2026 GPA Warnstreik Wien",
+      "lang": "de",
+      "found": "retail pay deal on 15 Dec; no new action"
+    },
+    "BA": {
+      "q": "protest štrajk Bosna i Hercegovina decembar 2026 Sarajevo",
+      "lang": "bs",
+      "found": "nothing in the window"
+    },
+    "BE": {
+      "q": "Belgique grève manifestation nationale janvier 2027 syndicats FGTB CSC préavis",
+      "lang": "fr",
+      "found": "no national date; skeyes notice unchanged"
+    },
+    "BG": {
+      "q": "протест стачка София 20 декември 2026",
+      "lang": "bg",
+      "found": "nothing in the window"
+    },
+    "CH": {
+      "q": "Demonstration Streik Schweiz 19. Dezember 2026 Bern Zürich Kundgebung",
+      "lang": "de",
+      "found": "nothing in the window"
+    },
+    "CY": {
+      "q": "απεργία διαμαρτυρία Κύπρος 18 Δεκεμβρίου 2026 Λευκωσία συντεχνίες",
+      "lang": "el",
+      "found": "port strike 18 Dec; teachers' stoppage called for 13 Jan"
+    },
+    "CZ": {
+      "q": "demonstrace protest stávka 20. prosince 2026 Milion chvilek leden 2027",
+      "lang": "cs",
+      "found": "nothing in the window"
+    },
+    "DE": {
+      "q": "Demonstration Protest Streik Deutschland 20. Dezember 2026 Polizei Teilnehmer",
+      "lang": "de",
+      "found": "no report in the window; small anti-AfD events were listed for 17 Dec"
+    },
+    "DK": {
+      "q": "demonstration strejke København Christiansborg 19. december 2026",
+      "lang": "da",
+      "found": "nothing in the window"
+    },
+    "EE": {
+      "q": "streik meeleavaldus protest Eesti detsember 2026 ametiühing",
+      "lang": "et",
+      "found": "nothing in the window"
+    },
+    "ES": {
+      "q": "huelga transporte por carretera 15 enero 2027 indefinida convocatoria plataforma manifestación España diciembre 2026",
+      "lang": "es",
+      "found": "riders' strike 25 Dec and 1 Jan; indefinite road transport strike from 15 Jan"
+    },
+    "FI": {
+      "q": "lakko mielenosoitus tammikuu 2027 ammattiliitto lakkovaroitus joulukuu 2026",
+      "lang": "fi",
+      "found": "nothing in the window"
+    },
+    "FR": {
+      "q": "mobilisation 19 décembre syndicat lycéen appel prochaine date janvier 2027 vie chère manifestation Lecornu réaction",
+      "lang": "fr",
+      "found": "19 Dec cost-of-living protests; no next date"
+    },
+    "GB": {
+      "q": "strike dates January 2027 UK union announces national strike resident doctors PCS teachers rail",
+      "lang": "en",
+      "found": "only London Underground dates (January ones suspended); no national date"
+    },
+    "GR": {
+      "q": "απεργία Ιανουάριος 2027 ΑΔΕΔΥ ΓΣΕΕ αγρότες μπλόκα Δεκέμβριος 2026 συλλαλητήριο",
+      "lang": "el",
+      "found": "ADEDY 48h strike in late January only proposed; farmers plan blockades after the holidays, no date"
+    },
+    "HR": {
+      "q": "prosvjed štrajk 19. prosinca 2026 Zagreb sindikat",
+      "lang": "hr",
+      "found": "nothing in the window"
+    },
+    "HU": {
+      "q": "tüntetés sztrájk Budapest 2026. december 19.",
+      "lang": "hu",
+      "found": "nothing in the window"
+    },
+    "IE": {
+      "q": "Ireland protest strike December 19 2026 Dublin SIPTU IFA January 2027",
+      "lang": "en",
+      "found": "nothing in the window"
+    },
+    "IS": {
+      "q": "mótmæli verkfall Austurvöllur desember 2026",
+      "lang": "is",
+      "found": "Icelandair charter pilots' strike began 11 Dec and ended with a deal within a day; one company, not added"
+    },
+    "IT": {
+      "q": "sciopero autotrasporto 18 dicembre 2026 USB adesione presidi manifestazione manovra CGIL Montecitorio",
+      "lang": "it",
+      "found": "18 Dec road-haulage strike; no participation figure; January rail and air strikes announced"
+    },
+    "LT": {
+      "q": "streikas protestas Vilnius gruodžio 18 2026 mokytojai Seimas ūkininkai",
+      "lang": "lt",
+      "found": "nothing new"
+    },
+    "LV": {
+      "q": "protests streiks piketi Rīga 2026. gada decembris arodbiedrība Saeima budžets",
+      "lang": "lv",
+      "found": "union confederation LBAS may decide on protests; no date"
+    },
+    "MD": {
+      "q": "protest Chișinău fermieri decembrie 2026 ianuarie 2027",
+      "lang": "ro",
+      "found": "farmers' 31 December deadline stands; no date"
+    },
+    "ME": {
+      "q": "protest štrajk Podgorica 18. decembar 2026",
+      "lang": "sr",
+      "found": "nothing in the window"
+    },
+    "MK": {
+      "q": "протест штрајк Скопје 18 декември 2026 синдикат ССМ",
+      "lang": "mk",
+      "found": "nothing in Skopje; a Debar teachers' strike in early December surfaced via Albanian-language search"
+    },
+    "NL": {
+      "q": "staking demonstratie Malieveld 19 december 2026 januari 2027 vakbond FNV schoonmakers",
+      "lang": "nl",
+      "found": "cleaners' strike continues; no new date"
+    },
+    "NO": {
+      "q": "streik demonstrasjon Oslo 19. desember 2026 barnehage streik Fagforbundet",
+      "lang": "no",
+      "found": "private kindergarten strike since 8 Dec widens on 4 Jan"
+    },
+    "PL": {
+      "q": "protest strajk Warszawa 19 grudnia 2026 rolnicy związkowcy manifestacja styczeń 2027",
+      "lang": "pl",
+      "found": "nothing in the window"
+    },
+    "PT": {
+      "q": "greve trabalhadores comércio 24 dezembro 2026 CESP supermercados greve função pública janeiro 2027",
+      "lang": "pt",
+      "found": "24 Dec retail strike confirmed; nothing national for January"
+    },
+    "RO": {
+      "q": "protest București 19 decembrie 2026 grevă generală profesori sindicate ianuarie 2027",
+      "lang": "ro",
+      "found": "nothing in the window"
+    },
+    "RS": {
+      "q": "protest štrajk Beograd 19. decembar 2026 studenti prosvetari",
+      "lang": "sr",
+      "found": "nothing in the window"
+    },
+    "SE": {
+      "q": "demonstration strejk Stockholm 19 december 2026 varsel",
+      "lang": "sv",
+      "found": "nothing in the window"
+    },
+    "SI": {
+      "q": "protest stavka Ljubljana 18. december 2026 sindikat napoved stavke januar 2027",
+      "lang": "sl",
+      "found": "nothing in the window"
+    },
+    "SK": {
+      "q": "protest zhromaždenie Bratislava 18. decembra 2026 štrajk odbory január 2027",
+      "lang": "sk",
+      "found": "nothing in the window"
+    },
+    "TR": {
+      "q": "grev miting protesto 19 Aralık 2026 asgari ücret KESK DİSK Ocak 2027",
+      "lang": "tr",
+      "found": "nothing after the 12 Dec rally; minimum wage meeting due 22 Dec"
+    },
+    "UA": {
+      "q": "протест акція мітинг Київ 19 грудня 2026",
+      "lang": "uk",
+      "found": "nothing in the window"
+    },
+    "XK": {
+      "q": "protestë grevë Prishtinë 18 dhjetor 2026 sindikata",
+      "lang": "sq",
+      "found": "teachers' union SBASHK warned of strikes over the budget; no dated action confirmed"
+    }
+  },
+  "candidates": [
+    {
+      "country": "FR",
+      "date": "2026-12-19",
+      "title": "Cost-of-living protests despite bans",
+      "kind": "held",
+      "reach": "national",
+      "rule": "3+ cities, common call",
+      "searches": [
+        {
+          "q": "France 19 décembre 2026 manifestation vie chère interdite bilan ministère de l'Intérieur interpellations",
+          "lang": "fr"
+        },
+        {
+          "q": "mobilisation 19 décembre syndicat lycéen appel prochaine date janvier 2027 vie chère manifestation Lecornu réaction",
+          "lang": "fr"
+        },
+        {
+          "q": "19 décembre manifestations bilan définitif gardes à vue blessés policiers manifestants Nuñez dimanche 20 décembre",
+          "lang": "fr"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.france24.com/fr/france/20261218-manifestations-en-france-une-mobilisation-contenue-par-un-important-dispositif-policier",
+          "ok": true
+        },
+        {
+          "url": "https://www.ici.fr/infos/economie-social/mobilisation-du-19-decembre-manifestants-en-France-selon-le-gouvernement-des-tensions-dans-quelques-villes-7120012",
+          "ok": true
+        },
+        {
+          "url": "https://www.franceinfo.fr/societe/manifestations/mobilisations-du-19-decembre-des-corteges-sous-haute-surveillance-662-personnes-interpellees-en-france_8336835.html",
+          "ok": true
+        },
+        {
+          "url": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-l-appel-a-manifester-n-a-pas-grand-chose-a-voir-avec-la-mobilisation-lyceenne-affirme-le-ministre-de-l-education-nationale_8334792.html",
+          "ok": true
+        },
+        {
+          "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse",
+          "ok": false
+        },
+        {
+          "url": "https://www.interieur.gouv.fr/actualites/actualites-du-ministere",
+          "ok": false
+        }
+      ],
+      "outcome": "added event",
+      "answers": {
+        "what": "ok",
+        "size": "ok",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "gap",
+        "response": "ok"
+      },
+      "gaps": [
+        "no next date announced",
+        "no national custody or injury total",
+        "ministry listings refuse automated readers"
+      ]
+    },
+    {
+      "country": "FR",
+      "date": "2026-11-21",
+      "title": "Gilets jaunes \"Acte VI\" (missed by earlier runs)",
+      "kind": "held",
+      "reach": "national",
+      "rule": "3+ cities, common call",
+      "searches": [
+        {
+          "q": "manifestations 21 novembre 2026 vie chère 82.500 manifestants ministère de l'Intérieur interpellations",
+          "lang": "fr"
+        },
+        {
+          "q": "Acte VIII 5 décembre 2026 vie chère manifestants France ministère de l'Intérieur recense samedi gilets jaunes",
+          "lang": "fr"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.france24.com/fr/france/20261121-sixi%C3%A8me-samedi-de-manifestation-contre-la-vie-ch%C3%A8re-premier-round-contre-les-violences-sexistes",
+          "ok": true
+        },
+        {
+          "url": "https://www.france24.com/fr/france/20261121-en-direct-acte-vi-de-la-mobilisation-pour-la-jeunesse-et-contre-la-vie-ch%C3%A8re",
+          "ok": true
+        },
+        {
+          "url": "https://www.lejdd.fr/Societe/manifestations-du-samedi-21-novembre-participants-interpellations-incidents-le-bilan-des-autorites-189360",
+          "ok": false
+        }
+      ],
+      "outcome": "added event",
+      "answers": {
+        "what": "ok",
+        "size": "ok",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "n/a",
+        "response": "ok"
+      },
+      "gaps": [
+        "the 5 and 12 December Saturdays had no national count in our sources and were not added"
+      ]
+    },
+    {
+      "country": "AL",
+      "date": "2026-12-19",
+      "title": "National protest in Tirana",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "protestë kombëtare Tiranë 19 dhjetor 2026 arrestuar plagosur polici",
+          "lang": "sq"
+        },
+        {
+          "q": "protesta kombëtare 19 dhjetor sheshi Skënderbej mijëra qytetarë studentët opozita protesta e radhës",
+          "lang": "sq"
+        },
+        {
+          "q": "Tirana protest December 19 2026 thousands protesters injured police officers hospital AP AFP Reuters",
+          "lang": "en"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://euronews.al/goditen-policet-dhe-demtuan-dekorimet-festive-gjate-protestes-2-ne-pranga-dhe-5-te-proceduar-2-ne-kerkim/",
+          "ok": true
+        },
+        {
+          "url": "https://albaniandailynews.com/news/violence-erupts-during-anti-government-protest-as-demonstrators-attack-socialist-party-headquarters",
+          "ok": true
+        },
+        {
+          "url": "https://www.albinfo.ch/dita-e-203-te-e-protestes-ne-tirane-perplasje-mes-protestuesve-dhe-policise/",
+          "ok": true
+        },
+        {
+          "url": "https://albeu.com/english/national-protest-in-tirana-ends-after-more-than-7-hours/1147453/",
+          "ok": true
+        }
+      ],
+      "outcome": "added event (no count found, so local under the capital-rally rule)"
+    },
+    {
+      "country": "CY",
+      "date": "2026-12-18",
+      "title": "24-hour port strike",
+      "kind": "held",
+      "reach": "national",
+      "rule": "strike nationwide",
+      "searches": [
+        {
+          "q": "απεργία διαμαρτυρία Κύπρος 18 Δεκεμβρίου 2026 Λευκωσία συντεχνίες",
+          "lang": "el"
+        },
+        {
+          "q": "απεργία λιμάνια Κύπρος 18 Δεκεμβρίου ΟΜΕΠΕΓΕ ΣΕΚ λιμενεργάτες συλλογική σύμβαση",
+          "lang": "el"
+        },
+        {
+          "q": "Cyprus port strike ends 19 December 2026 dockworkers labour ministry talks further strike",
+          "lang": "en"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://cyprus-mail.com/2026/12/18/port-workers-go-on-strike-complaining-of-being-overworked",
+          "ok": true
+        },
+        {
+          "url": "https://www.sigmalive.com/news/local/1342300/paralyoyn-simera-ta-limania-tis-kyproy-logho-aperghias-limenerghatwn",
+          "ok": true
+        },
+        {
+          "url": "https://www.reuters.com/world/europe/",
+          "ok": false
+        }
+      ],
+      "outcome": "added event; country moved to watch",
+      "answers": {
+        "what": "ok",
+        "size": "gap",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "gap",
+        "response": "ok"
+      },
+      "gaps": [
+        "no number of strikers",
+        "nothing found on what followed the strike"
+      ]
+    },
+    {
+      "country": "CY",
+      "date": "2027-01-13",
+      "title": "Teachers' work stoppage (POED, OELMEK)",
+      "kind": "announced",
+      "reach": "national",
+      "rule": "strike nationwide",
+      "searches": [
+        {
+          "q": "Cyprus teachers strike 13 January 2027 POED OELMEK work stoppage schools",
+          "lang": "en"
+        },
+        {
+          "q": "απεργία Ιανουάριος 2027 ΑΔΕΔΥ ΓΣΕΕ αγρότες μπλόκα Δεκέμβριος 2026 συλλαλητήριο",
+          "lang": "el"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://cyprus-mail.com/2026/12/18/teachers-to-strike-next-month-over-appointments-bill",
+          "ok": true
+        },
+        {
+          "url": "https://en.politis.com.cy/news/education/1086088/teachers-unions-announce-work-stoppage-on-13-january",
+          "ok": true
+        },
+        {
+          "url": "https://paideia-news.com/apergia-tin-tetarti,-13-ianoyarioy-2027,-apofasisan-poed-kai-oelmek",
+          "ok": true
+        },
+        {
+          "url": "https://www.reuters.com/world/europe/",
+          "ok": false
+        }
+      ],
+      "outcome": "set nextDate",
+      "answers": {
+        "what": "ok",
+        "size": "n/a",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "ok",
+        "response": "ok"
+      },
+      "gaps": []
+    },
+    {
+      "country": "ES",
+      "date": "2026-12-25",
+      "title": "Delivery riders' nationwide strike (25 Dec, 1 Jan)",
+      "kind": "announced",
+      "reach": "national",
+      "rule": "strike nationwide",
+      "searches": [
+        {
+          "q": "huelga repartidores Glovo Just Eat Uber Eats CCOO paros 25 diciembre 1 enero ámbito estatal reivindicaciones",
+          "lang": "es"
+        },
+        {
+          "q": "huelga transporte por carretera 15 enero 2027 indefinida convocatoria plataforma manifestación España diciembre 2026",
+          "lang": "es"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.elsaltodiario.com/laboral/navidad-reparto-domicilio-riders-convocan-primera-huelga-legal-del-sector",
+          "ok": true
+        },
+        {
+          "url": "https://www.que.es/2026/12/15/huelga-riders-navidad-glovo-uber/",
+          "ok": true
+        },
+        {
+          "url": "https://carreteraylogistica.fsc.ccoo.es/",
+          "ok": true
+        }
+      ],
+      "outcome": "set nextDate",
+      "answers": {
+        "what": "ok",
+        "size": "n/a",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "ok",
+        "response": "gap"
+      },
+      "gaps": [
+        "no company or government response in the pages opened"
+      ]
+    },
+    {
+      "country": "ES",
+      "date": "2027-01-15",
+      "title": "Indefinite road transport strike",
+      "kind": "announced",
+      "reach": "national",
+      "rule": "strike nationwide",
+      "searches": [
+        {
+          "q": "huelga transporte por carretera 15 enero 2027 indefinida convocatoria plataforma manifestación España diciembre 2026",
+          "lang": "es"
+        },
+        {
+          "q": "huelga indefinida conductores profesionales 15 enero jubilación anticipada coeficientes reductores",
+          "lang": "es"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.eldiario.es/economia/transportistas-anuncian-huelga-15-enero-retraso-dictamen-jubilacion-anticipada_1_13740789.html",
+          "ok": true
+        },
+        {
+          "url": "https://www.elespanol.com/invertia/observatorios/movilidad/20261216/transporte-carretera-suspende-huelga-diciembre-convoca-paro-indefinido-enero/1003744497143_0.html",
+          "ok": true
+        },
+        {
+          "url": "https://www.diariodelpuerto.com/carretera/todos-los-sindicatos-convocan-huelga-indefinida-en-el-transporte-por-carretera-a-partir-del-15-de-enero-CF27117577",
+          "ok": true
+        },
+        {
+          "url": "https://carreteraylogistica.fsc.ccoo.es/",
+          "ok": true
+        }
+      ],
+      "outcome": "recorded in next (later than the 25 December date)",
+      "answers": {
+        "what": "ok",
+        "size": "n/a",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "ok",
+        "response": "ok"
+      },
+      "gaps": [
+        "still to be ratified by each union"
+      ]
+    },
+    {
+      "country": "IT",
+      "date": "2026-12-18",
+      "title": "USB national road-haulage strike",
+      "kind": "held",
+      "reach": "national",
+      "rule": "strike nationwide",
+      "searches": [
+        {
+          "q": "sciopero autotrasporto 18 dicembre 2026 USB adesione presidi manifestazione manovra CGIL Montecitorio",
+          "lang": "it"
+        },
+        {
+          "q": "sciopero autotrasporto USB 18 dicembre adesione magazzini blocco risultato \"18 dicembre\" logistica corrieri comunicato",
+          "lang": "it"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://tg24.sky.it/cronaca/2026/12/18/sciopero-oggi-18-dicembre-autotrasporti-scuola",
+          "ok": true
+        },
+        {
+          "url": "https://trans.info/it/sciopero-camionisti-18-dicembre-consegne-natale-521517",
+          "ok": true
+        },
+        {
+          "url": "https://www.ilsole24ore.com/art/scioperi-domani-proteste-scuola-e-nell-autotrasporto-AJWnsUpC",
+          "ok": true
+        }
+      ],
+      "outcome": "added event",
+      "answers": {
+        "what": "ok",
+        "size": "gap",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "ok",
+        "response": "gap"
+      },
+      "gaps": [
+        "no participation figure published",
+        "no government response found"
+      ]
+    },
+    {
+      "country": "IT",
+      "date": "2027-01-10",
+      "title": "RFI maintenance staff 24-hour strike (then 15 and 19-20 January)",
+      "kind": "announced",
+      "reach": "national",
+      "rule": "strike nationwide",
+      "searches": [
+        {
+          "q": "sciopero generale nazionale gennaio 2027 proclamato sindacati",
+          "lang": "it"
+        },
+        {
+          "q": "sciopero 10 gennaio 2027 manutenzione infrastruttura RFI assemblea nazionale lavoratori Cobas motivi rivendicazioni",
+          "lang": "it"
+        },
+        {
+          "q": "scioperi gennaio 2027 treni 10 gennaio 19 20 gennaio RFI aerei 15 gennaio",
+          "lang": "it"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.sicurauto.it/news/traffico-e-viabilita/sciopero-trasporti-gennaio-2027-gli-stop-di-bus-treni-e-aerei/",
+          "ok": true
+        },
+        {
+          "url": "https://treniamo.it/it/sciopero-treni/2027-01-10",
+          "ok": true
+        },
+        {
+          "url": "https://www.ilsole24ore.com/art/scioperi-domani-proteste-scuola-e-nell-autotrasporto-AJWnsUpC",
+          "ok": true
+        }
+      ],
+      "outcome": "set nextDate",
+      "answers": {
+        "what": "ok",
+        "size": "n/a",
+        "who": "ok",
+        "demands": "gap",
+        "why": "gap",
+        "next": "ok",
+        "response": "n/a"
+      },
+      "gaps": [
+        "no source states the demands; Il Sole 24 Ore page opened lists no January strikes"
+      ]
+    },
+    {
+      "country": "GB",
+      "date": "2026-12-17",
+      "title": "PCS national civil service strike: outcome",
+      "kind": "held",
+      "reach": "national",
+      "rule": "strike nationwide",
+      "searches": [
+        {
+          "q": "PCS civil service strike 17 December turnout picket lines government response talks January 2027",
+          "lang": "en"
+        },
+        {
+          "q": "strike dates January 2027 UK union announces national strike resident doctors PCS teachers rail",
+          "lang": "en"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.pcs.org.uk/news-events/news/pcs-national-strike-17-december",
+          "ok": false
+        },
+        {
+          "url": "https://theintelligent.co.uk/politics/2026/civil-service-strike-disrupts-government-services-over-pay-demands",
+          "ok": false
+        }
+      ],
+      "outcome": "updated event: nothing new found, event kept as recorded on 18 December",
+      "answers": {
+        "what": "ok",
+        "size": "gap",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "ok",
+        "response": "gap"
+      },
+      "gaps": [
+        "no count of strikers",
+        "no government response after the strike; both pages tried returned 403"
+      ]
+    },
+    {
+      "country": "NL",
+      "date": "2026-12-17",
+      "title": "Striking cleaners' action day, Utrecht",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "schoonmakers staking FNV na 17 december Utrecht vervolg januari cao actie",
+          "lang": "nl"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.duic.nl/algemeen/algemeen/61801/schoonmakers-staken-vandaag-in-utrecht-voor-betere-cao",
+          "ok": true
+        }
+      ],
+      "outcome": "updated event: strike continues, no new date"
+    },
+    {
+      "country": "PT",
+      "date": "2026-12-24",
+      "title": "Nationwide retail workers' strike: re-check",
+      "kind": "announced",
+      "reach": "national",
+      "rule": "strike nationwide",
+      "searches": [
+        {
+          "q": "greve trabalhadores comércio 24 dezembro 2026 CESP supermercados greve função pública janeiro 2027",
+          "lang": "pt"
+        },
+        {
+          "q": "greve geral greve nacional janeiro 2027 manifestação dezembro 2026",
+          "lang": "pt"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.cgtp.pt/accao-e-luta",
+          "ok": true
+        }
+      ],
+      "outcome": "set nextDate (unchanged)",
+      "answers": {
+        "what": "ok",
+        "size": "n/a",
+        "who": "ok",
+        "demands": "ok",
+        "why": "ok",
+        "next": "ok",
+        "response": "gap"
+      },
+      "gaps": [
+        "no employer response found"
+      ]
+    },
+    {
+      "country": "NO",
+      "date": "2026-12-08",
+      "title": "Private kindergarten strike",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "streik demonstrasjon Oslo 19. desember 2026 barnehage streik Fagforbundet",
+          "lang": "no"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://kommunikasjon.ntb.no/pressemelding/19181178/barnehagestreiken-trappes-opp-216-nye-ansatte-ut-i-streik-pa-nyaret?lang=no",
+          "ok": true
+        }
+      ],
+      "outcome": "added event; 4 January widening set as local nextDate"
+    },
+    {
+      "country": "MK",
+      "date": "2026-12-02",
+      "title": "Teachers' strike in Debar",
+      "kind": "held",
+      "reach": "local",
+      "rule": "local",
+      "searches": [
+        {
+          "q": "SBASHK grevë dhjetor 2026 janar 2027 mësimdhënësit greva e përgjithshme arsim Kosovë",
+          "lang": "sq"
+        }
+      ],
+      "opened": [
+        {
+          "url": "https://www.monitor.mk/lajme/diber-mesimdhenesit-vazhdojne-greven-nuk-u-besojne-premtimeve-per-zgjidhjen-e-problemit/",
+          "ok": true
+        }
+      ],
+      "outcome": "added event"
+    }
+  ],
+  "gdelt": {
+    "leads": 8,
+    "real": 3,
+    "note": "France 19 and 20 Dec and Albania 19 Dec were real (two events added); Norway 20 Dec, Ukraine 17, 18 and 19 Dec were foreign or war coverage; Germany 17 Dec was mostly unrelated articles, with only small events listed."
+  }
+}
