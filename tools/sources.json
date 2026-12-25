@@ -699,7 +699,9 @@
     ],
     "press": [],
     "crowdCount": "unknown",
-    "notes": []
+    "notes": [
+      "25 Dec 2026: infostart.hu, economx.hu, medicalonline.hu and portfolio.hu can be read; index.hu, atv.hu and forbes.hu answer HTTP 403."
+    ]
   },
   "IE": {
     "official": [
@@ -833,7 +835,9 @@
     ],
     "press": [],
     "crowdCount": "unknown",
-    "notes": []
+    "notes": [
+      "25 Dec 2026: dan.co.me, b92.net and rtnk.me can be read; pobjeda.me and gradski.me return pages without the article text."
+    ]
   },
   "MK": {
     "official": [],
@@ -941,7 +945,8 @@
     "crowdCount": "sometimes",
     "notes": [
       "Renascença (rr.pt) answers HTTP 403 to automated readers (24 Nov 2026); Lusa copy is available via regional papers such as Diário de Coimbra.",
-      "18 Dec 2026: cgtp.pt/accao-e-luta lists CGTP unions' strike calls (e.g. CESP retail strikes) and is readable; sitese.pt and theportugalnews.com returned bot checks or empty pages."
+      "18 Dec 2026: cgtp.pt/accao-e-luta lists CGTP unions' strike calls (e.g. CESP retail strikes) and is readable; sitese.pt and theportugalnews.com returned bot checks or empty pages.",
+      "25 Dec 2026: observador.pt and noticiasaominuto.com carry Lusa strike reports and can be read. Retail strikes on 24 and 31 December recur every year: check the year of search results."
     ]
   },
   "RO": {
@@ -954,7 +959,9 @@
     ],
     "press": [],
     "crowdCount": "unknown",
-    "notes": []
+    "notes": [
+      "25 Dec 2026: mediafax.ro (English pages too), digi24.ro, economedia.ro and observatornews.ro can be read and cover union protests; the profile has no wire/press domains."
+    ]
   },
   "RS": {
     "official": [],

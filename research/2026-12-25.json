@@ -1,0 +1,773 @@
+{
+ "date": "2026-12-25",
+ "sweep": [
+  {
+   "q": "general strike national strike called Europe January 2027 unions announce",
+   "lang": "en"
+  },
+  {
+   "q": "manifestation journée de mobilisation 22 23 24 décembre 2026 grève générale appel janvier 2027",
+   "lang": "fr"
+  },
+  {
+   "q": "huelga general convocada enero 2027 manifestación 22 diciembre 2026",
+   "lang": "es"
+  },
+  {
+   "q": "sciopero generale nazionale gennaio 2027 proclamato calendario scioperi 23 dicembre 2026",
+   "lang": "it"
+  },
+  {
+   "q": "Demonstration Tausende Protest 22. Dezember 2026 Streik bundesweit Januar 2027 Aufruf",
+   "lang": "de"
+  },
+  {
+   "q": "greve 24 dezembro 2026 trabalhadores comércio supermercados CESP adesão",
+   "lang": "pt"
+  },
+  {
+   "q": "thousands march protesters demand resignation Balkans Türkiye Ukraine 23 December 2026",
+   "lang": "en"
+  },
+  {
+   "q": "protest strike Nordic Baltic Poland Czech Hungary December 22 23 2026 demonstration",
+   "lang": "en"
+  }
+ ],
+ "calendars": [
+  {
+   "country": "IT",
+   "url": "https://scioperi.mit.gov.it/mit2/public/scioperi",
+   "ok": false,
+   "note": "HTTP 404"
+  },
+  {
+   "country": "IT",
+   "url": "https://www.commissionegaranziasciopero.it/calendario-scioperi/",
+   "ok": false,
+   "note": "HTTP 503"
+  },
+  {
+   "country": "IT",
+   "url": "https://www.sicurauto.it/news/traffico-e-viabilita/sciopero-trasporti-gennaio-2027-gli-stop-di-bus-treni-e-aerei/",
+   "ok": true,
+   "note": "press calendar: national strikes on 10, 15 and 19-20 January 2027, unchanged"
+  }
+ ],
+ "quick": {
+  "AL": {
+   "q": "protestë Tiranë 22 dhjetor 23 dhjetor 24 dhjetor 2026 opozita studentët protesta e radhës",
+   "lang": "sq",
+   "found": "daily gatherings (day 207 on 23 Dec); larger protest prepared for 31 Dec"
+  },
+  "AT": {
+   "q": "Streik Demonstration Österreich 22. Dezember 2026 23. Dezember 2026 Gewerkschaft Jänner 2027",
+   "lang": "de",
+   "found": "nothing in the window"
+  },
+  "BA": {
+   "q": "protest štrajk Sarajevo Banja Luka 22. decembar 2026 23. decembar 2026",
+   "lang": "bs",
+   "found": "nothing in the window"
+  },
+  "BE": {
+   "q": "Belgique grève manifestation 22 décembre 2026 syndicats janvier 2027 plan d'action front commun",
+   "lang": "fr",
+   "found": "no national date for January found"
+  },
+  "BG": {
+   "q": "протест стачка България 22 декември 2026 23 декември 2026",
+   "lang": "bg",
+   "found": "nothing in the window"
+  },
+  "CH": {
+   "q": "Schweiz Demonstration Streik Kundgebung 22. Dezember 2026 Januar 2027 WEF Demo",
+   "lang": "de",
+   "found": "nothing in the window; no dated WEF protest call found"
+  },
+  "CY": {
+   "q": "Κύπρος απεργία διαμαρτυρία 22 Δεκεμβρίου 2026 23 Δεκεμβρίου συντεχνίες στάση εργασίας",
+   "lang": "el",
+   "found": "nothing new; 13 January stoppage stands"
+  },
+  "CZ": {
+   "q": "demonstrace protest stávka 22. prosince 2026 23. prosince 2026 média veřejnoprávní leden",
+   "lang": "cs",
+   "found": "nothing in the window"
+  },
+  "DE": {
+   "q": "DGB Aktionstag 23. Januar 2027 Berlin München Dortmund Hart verdient Großdemonstrationen Forderungen",
+   "lang": "de",
+   "found": "DGB day of action called for 23 January; IG Metall cleared warning strikes at VW from January, no date"
+  },
+  "DK": {
+   "q": "demonstration strejke Danmark 22. december 2026 januar 2027 fagforeninger protest",
+   "lang": "da",
+   "found": "nothing in the window"
+  },
+  "EE": {
+   "q": "Eesti streik meeleavaldus 22. detsember 2026 jaanuar 2027 ametiühing",
+   "lang": "et",
+   "found": "nothing in the window; results from 2024"
+  },
+  "ES": {
+   "q": "huelga manifestación España 22 23 24 diciembre 2026 sindicatos convocan huelga estatal enero 2027",
+   "lang": "es",
+   "found": "riders' strike 25 Dec and 1 Jan; road transport strike from 15 Jan still to be ratified"
+  },
+  "FI": {
+   "q": "lakko mielenosoitus 22.12.2026 lakkovaroitus tammikuu 2027",
+   "lang": "fi",
+   "found": "nothing in the window"
+  },
+  "FR": {
+   "q": "appel manifestation grève janvier 2027 intersyndicale UNEF gilets jaunes \"janvier\" vie chère après le 19 décembre",
+   "lang": "fr",
+   "found": "no national date; only self-listed local gatherings for 26 December, not confirmed by a trusted source"
+  },
+  "GB": {
+   "q": "UK strike January 2027 union national strike dates announced December 23 2026",
+   "lang": "en",
+   "found": "no new national date"
+  },
+  "GR": {
+   "q": "απεργία συλλαλητήριο αγρότες μπλόκα 22 Δεκεμβρίου 2026 Ιανουάριος 2027 ΑΔΕΔΥ 48ωρη",
+   "lang": "el",
+   "found": "nothing in the window; results from older years"
+  },
+  "HR": {
+   "q": "prosvjed štrajk Hrvatska 22. prosinca 2026 23. prosinca 2026 sindikati najava siječanj 2027",
+   "lang": "hr",
+   "found": "public-service unions in mediation over pay; no date"
+  },
+  "HU": {
+   "q": "tüntetés sztrájk Budapest 2026. december 22. december 23. január 2027",
+   "lang": "hu",
+   "found": "dentists' two-day strike called for 29-30 December"
+  },
+  "IE": {
+   "q": "Ireland protest strike 22 December 2026 union ballot industrial action January 2027",
+   "lang": "en",
+   "found": "nothing in the window"
+  },
+  "IS": {
+   "q": "mótmæli verkfall Reykjavík 22. desember 2026 janúar 2027",
+   "lang": "is",
+   "found": "nothing in the window"
+  },
+  "IT": {
+   "q": "manifestazione corteo sciopero 21 dicembre 22 dicembre 23 dicembre 2026 legge di bilancio protesta sindacati",
+   "lang": "it",
+   "found": "nothing in the window; January rail and air strikes unchanged"
+  },
+  "LT": {
+   "q": "protestas streikas mitingas 2026 m. gruodžio 22 d. sausio 2027 profsąjunga",
+   "lang": "lt",
+   "found": "nothing in the window"
+  },
+  "LV": {
+   "q": "protests streiks 2026. gada 22. decembris arodbiedrība LBAS 2027. gada janvāris",
+   "lang": "lv",
+   "found": "LBAS board decided on 18 Dec to prepare for possible protests; no date"
+  },
+  "MD": {
+   "q": "protest Chișinău grevă 22 decembrie 2026 fermieri blocaj 31 decembrie sindicate",
+   "lang": "ro",
+   "found": "farmers' 31 December ultimatum stands; protests only threatened, no date"
+  },
+  "ME": {
+   "q": "protest štrajk Podgorica Crna Gora 22. decembar 2026 23. decembar",
+   "lang": "sr",
+   "found": "firefighters' and parents' protests on 21 December"
+  },
+  "MK": {
+   "q": "протест штрајк Македонија 22 декември 2026 23 декември синдикат",
+   "lang": "mk",
+   "found": "nothing in the window"
+  },
+  "NL": {
+   "q": "staking demonstratie 22 december 2026 januari 2027 FNV landelijke actie",
+   "lang": "nl",
+   "found": "nothing in the window"
+  },
+  "NO": {
+   "q": "streik demonstrasjon 22. desember 2026 private barnehager streik trappes opp januar 2027",
+   "lang": "no",
+   "found": "kindergarten strike: 4 January widening stands; union proposal on 21 Dec"
+  },
+  "PL": {
+   "q": "protest strajk manifestacja 22 grudnia 2026 styczeń 2027 związki zawodowe rolnicy zapowiadają",
+   "lang": "pl",
+   "found": "nothing in the window"
+  },
+  "PT": {
+   "q": "greve 24 dezembro 2026 trabalhadores comércio supermercados CESP adesão",
+   "lang": "pt",
+   "found": "retail strike held on 24 Dec; SITESE strike on 31 Dec"
+  },
+  "RO": {
+   "q": "protest drumari București 22 decembrie 2026 CNAIR indexare Guvern sindicat angajați drumuri",
+   "lang": "ro",
+   "found": "road workers' pickets on 22 Dec; national protest called for 28 Dec"
+  },
+  "RS": {
+   "q": "protest štrajk Srbija 22. decembar 2026 23. decembar studenti skup Beograd Šoškić mandatar",
+   "lang": "sr",
+   "found": "one-hour warning stoppage at one arms factory, publication year not confirmed"
+  },
+  "SE": {
+   "q": "demonstration strejk varsel 22 december 2026 januari 2027 fackförbund",
+   "lang": "sv",
+   "found": "nothing in the window"
+  },
+  "SI": {
+   "q": "protest stavka Slovenija 22. december 2026 sindikati januar 2027",
+   "lang": "sl",
+   "found": "nothing in the window"
+  },
+  "SK": {
+   "q": "protest štrajk Slovensko 22. decembra 2026 január 2027 opozícia odbory zhromaždenie",
+   "lang": "sk",
+   "found": "nothing in the window"
+  },
+  "TR": {
+   "q": "asgari ücret 2027 protesto eylem 23 Aralık 2026 DİSK KESK grev Ocak 2027",
+   "lang": "tr",
+   "found": "DİSK unions protest in Istanbul on 23 Dec; KESK call for a general strike, no date"
+  },
+  "UA": {
+   "q": "протест мітинг акція протесту Київ 22 грудня 2026 23 грудня 2026",
+   "lang": "uk",
+   "found": "nothing in the window"
+  },
+  "XK": {
+   "q": "protestë grevë Prishtinë 22 dhjetor 2026 23 dhjetor SBASHK sindikata janar 2027",
+   "lang": "sq",
+   "found": "SBASHK had spoken of a general strike in January; no date found"
+  }
+ },
+ "candidates": [
+  {
+   "country": "RO",
+   "date": "2026-12-22",
+   "title": "Road workers' pickets in Bucharest and at prefectures",
+   "kind": "held",
+   "reach": "national",
+   "rule": "3+ cities, common call",
+   "searches": [
+    {
+     "q": "protest drumari București 22 decembrie 2026 CNAIR indexare Guvern sindicat angajați drumuri",
+     "lang": "ro"
+    },
+    {
+     "q": "drumarii pichetat prefectura 22 decembrie 2026 Cluj Timișoara Iași Constanța Brașov Craiova CNAIR protest zeci de angajați",
+     "lang": "ro"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.mediafax.ro/english/road-workers-take-to-the-streets-we-dont-want-delays-we-want-indexation-23864385",
+     "ok": true
+    },
+    {
+     "url": "https://www.digi24.ro/stiri/actualitate/social/protest-al-drumarilor-in-fata-ministerelor-angajatii-cnair-cer-salarii-mai-mari-si-ameninta-cu-oprirea-deszapezirii-4090567",
+     "ok": true
+    },
+    {
+     "url": "https://stiriletransilvaniei.eu/2026/12/22/drumarii-au-protestat-la-prefecturile-din-sibiu-si-brasov-sindicatul-spune-ca-i-s-a-promis-o-indexare-de-73/",
+     "ok": true
+    },
+    {
+     "url": "https://vremeanoua.ro/drumarii-cnair-protest-in-fata-prefecturii-judetului-vaslui-protestatarii-cer-indexarea-salariilor-cu-rata-inflatiei/",
+     "ok": true
+    },
+    {
+     "url": "https://www.reuters.com/world/europe/",
+     "ok": false
+    }
+   ],
+   "outcome": "added event; country moved to watch",
+   "answers": {
+    "what": "ok",
+    "size": "gap",
+    "who": "ok",
+    "demands": "ok",
+    "why": "ok",
+    "next": "ok",
+    "response": "ok"
+   },
+   "gaps": [
+    "no national turnout figure",
+    "profile has no Romanian domains and Reuters refuses automated readers"
+   ]
+  },
+  {
+   "country": "RO",
+   "date": "2026-12-28",
+   "title": "Road workers' national protest",
+   "kind": "announced",
+   "reach": "national",
+   "rule": "3+ cities, common call",
+   "searches": [
+    {
+     "q": "protest drumari București 22 decembrie 2026 CNAIR indexare Guvern sindicat angajați drumuri",
+     "lang": "ro"
+    },
+    {
+     "q": "drumari CNAIR hotărâre de Guvern indexare 7,3% aprobată 23 decembrie 24 decembrie 2026 sindicat protest 28 decembrie anulat sau menținut",
+     "lang": "ro"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.mediafax.ro/social/drumarii-protesteaza-astazi-in-bucuresti-si-in-tara-trei-ministere-si-mai-multe-prefecturi-vor-fi-pichetate-23864173",
+     "ok": true
+    },
+    {
+     "url": "https://www.digi24.ro/stiri/actualitate/social/protest-al-drumarilor-in-fata-ministerelor-angajatii-cnair-cer-salarii-mai-mari-si-ameninta-cu-oprirea-deszapezirii-4090567",
+     "ok": true
+    },
+    {
+     "url": "https://www.stiripesurse.ro/ministrul-transporturilor-a-semnat-salariile-angajatilor-cnair-se-indexeaza-cu-rata-inflatiei-dupa-protestele-drumarilor_3946581",
+     "ok": true
+    },
+    {
+     "url": "https://economedia.ro/protestul-drumarilor-salariile-angajatilor-cnair-ar-urma-sa-fie-indexate-incepand-din-decembrie-2026-guvernul-pregateste-aprobarea-sumelor-in-sedinta-de-astazi-dupa-protestele-drumarilor.html",
+     "ok": true
+    },
+    {
+     "url": "https://www.goldring.ro/ro/news/luca-niculescu-a-fost-investit-prim-ministru-dupa-cinci-luni-de-blocaj-politic",
+     "ok": true
+    },
+    {
+     "url": "https://www.reuters.com/world/europe/",
+     "ok": false
+    }
+   ],
+   "outcome": "set nextDate",
+   "answers": {
+    "what": "ok",
+    "size": "n/a",
+    "who": "ok",
+    "demands": "ok",
+    "why": "ok",
+    "next": "ok",
+    "response": "ok"
+   },
+   "gaps": [
+    "no confirmation after 22 December that the protest goes ahead or is called off"
+   ]
+  },
+  {
+   "country": "PT",
+   "date": "2026-12-24",
+   "title": "Retail workers' 24-hour strike",
+   "kind": "held",
+   "reach": "national",
+   "rule": "strike nationwide",
+   "searches": [
+    {
+     "q": "greve 24 dezembro 2026 trabalhadores comércio supermercados CESP adesão",
+     "lang": "pt"
+    },
+    {
+     "q": "CESP greve comércio 24 dezembro 2026 \"adesão\" Filipa Costa Continente Parede piquetes hipermercados APED resposta",
+     "lang": "pt"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://observador.pt/2026/12/24/greve-dos-trabalhadores-do-comercio-com-adesao-significativa/",
+     "ok": true
+    },
+    {
+     "url": "https://www.noticiasaominuto.com/pais/3104766/comercio-em-greve-cesp-confirma-adesao-muito-significativa",
+     "ok": true
+    },
+    {
+     "url": "https://www.correiodamanhacanada.com/greve-dos-trabalhadores-do-comercio-com-adesao-significativa-cesp/",
+     "ok": true
+    },
+    {
+     "url": "https://www.cgtp.pt/accao-e-luta",
+     "ok": true
+    }
+   ],
+   "outcome": "added event",
+   "answers": {
+    "what": "ok",
+    "size": "gap",
+    "who": "ok",
+    "demands": "ok",
+    "why": "ok",
+    "next": "ok",
+    "response": "ok"
+   },
+   "gaps": [
+    "no participation figure"
+   ]
+  },
+  {
+   "country": "PT",
+   "date": "2026-12-31",
+   "title": "SITESE strike at APED retail chains",
+   "kind": "announced",
+   "reach": "national",
+   "rule": "strike nationwide",
+   "searches": [
+    {
+     "q": "SITESE greve 31 dezembro 2026 supermercados APED pré-aviso véspera de Ano Novo",
+     "lang": "pt"
+    },
+    {
+     "q": "greve 24 dezembro 2026 trabalhadores comércio supermercados CESP adesão",
+     "lang": "pt"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://jornaleconomico.sapo.pt/noticias/sitese-convoca-greve-no-comercio-escritorios-e-servicos-para-24-e-31-de-dezembro/",
+     "ok": true
+    },
+    {
+     "url": "https://www.cgtp.pt/accao-e-luta",
+     "ok": true
+    }
+   ],
+   "outcome": "set nextDate",
+   "answers": {
+    "what": "ok",
+    "size": "n/a",
+    "who": "ok",
+    "demands": "ok",
+    "why": "ok",
+    "next": "ok",
+    "response": "gap"
+   },
+   "gaps": [
+    "no employers' response found"
+   ]
+  },
+  {
+   "country": "ES",
+   "date": "2026-12-25",
+   "title": "Delivery riders' nationwide strike, first day",
+   "kind": "held",
+   "reach": "national",
+   "rule": "strike nationwide",
+   "searches": [
+    {
+     "q": "huelga riders 25 diciembre 2026 Glovo Just Eat Uber Eats seguimiento CCOO",
+     "lang": "es"
+    },
+    {
+     "q": "huelga riders Navidad 25 diciembre concentración Madrid Barcelona repartidores primera jornada huelga seguimiento",
+     "lang": "es"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://zamora24horas.com/nacional/primer-dia-huelga-repartidores-comida-domicilio",
+     "ok": true
+    },
+    {
+     "url": "https://www.publico.es/economia/repartidores-denuncian-precariedad-huelga-navidad-ano-nuevo.html",
+     "ok": true
+    },
+    {
+     "url": "https://www.telemadrid.es/noticias/madrid/huelga-trabajadores-reparto-domicilio-navidad_1_2892350.html",
+     "ok": true
+    }
+   ],
+   "outcome": "added event; follow up participation next run",
+   "answers": {
+    "what": "ok",
+    "size": "gap",
+    "who": "ok",
+    "demands": "ok",
+    "why": "ok",
+    "next": "ok",
+    "response": "ok"
+   },
+   "gaps": [
+    "strike day still under way at the time of the run; no participation figure"
+   ]
+  },
+  {
+   "country": "ES",
+   "date": "2027-01-01",
+   "title": "Delivery riders' nationwide strike, second day",
+   "kind": "announced",
+   "reach": "national",
+   "rule": "strike nationwide",
+   "searches": [
+    {
+     "q": "huelga riders 25 diciembre 2026 Glovo Just Eat Uber Eats seguimiento CCOO",
+     "lang": "es"
+    },
+    {
+     "q": "huelga riders Navidad primera huelga estatal reparto CCOO servicios Glovo respuesta empresa minimos",
+     "lang": "es"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://zamora24horas.com/nacional/primer-dia-huelga-repartidores-comida-domicilio",
+     "ok": true
+    },
+    {
+     "url": "https://www.publico.es/economia/repartidores-denuncian-precariedad-huelga-navidad-ano-nuevo.html",
+     "ok": true
+    },
+    {
+     "url": "https://www.telemadrid.es/noticias/madrid/huelga-trabajadores-reparto-domicilio-navidad_1_2892350.html",
+     "ok": true
+    }
+   ],
+   "outcome": "set nextDate",
+   "answers": {
+    "what": "ok",
+    "size": "n/a",
+    "who": "ok",
+    "demands": "ok",
+    "why": "ok",
+    "next": "ok",
+    "response": "ok"
+   },
+   "gaps": []
+  },
+  {
+   "country": "DE",
+   "date": "2027-01-23",
+   "title": "DGB day of action in Berlin, Munich and Dortmund",
+   "kind": "announced",
+   "reach": "national",
+   "rule": "3+ cities, common call",
+   "searches": [
+    {
+     "q": "DGB Aktionstag 23. Januar 2027 Berlin München Dortmund Hart verdient Großdemonstrationen Forderungen",
+     "lang": "de"
+    },
+    {
+     "q": "Demonstration Tausende Protest 22. Dezember 2026 Streik bundesweit Januar 2027 Aufruf",
+     "lang": "de"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.dgb.de/hartverdient",
+     "ok": true
+    },
+    {
+     "url": "https://www.igmetall.de/politik-und-gesellschaft/sozialpolitik/23-januar-aktionstag-fuer-soziale-politik",
+     "ok": true
+    },
+    {
+     "url": "https://www.volksstimme.de/panorama/gewerkschaften-rufen-zu-sozialprotesten-im-januar-auf-4378040",
+     "ok": true
+    }
+   ],
+   "outcome": "set nextDate",
+   "answers": {
+    "what": "ok",
+    "size": "n/a",
+    "who": "ok",
+    "demands": "ok",
+    "why": "ok",
+    "next": "ok",
+    "response": "gap"
+   },
+   "gaps": [
+    "no government reply in the pages opened"
+   ]
+  },
+  {
+   "country": "HU",
+   "date": "2026-12-29",
+   "title": "Primary-care dentists' two-day strike",
+   "kind": "announced",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "tüntetés sztrájk Budapest 2026. december 22. december 23. január 2027",
+     "lang": "hu"
+    },
+    {
+     "q": "fogorvosi sztrájk országos alapellátás körzeti fogorvosok december 29 országszerte rendelők sürgősségi ellátás Magyar Orvosi Kamara",
+     "lang": "hu"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://infostart.hu/belfold/2026/12/21/sztrajkot-hirdettek-a-fogorvosok-decemberben",
+     "ok": true
+    },
+    {
+     "url": "https://www.economx.hu/belfold/2026/12/21/fogaszat-alapellatas-fogorvosok-sztrajk-miniszter/",
+     "ok": true
+    },
+    {
+     "url": "https://medicalonline.hu/cikk/december_29_tol_ketnapos_sztrajkot_hirdettek_a_fogorvosok",
+     "ok": true
+    },
+    {
+     "url": "https://www.reuters.com/world/europe/",
+     "ok": false
+    }
+   ],
+   "outcome": "set nextDate (no source states a nationwide scope, so local)"
+  },
+  {
+   "country": "AL",
+   "date": "2026-12-31",
+   "title": "Protest prepared for New Year's Eve in Tirana",
+   "kind": "announced",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "protestë Tiranë 22 dhjetor 23 dhjetor 24 dhjetor 2026 opozita studentët protesta e radhës",
+     "lang": "sq"
+    },
+    {
+     "q": "Flamingot protestë 31 dhjetor 2026 Tiranë polici njoftim bulevard Kryeministria",
+     "lang": "sq"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://mashqip.com/dita-e-207-te-e-protestes-ne-tirane-qytetaret-nuk-terhiqen-as-gjate-festave/",
+     "ok": true
+    },
+    {
+     "url": "https://publik.al/flamingot-njofton-policine-proteste-edhe-naten-e-nderrimit-te-viteve/",
+     "ok": true
+    },
+    {
+     "url": "https://albeu.com/english/day-207-of-protest-outside-the-prime-ministers-office-citizens-demand-ramas-resignation/1152190/",
+     "ok": true
+    }
+   ],
+   "outcome": "set nextDate"
+  },
+  {
+   "country": "AL",
+   "date": "2026-12-23",
+   "title": "Daily gathering outside the prime minister's office (day 207)",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "protesta Tiranë dita e 207 OR \"dita e 208\" OR \"dita e 206\" Flamingo qytetarët Kryeministria dhjetor 2026",
+     "lang": "sq"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://albeu.com/english/day-207-of-protest-outside-the-prime-ministers-office-citizens-demand-ramas-resignation/1152190/",
+     "ok": true
+    }
+   ],
+   "outcome": "noted in the summary (small daily gathering, no separate event)"
+  },
+  {
+   "country": "ME",
+   "date": "2026-12-21",
+   "title": "Firefighters' boulevard blockade",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "protest štrajk Podgorica Crna Gora 22. decembar 2026 23. decembar",
+     "lang": "sr"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.dan.co.me/vijesti/drustvo/podgorica-u-znaku-protesta-vatrogasci-i-stocari-traze-svoja-prava-roditelji-izlaze-pred-skupstinu/",
+     "ok": true
+    },
+    {
+     "url": "https://www.b92.net/info/region/295473/protest-vatrogasaca-u-crnoj-gori-traze-vece-plate-i-dodatke/vest",
+     "ok": true
+    }
+   ],
+   "outcome": "added event"
+  },
+  {
+   "country": "ME",
+   "date": "2026-12-21",
+   "title": "Parents of children with autism protest",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "\"Niste sami\" protest ispred Skupštine Crne Gore roditelji djece autizam okupilo se hiljade 21. decembra 2026",
+     "lang": "sr"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://rtnk.me/drustvo/protest-u-podgorici-roditelji-djece-s-autizmom-ne-traze-privilegije-vec-razumijevanje-i-minimum-dostojanstva/",
+     "ok": true
+    },
+    {
+     "url": "https://www.dan.co.me/vijesti/drustvo/podgorica-u-znaku-protesta-vatrogasci-i-stocari-traze-svoja-prava-roditelji-izlaze-pred-skupstinu/",
+     "ok": true
+    }
+   ],
+   "outcome": "added event"
+  },
+  {
+   "country": "TR",
+   "date": "2026-12-23",
+   "title": "DİSK unions' minimum-wage protest in Istanbul",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "asgari ücret 2027 protesto eylem 23 Aralık 2026 DİSK KESK grev Ocak 2027",
+     "lang": "tr"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://bianet.org/haber/diske-bagli-15-sendikadan-asgari-ucret-protestosu-326577",
+     "ok": true
+    }
+   ],
+   "outcome": "added event"
+  },
+  {
+   "country": "RS",
+   "date": "2026-12-23",
+   "title": "Warning stoppage at the Zastava arms factory, Kragujevac",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "protest štrajk Srbija 22. decembar 2026 23. decembar studenti skup Beograd Šoškić mandatar",
+     "lang": "sr"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://n1info.rs/biznis/kragujevacki-oruzari-strajkovali-i-danas-nije-obezbedjen-novac-za-novembarske-plate/",
+     "ok": true
+    }
+   ],
+   "outcome": "dropped: single company, and the article mentions a January 2026 pay date, so it is probably from December 2025"
+  }
+ ],
+ "gdelt": {
+  "leads": 8,
+  "real": 1,
+  "note": "Romania 22 December (road workers) confirmed by Mediafax and Digi24 and added. Dismissed: Serbia x2 (politics and other news), Norway (Tel Aviv protest), Ukraine (missile strikes), France x3 (coverage of the 19 December protests already on file)."
+ }
+}
