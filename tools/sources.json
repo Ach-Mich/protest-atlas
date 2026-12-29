@@ -290,7 +290,8 @@
     ],
     "crowdCount": "unknown",
     "notes": [
-      "euronews.al articles can be opened and carry Health Ministry injury and police arrest figures; independent.co.uk, smh.com.au and bignewsnetwork.com refuse automated readers (1 Dec 2026)."
+      "euronews.al articles can be opened and carry Health Ministry injury and police arrest figures; independent.co.uk, smh.com.au and bignewsnetwork.com refuse automated readers (1 Dec 2026).",
+      "29 Dec 2026: ata.gov.al answers HTTP 403; top-channel.tv can be read."
     ]
   },
   "AT": {
@@ -481,7 +482,8 @@
     "crowdCount": "sometimes",
     "notes": [
       "tagesschau.de and dw.com cannot be fetched from the sandbox (10 Nov 2026); zdfheute.de can.",
-      "dpa reports are often reachable via WEB.DE (web.de/magazine) when tagesschau/ZDF pages are not indexed (24 Nov 2026)."
+      "dpa reports are often reachable via WEB.DE (web.de/magazine) when tagesschau/ZDF pages are not indexed (24 Nov 2026).",
+      "29 Dec 2026: zdfheute.de and hessenschau.de can be read and quote police counts, but are not in the wire/press lists, so coverage.py does not credit them; dpa copy on onvista.de is readable."
     ]
   },
   "DK": {
@@ -640,7 +642,8 @@
     "notes": [
       "BMA releases (bma.org.uk/bma-media-centre) state strike dates and pauses; check them before keeping a doctors' strike date (17 Nov 2026).",
       "bbc.co.uk, theguardian.com, reuters.com, thetimes.co.uk, news.sky.com, independent.co.uk and standard.co.uk are refused by the search tool and the Guardian refuses WebFetch (8 Dec 2026): use timeshighereducation.com, itv.com or the Met's news.met.police.uk, and flag GB coverage as incomplete if no profile page opens.",
-      "18 Dec 2026: the search tool refuses bbc.co.uk, theguardian.com, reuters.com, apnews.com, independent.co.uk and inews.co.uk, and pcs.org.uk returns 403 to WebFetch; Civil Service World (civilserviceworld.com, trade press) and LBC were readable for civil service strikes."
+      "18 Dec 2026: the search tool refuses bbc.co.uk, theguardian.com, reuters.com, apnews.com, independent.co.uk and inews.co.uk, and pcs.org.uk returns 403 to WebFetch; Civil Service World (civilserviceworld.com, trade press) and LBC were readable for civil service strikes.",
+      "29 Dec 2026: Press Association copy is readable on irishnews.com; the Cuba Solidarity Campaign site lists its rallies by city."
     ]
   },
   "GR": {
@@ -738,7 +741,9 @@
     ],
     "press": [],
     "crowdCount": "unknown",
-    "notes": []
+    "notes": [
+      "29 Dec 2026: mbl.is answers HTTP 403 to automated readers; ruv.is can be read."
+    ]
   },
   "IT": {
     "official": [
@@ -823,7 +828,9 @@
     ],
     "press": [],
     "crowdCount": "unknown",
-    "notes": []
+    "notes": [
+      "29 Dec 2026: tv8.md, moldova1.md and gazetadeagricultura.info can be read and cover farmers' protests."
+    ]
   },
   "ME": {
     "official": [],
@@ -851,7 +858,8 @@
     "press": [],
     "crowdCount": "unknown",
     "notes": [
-      "22 Dec 2026: strikes in Albanian-speaking towns surface in Albanian (monitor.mk), not Macedonian, searches."
+      "22 Dec 2026: strikes in Albanian-speaking towns surface in Albanian (monitor.mk), not Macedonian, searches.",
+      "29 Dec 2026: 4news.mk and racin.mk can be read and cover the union federation SSM; its 10 December protest had been missed."
     ]
   },
   "NL": {
@@ -985,7 +993,9 @@
     ],
     "press": [],
     "crowdCount": "unknown",
-    "notes": []
+    "notes": [
+      "29 Dec 2026: profile has no wire/press domains. TT agency copy is readable on gp.se; sverigesradio.se answers HTTP 403."
+    ]
   },
   "SI": {
     "official": [],
