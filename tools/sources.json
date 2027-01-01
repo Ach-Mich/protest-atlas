@@ -387,7 +387,9 @@
       "novinite.com"
     ],
     "crowdCount": "unknown",
-    "notes": []
+    "notes": [
+      "1 Jan 2027: bta.bg article pages answer HTTP 403; paragraf.bg and novini247.com can be read. Podkrepa's one-hour strikes in state institutions (from November 2026) had been missed: search for 'Подкрепа едночасова стачка'."
+    ]
   },
   "CH": {
     "official": [
@@ -423,7 +425,8 @@
     "press": [],
     "crowdCount": "unknown",
     "notes": [
-      "22 Dec 2026: cyprus-mail.com, en.politis.com.cy, sigmalive.com and paideia-news.com can be read and cover strikes; the profile has no wire/press domains and the default wires refuse automated readers."
+      "22 Dec 2026: cyprus-mail.com, en.politis.com.cy, sigmalive.com and paideia-news.com can be read and cover strikes; the profile has no wire/press domains and the default wires refuse automated readers.",
+      "1 Jan 2027: news.rik.cy (public broadcaster RIK) can be read and gives turnout descriptions."
     ]
   },
   "CZ": {
@@ -449,7 +452,8 @@
     ],
     "crowdCount": "unknown",
     "notes": [
-      "irozhlas.cz answers HTTP 403 to automated readers (10 Nov 2026); ct24.ceskatelevize.cz can be opened."
+      "irozhlas.cz answers HTTP 403 to automated readers (10 Nov 2026); ct24.ceskatelevize.cz can be opened.",
+      "1 Jan 2027: ceskenoviny.cz (the ČTK agency's own news site) can be read but is not in the wire list."
     ]
   },
   "DE": {
@@ -483,7 +487,8 @@
     "notes": [
       "tagesschau.de and dw.com cannot be fetched from the sandbox (10 Nov 2026); zdfheute.de can.",
       "dpa reports are often reachable via WEB.DE (web.de/magazine) when tagesschau/ZDF pages are not indexed (24 Nov 2026).",
-      "29 Dec 2026: zdfheute.de and hessenschau.de can be read and quote police counts, but are not in the wire/press lists, so coverage.py does not credit them; dpa copy on onvista.de is readable."
+      "29 Dec 2026: zdfheute.de and hessenschau.de can be read and quote police counts, but are not in the wire/press lists, so coverage.py does not credit them; dpa copy on onvista.de is readable.",
+      "1 Jan 2027: dpa copy is readable on infranken.de; genz-regelt.de/en lists the youth initiative's protest dates and cities."
     ]
   },
   "DK": {
@@ -674,7 +679,8 @@
       "ekathimerini.com cannot be fetched from the sandbox (10 Nov 2026); search results for Greek strikes often return older years (2020, 2024): check the year.",
       "adedy.gr home page can be opened (10 Nov 2026) but older strike calls drop off it quickly; protothema.gr reported the 25 Nov 2026 ADEDY call.",
       "newsbeast.gr answers HTTP 403 to automated readers (27 Nov 2026); athens24.gr and ieidiseis.gr post-strike reports can be read, and adedy.gr posts rally coverage on the day.",
-      "ADEDY 'panattiki' stoppages cover Attica only, not the whole country; check ertnews.gr after the day (16 Dec 2026)."
+      "ADEDY 'panattiki' stoppages cover Attica only, not the whole country; check ertnews.gr after the day (16 Dec 2026).",
+      "1 Jan 2027: 902.gr (KKE-linked) lists rallies by city with no counts; dete.gr covers Patras."
     ]
   },
   "HR": {
@@ -703,7 +709,8 @@
     "press": [],
     "crowdCount": "unknown",
     "notes": [
-      "25 Dec 2026: infostart.hu, economx.hu, medicalonline.hu and portfolio.hu can be read; index.hu, atv.hu and forbes.hu answer HTTP 403."
+      "25 Dec 2026: infostart.hu, economx.hu, medicalonline.hu and portfolio.hu can be read; index.hu, atv.hu and forbes.hu answer HTTP 403.",
+      "1 Jan 2027: index.hu and vg.hu could be read."
     ]
   },
   "IE": {
@@ -778,7 +785,8 @@
       "scioperi.mit.gov.it and commissionegaranziasciopero.it returned HTTP 503 again on 8 Dec 2026; Il Sole 24 Ore's English monthly strike calendar (en.ilsole24ore.com) lists national strikes with the calling organisations. corriere.it and repubblica.it are refused by the search tool.",
       "scioperi.mit.gov.it and cgsse.it returned HTTP 503 again on 16 Dec 2026; businessonline.it weekly calendar and Il Sole 24 Ore English calendar used.",
       "scioperi.mit.gov.it returned HTTP 503 again on 18 Dec 2026; trans.info/it reported the MIT-registered USB road-haulage strike dates and demands.",
-      "22 Dec 2026: scioperi.mit.gov.it returned HTTP 404 and commissionegaranziasciopero.it HTTP 503; treniamo.it republishes the MIT rail strike register by date and sicurauto.it has a monthly national/local calendar."
+      "22 Dec 2026: scioperi.mit.gov.it returned HTTP 404 and commissionegaranziasciopero.it HTTP 503; treniamo.it republishes the MIT rail strike register by date and sicurauto.it has a monthly national/local calendar.",
+      "1 Jan 2027: scioperi.mit.gov.it returned HTTP 404 and commissionegaranziasciopero.it HTTP 503 again; sicurauto.it calendar used."
     ],
     "calendars": [
       "scioperi.mit.gov.it (Ministry of Infrastructure and Transport strike register)",
@@ -994,7 +1002,8 @@
     "press": [],
     "crowdCount": "unknown",
     "notes": [
-      "29 Dec 2026: profile has no wire/press domains. TT agency copy is readable on gp.se; sverigesradio.se answers HTTP 403."
+      "29 Dec 2026: profile has no wire/press domains. TT agency copy is readable on gp.se; sverigesradio.se answers HTTP 403.",
+      "1 Jan 2027: svensk-kubanska.se updates its list of Cuba rallies on the same page."
     ]
   },
   "SI": {
@@ -1007,7 +1016,9 @@
     ],
     "press": [],
     "crowdCount": "unknown",
-    "notes": []
+    "notes": [
+      "1 Jan 2027: the Fides union's undated general-strike notice on sindikatfides.si is from January 2024."
+    ]
   },
   "SK": {
     "official": [],

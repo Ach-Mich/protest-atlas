@@ -1,0 +1,1884 @@
+{
+ "date": "2027-01-01",
+ "sweep": [
+  {
+   "q": "protests across Europe US strikes Cuba 29 30 31 December 2026 thousands national demonstration January 2027",
+   "lang": "en"
+  },
+  {
+   "q": "national strike OR general strike called January 2027 unions announce Europe",
+   "lang": "en"
+  },
+  {
+   "q": "manifestation grève appel janvier 2027 journée de mobilisation intersyndicale 31 décembre 2026",
+   "lang": "fr"
+  },
+  {
+   "q": "huelga riders 1 enero 2027 manifestación Cuba huelga general convocatoria enero 2027",
+   "lang": "es"
+  },
+  {
+   "q": "sciopero generale gennaio 2027 manifestazione Cuba 30 dicembre 2026 corteo",
+   "lang": "it"
+  },
+  {
+   "q": "Demonstration Streik bundesweit Januar 2027 Aufruf Protest 30. Dezember 2026 Tausende",
+   "lang": "de"
+  },
+  {
+   "q": "greve 31 dezembro 2026 adesão supermercados manifestação Cuba CGTP 30 dezembro greve janeiro 2027",
+   "lang": "pt"
+  },
+  {
+   "q": "protesters demand resignation Balkans Baltic Nordic Türkiye Ukraine 30 31 December 2026 thousands rally",
+   "lang": "en"
+  }
+ ],
+ "calendars": [
+  {
+   "country": "IT",
+   "url": "https://scioperi.mit.gov.it/mit2/public/scioperi",
+   "ok": false,
+   "note": "HTTP 404"
+  },
+  {
+   "country": "IT",
+   "url": "https://www.commissionegaranziasciopero.it/calendario-scioperi/",
+   "ok": false,
+   "note": "HTTP 503"
+  },
+  {
+   "country": "IT",
+   "url": "https://www.sicurauto.it/news/traffico-e-viabilita/sciopero-trasporti-gennaio-2027-gli-stop-di-bus-treni-e-aerei/",
+   "ok": true,
+   "note": "press calendar: national strikes on 10, 15 and 19-20 January unchanged"
+  }
+ ],
+ "quick": {
+  "AL": {
+   "q": "protestë Tiranë 31 dhjetor 2026 Vit i Ri Kryeministria arrestuar plagosur",
+   "lang": "sq",
+   "found": "New Year's Eve protest, looked up in two further searches"
+  },
+  "AT": {
+   "q": "Österreich Demonstration Protest Streik 29. 30. 31. Dezember 2026 Wien Jänner 2027",
+   "lang": "de",
+   "found": "nothing on 29-31 Dec; 15 Dec march in Vienna had been missed"
+  },
+  "BA": {
+   "q": "protest Sarajevo sindikat trgovina 29. decembar 2026 neradni dan 2. januar Vlada FBiH štrajk",
+   "lang": "bs",
+   "found": "shop workers' protest held on 29 Dec"
+  },
+  "BE": {
+   "q": "Belgique manifestation grève 30 décembre 2026 janvier 2027 syndicats Cuba PTB 3 janvier Bruxelles",
+   "lang": "fr",
+   "found": "nothing held since 28 Dec; 3 Jan march stands"
+  },
+  "BG": {
+   "q": "протест стачка България 29 30 31 декември 2026 януари 2027 синдикати",
+   "lang": "bg",
+   "found": "nothing in the window; 1 Dec strike at the social security institute had been missed"
+  },
+  "CH": {
+   "q": "Schweiz Demonstration Streik 29. 30. 31. Dezember 2026 Kuba Protest Bern Zürich Genf Januar 2027",
+   "lang": "de",
+   "found": "rallies in Lausanne and Bern on 29 Dec"
+  },
+  "CY": {
+   "q": "Κύπρος διαμαρτυρία αμερικανική πρεσβεία Λευκωσία Κούβα 29 Δεκεμβρίου 2026 απεργία Ιανουάριος 2027 ΠΟΕΔ ΟΕΛΜΕΚ",
+   "lang": "el",
+   "found": "Cuba rally held in Nicosia on 29 Dec"
+  },
+  "CZ": {
+   "q": "demonstrace protest Praha velvyslanectví USA Kuba 29. prosince 2026 stávka leden 2027",
+   "lang": "cs",
+   "found": "small Cuba protests in Prague on 29 and 30 Dec"
+  },
+  "DE": {
+   "q": "Demonstration Kuba Berlin Hamburg 30. Dezember 2026 Teilnehmer Polizei Streik Januar 2027 Warnstreik",
+   "lang": "de",
+   "found": "no new Cuba day; Gen Z protests on 31 Dec found in follow-up searches"
+  },
+  "DK": {
+   "q": "demonstration Cuba København Aarhus Odense amerikanske ambassade 29. 30. december 2026 deltagere",
+   "lang": "da",
+   "found": "Cuba protests in Copenhagen and Aarhus on 29 Dec"
+  },
+  "EE": {
+   "q": "meeleavaldus streik protest Eesti 29. 30. 31. detsember 2026 jaanuar 2027",
+   "lang": "et",
+   "found": "nothing in the window"
+  },
+  "ES": {
+   "q": "huelga riders 1 de enero seguimiento CCOO; manifestación Cuba 29 30 31 diciembre 2026 España ciudades; huelga transporte 15 enero ratificada",
+   "lang": "es",
+   "found": "riders' second strike day on 1 Jan; transport strike not yet ratified"
+  },
+  "FI": {
+   "q": "mielenosoitus lakko Helsinki 29. 30. 31. joulukuuta 2026 tammikuu 2027 lakkovaroitus Kuuba",
+   "lang": "fi",
+   "found": "nothing beyond small calendar listings"
+  },
+  "FR": {
+   "q": "manifestation architectes 5 janvier 2027 grève SAMU Urgences 4 janvier 2027 manifestation samedi 2 janvier Cuba vie chère",
+   "lang": "fr",
+   "found": "architects' rally on 5 Jan; emergency doctors' strike from 4 Jan"
+  },
+  "GB": {
+   "q": "Cuba protests Glasgow Edinburgh Birmingham Leeds 29 December 2026 30 December rival protesters clash arrests next demonstration January",
+   "lang": "en",
+   "found": "Glasgow and Edinburgh on 29 Dec; national protest on 2 Jan"
+  },
+  "GR": {
+   "q": "συλλαλητήριο Κούβα 29 30 Δεκεμβρίου 2026 Θεσσαλονίκη Πάτρα πορεία συλλήψεις αγρότες μπλόκα Ιανουάριος 2027 απεργία",
+   "lang": "el",
+   "found": "Cuba rallies on 29 Dec"
+  },
+  "HR": {
+   "q": "prosvjed štrajk Zagreb 29. 30. 31. prosinca 2026 siječanj 2027 sindikati",
+   "lang": "hr",
+   "found": "nothing in the window"
+  },
+  "HU": {
+   "q": "fogorvosok tiltakozás december 29 30 2026 sztrájk tüntetés rendelők hány fogorvos csatlakozott",
+   "lang": "hu",
+   "found": "dentists' two-day action"
+  },
+  "IE": {
+   "q": "Ireland protest Cuba Dublin 29 30 31 December 2026 January 2027 national demonstration strike IFA",
+   "lang": "en",
+   "found": "nothing new; IFA rallies still postponed"
+  },
+  "IS": {
+   "q": "mótmæli verkfall Ísland desember 2026 janúar 2027 Kúba samstöðufundur",
+   "lang": "is",
+   "found": "nothing after 28 Dec"
+  },
+  "IT": {
+   "q": "presidio corteo sciopero 30 31 dicembre 2026 1 gennaio 2027 Cuba Sigonella Vicenza Roma 9 gennaio convocazione promotori",
+   "lang": "it",
+   "found": "more local Cuba rallies; 9 Jan stands"
+  },
+  "LT": {
+   "q": "protestas streikas mitingas Vilnius 2026 m. gruodžio 29 30 31 2027 sausio profsąjunga",
+   "lang": "lt",
+   "found": "nothing in the window"
+  },
+  "LV": {
+   "q": "protests pikets streiks Latvija 2026. gada decembris 29 30 31 2027. gada janvāris arodbiedrība",
+   "lang": "lv",
+   "found": "nothing in the window"
+  },
+  "MD": {
+   "q": "protest fermieri Chișinău 29 30 31 decembrie 2026 grevă ianuarie 2027 Forța Fermierilor",
+   "lang": "ro",
+   "found": "nothing after 28 Dec; no date"
+  },
+  "ME": {
+   "q": "protest štrajk Podgorica Crna Gora 29. 30. 31. decembar 2026 januar 2027",
+   "lang": "sr",
+   "found": "nothing after 21 Dec"
+  },
+  "MK": {
+   "q": "протест штрајк Скопје 29 30 31 декември 2026 јануари 2027 синдикат",
+   "lang": "mk",
+   "found": "nothing in the window; protests of 21 and 23 Dec had been missed"
+  },
+  "NL": {
+   "q": "demonstratie staking 29 30 31 december 2026 januari 2027 Cuba Den Haag Amsterdam schoonmakers FNV landelijke staking",
+   "lang": "nl",
+   "found": "train cleaners resume action on 4 Jan"
+  },
+  "NO": {
+   "q": "streik private barnehager 4. januar 2027 megling demonstrasjon Oslo 30. desember 2026",
+   "lang": "no",
+   "found": "kindergarten strike widens on 4 Jan"
+  },
+  "PL": {
+   "q": "protest manifestacja strajk 29 30 31 grudnia 2026 Warszawa styczeń 2027 rolnicy związki zapowiadają",
+   "lang": "pl",
+   "found": "only results from earlier years"
+  },
+  "PT": {
+   "q": "greve trabalhadores supermercados 31 dezembro 2026 SITESE APED adesão lojas concentração Porto Lisboa Cuba embaixada",
+   "lang": "pt",
+   "found": "strike call only, no outcome"
+  },
+  "RO": {
+   "q": "drumari CNAIR protest 30 decembrie 2026 Ziua Națională de Protest Guvern prefecturi participanți grevă",
+   "lang": "ro",
+   "found": "no report of the day; pay deal signed on 30 Dec"
+  },
+  "RS": {
+   "q": "protest štrajk Srbija 29. 30. 31. decembar 2026 studenti skup Beograd januar 2027",
+   "lang": "sr",
+   "found": "only results from January 2026 and earlier"
+  },
+  "SE": {
+   "q": "demonstration Kuba Uppsala Göteborg Stockholm 29 30 december 2026 strejk varsel januari 2027",
+   "lang": "sv",
+   "found": "calls for 29 and 30 Dec, no report of them"
+  },
+  "SI": {
+   "q": "protest shod stavka Ljubljana 29. 30. 31. december 2026 januar 2027 sindikat Kuba",
+   "lang": "sl",
+   "found": "nothing; a doctors' strike notice proved to be from 2024"
+  },
+  "SK": {
+   "q": "protest štrajk Slovensko Bratislava 29. 30. 31. decembra 2026 január 2027 zhromaždenie odbory",
+   "lang": "sk",
+   "found": "nothing in the window"
+  },
+  "TR": {
+   "q": "eylem protesto grev 29 30 31 Aralık 2026 asgari ücret KESK DİSK genel grev Ocak 2027 gözaltı Küba",
+   "lang": "tr",
+   "found": "KESK call for joint action from 4 Jan, no fixed date"
+  },
+  "UA": {
+   "q": "акція протесту мітинг Київ 29 30 31 грудня 2026 страйк січень 2027",
+   "lang": "uk",
+   "found": "only a template-like site, not used"
+  },
+  "XK": {
+   "q": "protestë grevë Prishtinë Kosovë 29 30 31 dhjetor 2026 janar 2027 sindikata",
+   "lang": "sq",
+   "found": "nothing in the window; 19 Dec march had been missed"
+  }
+ },
+ "candidates": [
+  {
+   "country": "GR",
+   "date": "2026-12-29",
+   "title": "Second day of Cuba marches",
+   "kind": "held",
+   "reach": "national",
+   "rule": "3+ cities, common call",
+   "searches": [
+    {
+     "q": "συλλαλητήριο Κούβα 29 30 Δεκεμβρίου 2026 Θεσσαλονίκη Πάτρα πορεία συλλήψεις αγρότες μπλόκα Ιανουάριος 2027 απεργία",
+     "lang": "el"
+    },
+    {
+     "q": "πορεία αμερικανικό προξενείο Θεσσαλονίκη Κούβα 29 Δεκεμβρίου συγκεντρώσεις πόλεις Πάτρα Καβάλα Καλαμάτα άτομα ΕΛΑΣ",
+     "lang": "el"
+    },
+    {
+     "q": "συγκέντρωση αλληλεγγύη Κούβα Τρίτη 29 Δεκεμβρίου πραγματοποιήθηκε Πάτρα Βόλος Λάρισα Ηράκλειο Χανιά Εργατικό Κέντρο",
+     "lang": "el"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.ertnews.gr/roi-idiseon/thessaloniki-sygkentroseis-allileggyis-stin-kouva-simera-kai-ayrio-sto-kentro-tis-polis/",
+     "ok": true
+    },
+    {
+     "url": "https://902.gr/eidisi/ergatiki-taxi/436070/me-kinitopoiiseis-somateia-kai-foreis-apaitoyn-kato-ta-heria-apo-tin",
+     "ok": true
+    },
+    {
+     "url": "https://dete.gr/patra-megali-antapokrisi-sti-sygkentrosi-sybarastasis-pros-tin-kouva-ti-eipe-o-d-marmoutas-ston-max-ichitiko/",
+     "ok": true
+    },
+    {
+     "url": "https://www.agrinionews.gr/agrinio-sygkentrosi-allilengyis-tou-ergatikou-kentrou-gia-ton-lao-tis-kouvas/",
+     "ok": true
+    },
+    {
+     "url": "https://www.theopinion.gr/thessaloniki-makedonia/thessaloniki-stoys-dromoys-gia-deyteri-imera-kata-tis-amerikanikis-epithesis-stin-koyva-foto-video/",
+     "ok": false
+    }
+   ],
+   "outcome": "added event",
+   "answers": {
+    "what": "ok",
+    "size": "gap",
+    "who": "ok",
+    "demands": "ok",
+    "why": "ok",
+    "next": "gap",
+    "response": "gap"
+   },
+   "gaps": [
+    "count only for Patras, from one local outlet",
+    "no next date and no government reply found"
+   ]
+  },
+  {
+   "country": "GR",
+   "date": "2026-12-28",
+   "title": "Cuba marches: follow-up",
+   "kind": "held",
+   "reach": "national",
+   "rule": "3+ cities, common call",
+   "searches": [
+    {
+     "q": "συλλαλητήριο Κούβα 29 30 Δεκεμβρίου 2026 Θεσσαλονίκη Πάτρα πορεία συλλήψεις αγρότες μπλόκα Ιανουάριος 2027 απεργία",
+     "lang": "el"
+    },
+    {
+     "q": "πορεία αμερικανικό προξενείο Θεσσαλονίκη Κούβα 29 Δεκεμβρίου συγκεντρώσεις πόλεις Πάτρα Καβάλα Καλαμάτα άτομα ΕΛΑΣ",
+     "lang": "el"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.ertnews.gr/roi-idiseon/thessaloniki-sygkentroseis-allileggyis-stin-kouva-simera-kai-ayrio-sto-kentro-tis-polis/",
+     "ok": true
+    },
+    {
+     "url": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba",
+     "ok": true
+    },
+    {
+     "url": "https://ikoinonia.gr/kouva-mazikes-poreies-allilengyis-synechizontai-oi-kinitopoiiseis-se-oli-ti-chora/",
+     "ok": true
+    }
+   ],
+   "outcome": "no change: figures on file confirmed",
+   "answers": {
+    "what": "ok",
+    "size": "gap",
+    "who": "ok",
+    "demands": "ok",
+    "why": "ok",
+    "next": "ok",
+    "response": "gap"
+   },
+   "gaps": [
+    "no national count"
+   ]
+  },
+  {
+   "country": "GB",
+   "date": "2027-01-02",
+   "title": "National Cuba protest in London, rallies in other cities",
+   "kind": "announced",
+   "reach": "national",
+   "rule": "3+ cities, common call",
+   "searches": [
+    {
+     "q": "London protest Cuba Saturday 2 January 2027 Stop the War Coalition national demonstration Cuba Solidarity Campaign",
+     "lang": "en"
+    },
+    {
+     "q": "Cuba protests Glasgow Edinburgh Birmingham Leeds 29 December 2026 30 December rival protesters clash arrests next demonstration January",
+     "lang": "en"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://cuba-solidarity.org.uk/events/625/national-protest-hands-off-cuba---saturday-2-january-1-230pm",
+     "ok": true
+    },
+    {
+     "url": "https://cuba-solidarity.org.uk/news/article/4758/hands-off-cuba-emergency-protests",
+     "ok": true
+    },
+    {
+     "url": "https://www.stopwar.org.uk/events/",
+     "ok": true
+    },
+    {
+     "url": "https://www.theguardian.com/world/cuba",
+     "ok": false
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/topics/c8nq32jw8r1t",
+     "ok": false
+    }
+   ],
+   "outcome": "set nextDate",
+   "answers": {
+    "what": "ok",
+    "size": "n/a",
+    "who": "ok",
+    "demands": "ok",
+    "why": "ok",
+    "next": "ok",
+    "response": "ok"
+   },
+   "gaps": []
+  },
+  {
+   "country": "GB",
+   "date": "2026-12-28",
+   "title": "Cuba protests: follow-up",
+   "kind": "held",
+   "reach": "national",
+   "rule": "3+ cities, common call",
+   "searches": [
+    {
+     "q": "Cuba protests Glasgow Edinburgh Birmingham Leeds 29 December 2026 30 December rival protesters clash arrests next demonstration January",
+     "lang": "en"
+    },
+    {
+     "q": "Birmingham Leeds Newcastle Liverpool protest Cuba Tuesday 29 December 2026 gathered hundreds",
+     "lang": "en"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba",
+     "ok": true
+    },
+    {
+     "url": "https://www.yahoo.com/news/world/articles/rival-protesters-clash-uk-demonstrations-090413706.html",
+     "ok": true
+    },
+    {
+     "url": "https://www.theguardian.com/world/cuba",
+     "ok": false
+    }
+   ],
+   "outcome": "no change",
+   "answers": {
+    "what": "ok",
+    "size": "gap",
+    "who": "ok",
+    "demands": "ok",
+    "why": "ok",
+    "next": "ok",
+    "response": "ok"
+   },
+   "gaps": [
+    "no crowd count"
+   ]
+  },
+  {
+   "country": "GB",
+   "date": "2026-12-29",
+   "title": "Further Cuba protests: Glasgow and Edinburgh",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local: called in eight cities, but reports found only from two, both in Scotland",
+   "searches": [
+    {
+     "q": "Cuba protests Glasgow Edinburgh Birmingham Leeds 29 December 2026 30 December rival protesters clash arrests next demonstration January",
+     "lang": "en"
+    },
+    {
+     "q": "Birmingham Leeds Newcastle Liverpool protest Cuba Tuesday 29 December 2026 gathered hundreds",
+     "lang": "en"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.yahoo.com/news/world/articles/rival-protesters-clash-uk-demonstrations-090413706.html",
+     "ok": true
+    },
+    {
+     "url": "https://news.stv.tv/west-central/rival-protesters-clash-during-glasgow-demonstrations-over-cuba-after-trump-airstrikes",
+     "ok": true
+    }
+   ],
+   "outcome": "added event"
+  },
+  {
+   "country": "FR",
+   "date": "2027-01-04",
+   "title": "Open-ended strike by emergency doctors",
+   "kind": "announced",
+   "reach": "national",
+   "rule": "strike nationwide (one sector)",
+   "searches": [
+    {
+     "q": "manifestation architectes 5 janvier 2027 grève SAMU Urgences 4 janvier 2027 manifestation samedi 2 janvier Cuba vie chère",
+     "lang": "fr"
+    },
+    {
+     "q": "Samu-Urgences de France grève illimitée 4 janvier 2027 préavis urgences revendications ministre Santé",
+     "lang": "fr"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.franceinfo.fr/sante/hopital/urgences-et-samu/le-syndicat-samu-urgences-de-france-appelle-les-urgentistes-a-la-greve-a-partir-du-4-janvier-pour-obtenir-plus-de-moyens_8351060.html",
+     "ok": true
+    }
+   ],
+   "outcome": "set nextDate",
+   "answers": {
+    "what": "ok",
+    "size": "n/a",
+    "who": "ok",
+    "demands": "ok",
+    "why": "ok",
+    "next": "ok",
+    "response": "gap"
+   },
+   "gaps": [
+    "no ministry reply to the strike call found"
+   ]
+  },
+  {
+   "country": "FR",
+   "date": "2026-12-28",
+   "title": "Cuba rallies: follow-up",
+   "kind": "held",
+   "reach": "national",
+   "rule": "3+ cities, common call",
+   "searches": [
+    {
+     "q": "manifestation architectes 5 janvier 2027 grève SAMU Urgences 4 janvier 2027 manifestation samedi 2 janvier Cuba vie chère",
+     "lang": "fr"
+    },
+    {
+     "q": "manifestation Cuba 29 30 décembre 2026 2 janvier 2027 Paris Marseille Lyon Toulouse rassemblement préfecture appel national PCF",
+     "lang": "fr"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba",
+     "ok": true
+    }
+   ],
+   "outcome": "no change",
+   "answers": {
+    "what": "ok",
+    "size": "gap",
+    "who": "ok",
+    "demands": "ok",
+    "why": "ok",
+    "next": "ok",
+    "response": "gap"
+   },
+   "gaps": [
+    "no official count",
+    "no reply to the protesters found"
+   ]
+  },
+  {
+   "country": "FR",
+   "date": "2027-01-21",
+   "title": "CGT industry federations' strike call and Marseille march",
+   "kind": "announced",
+   "reach": "national",
+   "rule": "strike nationwide (one sector)",
+   "searches": [
+    {
+     "q": "manifestation grève appel janvier 2027 journée de mobilisation intersyndicale 31 décembre 2026",
+     "lang": "fr"
+    },
+    {
+     "q": "CGT métallurgie fédérations industrie 21 janvier 2027 manifestation Marseille grève appel",
+     "lang": "fr"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.cgt.fr/mobilisations",
+     "ok": false
+    },
+    {
+     "url": "https://ftm-cgt.fr/",
+     "ok": true
+    }
+   ],
+   "outcome": "dropped: only a local events listing mentions it; the union site opened does not. Look again next run",
+   "answers": {
+    "what": "ok",
+    "size": "ok",
+    "who": "ok",
+    "demands": "ok",
+    "why": "ok",
+    "next": "ok",
+    "response": "ok"
+   },
+   "gaps": []
+  },
+  {
+   "country": "FR",
+   "date": "2027-01-05",
+   "title": "Architects' rally in Paris",
+   "kind": "announced",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "manifestation architectes 5 janvier 2027 grève SAMU Urgences 4 janvier 2027 manifestation samedi 2 janvier Cuba vie chère",
+     "lang": "fr"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.batiactu.com/edito/intersyndicale-architectes-monte-au-front-avec-manifestation-84718.php",
+     "ok": false
+    }
+   ],
+   "outcome": "dropped: trade-press article refused automated reading; not confirmed by a page we could open"
+  },
+  {
+   "country": "FR",
+   "date": "2027-01-07",
+   "title": "School support staff strike, Seine-Saint-Denis",
+   "kind": "announced",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "manifestation architectes 5 janvier 2027 grève SAMU Urgences 4 janvier 2027 manifestation samedi 2 janvier Cuba vie chère",
+     "lang": "fr"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.sudeducation93.org/appel-intersyndical-a-la-greve-des-vies-scolaires-le-7-janvier-2027/",
+     "ok": false
+    }
+   ],
+   "outcome": "dropped: one department; the call could not be opened"
+  },
+  {
+   "country": "DE",
+   "date": "2027-01-16",
+   "title": "Gen Z regelt protest day in 70 cities",
+   "kind": "announced",
+   "reach": "national",
+   "rule": "3+ cities, common call",
+   "searches": [
+    {
+     "q": "Gen Z regelt 16. Januar 2027 bundesweiter Protesttag Städte Wehrpflicht Demo Bericht",
+     "lang": "de"
+    },
+    {
+     "q": "\"Gen Z\" Demos Silvester Leipzig Stuttgart Hamburg Nürnberg dpa Polizei Teilnehmer zdfheute tagesschau \"16. Januar\"",
+     "lang": "de"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://genz-regelt.de/en/",
+     "ok": true
+    },
+    {
+     "url": "https://www.infranken.de/ueberregional/newsticker-national/panorama/hunderte-bei-jugendprotesten-zu-silvester-art-6422170",
+     "ok": true
+    },
+    {
+     "url": "https://www.tagesschau.de/suche?searchText=gen+z+regelt",
+     "ok": false
+    }
+   ],
+   "outcome": "set nextDate",
+   "answers": {
+    "what": "ok",
+    "size": "n/a",
+    "who": "ok",
+    "demands": "ok",
+    "why": "ok",
+    "next": "ok",
+    "response": "gap"
+   },
+   "gaps": [
+    "no government reply found"
+   ]
+  },
+  {
+   "country": "DE",
+   "date": "2026-12-31",
+   "title": "New Year's Eve youth protests",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local: separate local calls; the national initiative distanced itself",
+   "searches": [
+    {
+     "q": "\"Gen Z\" Demos Silvester Leipzig Stuttgart Hamburg Nürnberg dpa Polizei Teilnehmer zdfheute tagesschau \"16. Januar\"",
+     "lang": "de"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.infranken.de/ueberregional/newsticker-national/panorama/hunderte-bei-jugendprotesten-zu-silvester-art-6422170",
+     "ok": true
+    },
+    {
+     "url": "https://www.berliner-zeitung.de/article/gen-z-demo-in-leipzig-knapp-1000-statt-2500-teilnehmer-10749001",
+     "ok": true
+    },
+    {
+     "url": "https://ms-aktuell.de/welt/gen-z-proteste-31-12-2026/",
+     "ok": false
+    }
+   ],
+   "outcome": "added event"
+  },
+  {
+   "country": "DE",
+   "date": "2026-12-28",
+   "title": "Cuba rallies: follow-up",
+   "kind": "held",
+   "reach": "national",
+   "rule": "3+ cities, common call",
+   "searches": [
+    {
+     "q": "Demonstration Kuba Berlin Hamburg 30. Dezember 2026 Teilnehmer Polizei Streik Januar 2027 Warnstreik",
+     "lang": "de"
+    },
+    {
+     "q": "Kuba Demonstration Januar 2027 bundesweit Aufruf Samstag 2. Januar 9. Januar Cuba Sí Netzwerk Cuba",
+     "lang": "de"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.tagesschau.de/suche?searchText=gen+z+regelt",
+     "ok": false
+    },
+    {
+     "url": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba",
+     "ok": true
+    }
+   ],
+   "outcome": "no change: no new national date",
+   "answers": {
+    "what": "ok",
+    "size": "gap",
+    "who": "ok",
+    "demands": "ok",
+    "why": "ok",
+    "next": "ok",
+    "response": "gap"
+   },
+   "gaps": [
+    "no national count",
+    "no reply found"
+   ]
+  },
+  {
+   "country": "ES",
+   "date": "2027-01-01",
+   "title": "Riders' strike, second day",
+   "kind": "held",
+   "reach": "national",
+   "rule": "strike nationwide",
+   "searches": [
+    {
+     "q": "huelga riders 1 de enero seguimiento CCOO; manifestación Cuba 29 30 31 diciembre 2026 España ciudades; huelga transporte 15 enero ratificada",
+     "lang": "es"
+    },
+    {
+     "q": "riders huelga Año Nuevo 1 enero 2027 seguimiento Glovo Uber Eats Just Eat sanciones CCOO 31 diciembre",
+     "lang": "es"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.publico.es/economia/sindicatos-convocan-repartidores-segundo-dia-huelga-delivery-ano-nuevo.html",
+     "ok": true
+    },
+    {
+     "url": "https://business-people.es/empleo/45-000-riders-arrancan-2027-con-una-nueva-huelga/",
+     "ok": true
+    },
+    {
+     "url": "https://www.eleconomista.es/retail-consumo/noticias/14041566/12/26/los-riders-encaran-la-segunda-huelga-del-delivery-en-ano-nuevo.html",
+     "ok": false
+    }
+   ],
+   "outcome": "added event (strike starts today; outcome to look up next run)",
+   "answers": {
+    "what": "ok",
+    "size": "gap",
+    "who": "ok",
+    "demands": "ok",
+    "why": "ok",
+    "next": "ok",
+    "response": "gap"
+   },
+   "gaps": [
+    "participation not known yet",
+    "no company reply found"
+   ]
+  },
+  {
+   "country": "ES",
+   "date": "2027-01-15",
+   "title": "Indefinite strike of lorry and bus drivers",
+   "kind": "announced",
+   "reach": "national",
+   "rule": "strike nationwide (one sector)",
+   "searches": [
+    {
+     "q": "huelga riders 1 de enero seguimiento CCOO; manifestación Cuba 29 30 31 diciembre 2026 España ciudades; huelga transporte 15 enero ratificada",
+     "lang": "es"
+    },
+    {
+     "q": "huelga indefinida transporte 15 enero 2027 conductores autobús camiones coeficientes reductores sindicatos ratifican convocatoria registro últimas noticias",
+     "lang": "es"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.todoalicante.es/english/transport-workers-call-christmas-20261216011229-nt.html",
+     "ok": true
+    },
+    {
+     "url": "https://www.eldiario.es/economia/transportistas-anuncian-huelga-15-enero-retraso-dictamen-jubilacion-anticipada_1_13740789.html",
+     "ok": true
+    }
+   ],
+   "outcome": "set nextDate",
+   "answers": {
+    "what": "ok",
+    "size": "n/a",
+    "who": "ok",
+    "demands": "ok",
+    "why": "ok",
+    "next": "ok",
+    "response": "ok"
+   },
+   "gaps": [
+    "ratification by each union still pending"
+   ]
+  },
+  {
+   "country": "ES",
+   "date": "2026-12-28",
+   "title": "Cuba rallies: follow-up",
+   "kind": "held",
+   "reach": "national",
+   "rule": "3+ cities, common call",
+   "searches": [
+    {
+     "q": "huelga riders 1 de enero seguimiento CCOO; manifestación Cuba 29 30 31 diciembre 2026 España ciudades; huelga transporte 15 enero ratificada",
+     "lang": "es"
+    },
+    {
+     "q": "manifestación Cuba embajada Estados Unidos enero 2027 convocatoria nacional Madrid Barcelona \"enero\" Sumar IU Podemos",
+     "lang": "es"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.eldiario.es/madrid/cientos-personas-denuncian-madrid-ataque-estados-unidos-cuba-acto-agresion-imperialista_1_13763157.html",
+     "ok": true
+    },
+    {
+     "url": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba",
+     "ok": true
+    }
+   ],
+   "outcome": "no change: no next date found",
+   "answers": {
+    "what": "ok",
+    "size": "gap",
+    "who": "ok",
+    "demands": "ok",
+    "why": "ok",
+    "next": "gap",
+    "response": "gap"
+   },
+   "gaps": [
+    "no national count, no next date, no reply found"
+   ]
+  },
+  {
+   "country": "IT",
+   "date": "2027-01-09",
+   "title": "National demonstration in Rome over Cuba",
+   "kind": "announced",
+   "reach": "national",
+   "rule": "capital, national organisers",
+   "searches": [
+    {
+     "q": "presidio corteo sciopero 30 31 dicembre 2026 1 gennaio 2027 Cuba Sigonella Vicenza Roma 9 gennaio convocazione promotori",
+     "lang": "it"
+    },
+    {
+     "q": "Cuba manifestazione nazionale Roma 9 gennaio 2027 chi promuove Cgil Potere al Popolo Italia-Cuba piattaforma richieste corteo",
+     "lang": "it"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/le-piazze-italiane-si-mobilitano-per-cuba.-tensioni-a-firenze-contestata-la-delegazione-pd_21be016d-9556-4165-a012-729748968bf2.html",
+     "ok": true
+    },
+    {
+     "url": "https://www.cobas-scuola-pisa.it/no-allaggressione-a-cuba-difendere-la-sovranita-cubana-dallingerenza-usa-9-gennaio-manifestazione-nazionale-a-roma/",
+     "ok": true
+    },
+    {
+     "url": "https://www.usb.it/index.html",
+     "ok": true
+    }
+   ],
+   "outcome": "updated nextFor: callers and demands found",
+   "answers": {
+    "what": "ok",
+    "size": "n/a",
+    "who": "ok",
+    "demands": "ok",
+    "why": "ok",
+    "next": "ok",
+    "response": "gap"
+   },
+   "gaps": [
+    "no government reply found"
+   ]
+  },
+  {
+   "country": "IT",
+   "date": "2026-12-28",
+   "title": "Cuba protests: follow-up",
+   "kind": "held",
+   "reach": "national",
+   "rule": "3+ cities, common call",
+   "searches": [
+    {
+     "q": "presidio corteo sciopero 30 31 dicembre 2026 1 gennaio 2027 Cuba Sigonella Vicenza Roma 9 gennaio convocazione promotori",
+     "lang": "it"
+    },
+    {
+     "q": "Cuba manifestazione nazionale Roma 9 gennaio 2027 chi promuove Cgil Potere al Popolo Italia-Cuba piattaforma richieste corteo",
+     "lang": "it"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/le-piazze-italiane-si-mobilitano-per-cuba.-tensioni-a-firenze-contestata-la-delegazione-pd_21be016d-9556-4165-a012-729748968bf2.html",
+     "ok": true
+    },
+    {
+     "url": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba",
+     "ok": true
+    }
+   ],
+   "outcome": "no change",
+   "answers": {
+    "what": "ok",
+    "size": "gap",
+    "who": "ok",
+    "demands": "ok",
+    "why": "ok",
+    "next": "ok",
+    "response": "gap"
+   },
+   "gaps": [
+    "no police count"
+   ]
+  },
+  {
+   "country": "IT",
+   "date": "2026-12-29",
+   "title": "March to the US base in Vicenza",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "presidio corteo sciopero 30 31 dicembre 2026 1 gennaio 2027 Cuba Sigonella Vicenza Roma 9 gennaio convocazione promotori",
+     "lang": "it"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.stripes.com/branches/army/2026-12-30/vicenza-italy-protest-us-army-base-cuba-strikes-23903285.html",
+     "ok": true
+    }
+   ],
+   "outcome": "added event"
+  },
+  {
+   "country": "IT",
+   "date": "2027-01-02",
+   "title": "Regional rally at Camp Darby, Pisa",
+   "kind": "announced",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "Pisa Camp Darby protesta Cuba 2 gennaio 3 gennaio 2027 manifestazione base Usa",
+     "lang": "it"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.pisatoday.it/cronaca/protesta-attacco-usa-cuba-manifestazione-pisa-camp-darby-2-gennaio-2026.html",
+     "ok": false
+    }
+   ],
+   "outcome": "not added: regional date; the national date of 9 January keeps nextDate"
+  },
+  {
+   "country": "SE",
+   "date": "2027-01-02",
+   "title": "Cuba rallies in six cities",
+   "kind": "announced",
+   "reach": "national",
+   "rule": "3+ cities, common call",
+   "searches": [
+    {
+     "q": "demonstration Kuba Uppsala Göteborg Stockholm 29 30 december 2026 strejk varsel januari 2027",
+     "lang": "sv"
+    },
+    {
+     "q": "Uppsala Stora torget Kuba manifestation 29 december 2026 deltagare UNT Göteborg Brunnsparken 30 december",
+     "lang": "sv"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://svensk-kubanska.se/svensk-kubanska-foreningen/demonstrera-mot-usas-attack-mot-kuba/",
+     "ok": true
+    },
+    {
+     "url": "https://www.reuters.com/world/europe/",
+     "ok": false
+    }
+   ],
+   "outcome": "set nextDate",
+   "answers": {
+    "what": "ok",
+    "size": "n/a",
+    "who": "ok",
+    "demands": "ok",
+    "why": "ok",
+    "next": "ok",
+    "response": "gap"
+   },
+   "gaps": [
+    "no government reply found"
+   ]
+  },
+  {
+   "country": "SE",
+   "date": "2026-12-28",
+   "title": "Cuba demonstrations: follow-up",
+   "kind": "held",
+   "reach": "national",
+   "rule": "3+ cities, common call",
+   "searches": [
+    {
+     "q": "demonstration Kuba Uppsala Göteborg Stockholm 29 30 december 2026 strejk varsel januari 2027",
+     "lang": "sv"
+    },
+    {
+     "q": "Uppsala Stora torget Kuba manifestation 29 december 2026 deltagare UNT Göteborg Brunnsparken 30 december",
+     "lang": "sv"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://svensk-kubanska.se/svensk-kubanska-foreningen/demonstrera-mot-usas-attack-mot-kuba/",
+     "ok": true
+    },
+    {
+     "url": "https://www.reuters.com/world/europe/",
+     "ok": false
+    }
+   ],
+   "outcome": "no change",
+   "answers": {
+    "what": "ok",
+    "size": "gap",
+    "who": "ok",
+    "demands": "ok",
+    "why": "ok",
+    "next": "ok",
+    "response": "gap"
+   },
+   "gaps": [
+    "turnout only for Malmö",
+    "no reply found"
+   ]
+  },
+  {
+   "country": "SE",
+   "date": "2026-12-29",
+   "title": "Cuba rally in Uppsala (Gothenburg on 30 December)",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "demonstration Kuba Uppsala Göteborg Stockholm 29 30 december 2026 strejk varsel januari 2027",
+     "lang": "sv"
+    },
+    {
+     "q": "Uppsala Stora torget Kuba manifestation 29 december 2026 deltagare UNT Göteborg Brunnsparken 30 december",
+     "lang": "sv"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://svensk-kubanska.se/svensk-kubanska-foreningen/demonstrera-mot-usas-attack-mot-kuba/",
+     "ok": true
+    }
+   ],
+   "outcome": "not added: no report that it took place"
+  },
+  {
+   "country": "RO",
+   "date": "2026-12-30",
+   "title": "Road workers' national protest day: outcome",
+   "kind": "announced",
+   "reach": "national",
+   "rule": "3+ cities, common call",
+   "searches": [
+    {
+     "q": "drumari CNAIR protest 30 decembrie 2026 Ziua Națională de Protest Guvern prefecturi participanți grevă",
+     "lang": "ro"
+    },
+    {
+     "q": "drumarii au protestat miercuri 30 decembrie Guvern Ministerul Transporturilor indexare Sindicatul Elie Radu ianuarie grevă generală",
+     "lang": "ro"
+    },
+    {
+     "q": "drumarii protest 29 decembrie 30 decembrie 2026 Ministerul Finanțelor Guvern pichetare drumari agerpres suspendat protest acord semnat",
+     "lang": "ro"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.stiripesurse.ro/drumarii-au-castigat-lupta-pentru-salarii-dupa-zile-de-proteste-cnair-a-semnat-indexarea-cu-730_3948170",
+     "ok": true
+    },
+    {
+     "url": "https://economedia.ro/primele-exceptii-de-la-inghetari-salariile-de-baza-ale-angajatilor-cnair-vor-fi-indexate-cu-inflatia-dupa-protestele-din-ultimele-zile.html",
+     "ok": true
+    },
+    {
+     "url": "https://www.reuters.com/world/europe/",
+     "ok": false
+    }
+   ],
+   "outcome": "no event added: no report that the day took place; pay deal signed the same day; nextDate removed",
+   "answers": {
+    "what": "gap",
+    "size": "gap",
+    "who": "ok",
+    "demands": "ok",
+    "why": "ok",
+    "next": "n/a",
+    "response": "ok"
+   },
+   "gaps": [
+    "whether pickets were held on 30 December is unknown"
+   ]
+  },
+  {
+   "country": "RO",
+   "date": "2026-12-29",
+   "title": "Road workers outside the government",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "drumari CNAIR protest 30 decembrie 2026 Ziua Națională de Protest Guvern prefecturi participanți grevă",
+     "lang": "ro"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://dcbusiness.ro/banii-exista-dar-salariile-raman-inghetate-drumarii-merg-astazi-la-guvern_704292.html",
+     "ok": true
+    }
+   ],
+   "outcome": "added event, from a pre-event notice"
+  },
+  {
+   "country": "RO",
+   "date": "2026-12-28",
+   "title": "Road workers at the Finance Ministry: follow-up",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "drumari CNAIR protest 30 decembrie 2026 Ziua Națională de Protest Guvern prefecturi participanți grevă",
+     "lang": "ro"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.stiripesurse.ro/drumarii-au-castigat-lupta-pentru-salarii-dupa-zile-de-proteste-cnair-a-semnat-indexarea-cu-730_3948170",
+     "ok": true
+    }
+   ],
+   "outcome": "no change to the event; pay deal noted in the summary"
+  },
+  {
+   "country": "PT",
+   "date": "2026-12-31",
+   "title": "Second retail strike day",
+   "kind": "held",
+   "reach": "national",
+   "rule": "strike nationwide (one sector)",
+   "searches": [
+    {
+     "q": "greve trabalhadores supermercados 31 dezembro 2026 SITESE APED adesão lojas concentração Porto Lisboa Cuba embaixada",
+     "lang": "pt"
+    },
+    {
+     "q": "SITESE greve 31 dezembro 2026 trabalhadores distribuição Lusa noticiasaominuto observador",
+     "lang": "pt"
+    },
+    {
+     "q": "greve trabalhadores comércio retalho 31 de dezembro CESP SITESE balanço hipermercados fecho passagem de ano 2026 publico.pt dn.pt rtp.pt",
+     "lang": "pt"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://sitese.pt/2026/12/15/sitese-declara-greve-nas-empresas-de-distribuicao-a-24-e-31-de-dezembro/",
+     "ok": true
+    },
+    {
+     "url": "https://www.cgtp.pt/accao-e-luta",
+     "ok": true
+    },
+    {
+     "url": "https://www.publico.pt/greve",
+     "ok": false
+    }
+   ],
+   "outcome": "added event, from a pre-event notice",
+   "answers": {
+    "what": "ok",
+    "size": "gap",
+    "who": "ok",
+    "demands": "ok",
+    "why": "ok",
+    "next": "gap",
+    "response": "gap"
+   },
+   "gaps": [
+    "no report or participation figure for the day",
+    "no next date",
+    "no employer reply found"
+   ]
+  },
+  {
+   "country": "PT",
+   "date": "2026-12-30",
+   "title": "CGTP rally over Cuba, Lisbon and Porto",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "greve trabalhadores supermercados 31 dezembro 2026 SITESE APED adesão lojas concentração Porto Lisboa Cuba embaixada",
+     "lang": "pt"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://cgtp.pt/informacao/comunicacao-sindical/23035-protesto-fim-a-agressao-dos-eua-a-cuba-cuba-tem-o-direito-a-viver-em-paz",
+     "ok": true
+    }
+   ],
+   "outcome": "added event"
+  },
+  {
+   "country": "PT",
+   "date": "2026-12-28",
+   "title": "Cuba rally in Lisbon: follow-up",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "greve trabalhadores supermercados 31 dezembro 2026 SITESE APED adesão lojas concentração Porto Lisboa Cuba embaixada",
+     "lang": "pt"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://cgtp.pt/informacao/comunicacao-sindical/23035-protesto-fim-a-agressao-dos-eua-a-cuba-cuba-tem-o-direito-a-viver-em-paz",
+     "ok": true
+    }
+   ],
+   "outcome": "no change"
+  },
+  {
+   "country": "HU",
+   "date": "2026-12-29",
+   "title": "Dentists' two-day stoppage",
+   "kind": "held",
+   "reach": "national",
+   "rule": "strike nationwide (one sector)",
+   "searches": [
+    {
+     "q": "fogorvosok tiltakozás december 29 30 2026 sztrájk tüntetés rendelők hány fogorvos csatlakozott",
+     "lang": "hu"
+    },
+    {
+     "q": "fogorvosok demonstráció lezajlott december 30 Poncz Róbert részvétel rendelők zárva miniszter reakció",
+     "lang": "hu"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://index.hu/belfold/2026/12/30/fogorvos-demonstracio-ellatas-problemak-fogaszat-finanszirozas-hegedus-zsolt",
+     "ok": true
+    },
+    {
+     "url": "https://vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/fogorvos-sztrajk-orszagszerte-egeszsegugy-finanszirozas",
+     "ok": true
+    },
+    {
+     "url": "https://hiros.hu/a-bacs-kiskun-varmegyei-fogorvosok-kozel-40-szazaleka-csatlakozott-a-demonstraciohoz/",
+     "ok": false
+    },
+    {
+     "url": "https://www.reuters.com/world/europe/",
+     "ok": false
+    }
+   ],
+   "outcome": "added event; country moved to watch (national press describes it as nationwide)",
+   "answers": {
+    "what": "ok",
+    "size": "gap",
+    "who": "ok",
+    "demands": "ok",
+    "why": "ok",
+    "next": "ok",
+    "response": "ok"
+   },
+   "gaps": [
+    "no count of practices that closed"
+   ]
+  },
+  {
+   "country": "BG",
+   "date": "2026-12-01",
+   "title": "Warning strike at the social security institute (missed by earlier runs)",
+   "kind": "held",
+   "reach": "national",
+   "rule": "3+ cities, common call",
+   "searches": [
+    {
+     "q": "протест стачка България 29 30 31 декември 2026 януари 2027 синдикати",
+     "lang": "bg"
+    },
+    {
+     "q": "НОИ предупредителна стачка 1 декември 2026 Подкрепа служители цялата страна БТА",
+     "lang": "bg"
+    },
+    {
+     "q": "КНСБ национален протест решение 22 декември 2026 януари бюджет дата протест Подкрепа НОИ стачка",
+     "lang": "bg"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://novini247.com/novini/slujiteli-na-noi-v-tsyalata-strana-izlyazoha-na-stachka-za-po-visoki-zaplati_11444221.html",
+     "ok": true
+    },
+    {
+     "url": "https://paragraf.bg/stachka-v-noi-sluzhitelite-iskat-po-350-evro-kam-zaplatite/",
+     "ok": true
+    },
+    {
+     "url": "https://www.bta.bg/bg/news/bulgaria/1258049-sluzhiteli-na-natsionalniya-osiguritelen-institut-v-sofiya-stachkuvat-s-iskaniya",
+     "ok": false
+    },
+    {
+     "url": "https://www.bta.bg/bg/news/bulgaria/1258269-chlenove-na-sas-podkrepa-v-noi-vratsa-protestiraha-sreshtu-niskoto-zaplashtane",
+     "ok": false
+    },
+    {
+     "url": "https://www.bta.bg/bg/news/bulgaria/regional-news/oblast-varna/1258282-sluzhitelite-na-noi-vav-varna-poiskaha-dostoyni-zaplati-i-uvazhenie-kam-truda-im",
+     "ok": false
+    }
+   ],
+   "outcome": "added event; country moved to watch",
+   "answers": {
+    "what": "ok",
+    "size": "gap",
+    "who": "ok",
+    "demands": "ok",
+    "why": "ok",
+    "next": "ok",
+    "response": "ok"
+   },
+   "gaps": [
+    "participation not reported; BTA city reports seen only in search results"
+   ]
+  },
+  {
+   "country": "AL",
+   "date": "2026-12-31",
+   "title": "New Year's Eve protest in Tirana",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local: one city, no turnout",
+   "searches": [
+    {
+     "q": "protestë Tiranë 31 dhjetor 2026 Vit i Ri Kryeministria arrestuar plagosur",
+     "lang": "sq"
+    },
+    {
+     "q": "Policia Tiranë protesta 1 janar shoqëruar në komisariat kapsolla të lënduar efektivë protesta Sheshi Skënderbej mesnatë bilanci",
+     "lang": "sq"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://top-channel.tv/2026/12/31/live-incidentet-e-para-ne-protesten-e-nates-se-vitit-te-ri-policia-krijon-kordon-mes-protestuesve-dhe-qytetareve-qe-festojne-shoqerohen-dy-persona/",
+     "ok": true
+    },
+    {
+     "url": "https://euronews.al/tensione-ne-protesten-e-nates-se-vitit-te-ri-ne-tirane-policia-ndan-protestuesit-nga-qytetaret-qe-festojne-raportohen-shoqerime/",
+     "ok": true
+    },
+    {
+     "url": "https://javanews.al/pershkallezohet-protesta-para-kryeministrise-fishekzjarre-drejt-godines-policia-nderhyn-me-uje-me-presion/",
+     "ok": true
+    }
+   ],
+   "outcome": "added event"
+  },
+  {
+   "country": "AT",
+   "date": "2026-12-15",
+   "title": "Vienna march against city cuts (missed by earlier runs)",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "Wien Demonstration Kürzungen Kultur Soziales 15. Dezember 2026 Teilnehmer Polizei ORF; Graz Demo steiermarkretten 12. Dezember 2026 Teilnehmer",
+     "lang": "de"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://wien.orf.at/stories/3383869/",
+     "ok": true
+    }
+   ],
+   "outcome": "added event"
+  },
+  {
+   "country": "AT",
+   "date": "2026-12-12",
+   "title": "Graz march against state cuts",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "Österreich Demonstration Protest Streik 29. 30. 31. Dezember 2026 Wien Jänner 2027",
+     "lang": "de"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://solidaritaet.info/2026/12/proteste-in-oesterreich/",
+     "ok": true
+    }
+   ],
+   "outcome": "dropped: only a partisan site reports it"
+  },
+  {
+   "country": "AT",
+   "date": "2026-12-28",
+   "title": "Cuba march in Vienna: follow-up",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "Österreich Demonstration Protest Streik 29. 30. 31. Dezember 2026 Wien Jänner 2027",
+     "lang": "de"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.heute.at/s/nach-us-angriff-auf-kuba-hunderte-protestieren-in-wien-120303114",
+     "ok": true
+    }
+   ],
+   "outcome": "no change"
+  },
+  {
+   "country": "BA",
+   "date": "2026-12-29",
+   "title": "Shop workers in Sarajevo",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "protest Sarajevo sindikat trgovina 29. decembar 2026 neradni dan 2. januar Vlada FBiH štrajk",
+     "lang": "bs"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.aa.com.tr/ba/balkan/radnici-trgovina-protestovali-u-sarajevu-zbog-rada-2-januara-profit-ne-smije-biti-preko-le%C4%91a-radnika/4174726",
+     "ok": true
+    },
+    {
+     "url": "https://balkans.aljazeera.net/news/2026/12/29/u-sarajevu-protest-radnika-u-trgovinama-zbog-odluke-vlade-fbih-da-odobri-rad-2-januara",
+     "ok": true
+    }
+   ],
+   "outcome": "added event"
+  },
+  {
+   "country": "BE",
+   "date": "2026-12-28",
+   "title": "Cuba rally in Brussels: follow-up",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "Belgique manifestation grève 30 décembre 2026 janvier 2027 syndicats Cuba PTB 3 janvier Bruxelles",
+     "lang": "fr"
+    },
+    {
+     "q": "Cuba betoging Brussel 3 januari 2027 PVDA PTB Cuba manifestation nationale gare du Nord",
+     "lang": "fr"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.rtbf.be/article/attaque-contre-cuba-plusieurs-centaines-de-personnes-rassemblees-devant-l-ambassade-americaine-a-bruxelles-11835486",
+     "ok": true
+    }
+   ],
+   "outcome": "no change; 3 January march keeps nextDate"
+  },
+  {
+   "country": "CH",
+   "date": "2026-12-29",
+   "title": "Cuba rallies in Lausanne and Bern",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "Schweiz Demonstration Streik 29. 30. 31. Dezember 2026 Kuba Protest Bern Zürich Genf Januar 2027",
+     "lang": "de"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.radiocentral.ch/news/schweiz/hunderte-menschen-an-pro-kuba-kundgebungen-in-lausanne-und-bern-166365148",
+     "ok": true
+    }
+   ],
+   "outcome": "added event"
+  },
+  {
+   "country": "CH",
+   "date": "2026-12-28",
+   "title": "Cuba protests: follow-up",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "Schweiz Demonstration Streik 29. 30. 31. Dezember 2026 Kuba Protest Bern Zürich Genf Januar 2027",
+     "lang": "de"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.radiocentral.ch/news/schweiz/hunderte-menschen-an-pro-kuba-kundgebungen-in-lausanne-und-bern-166365148",
+     "ok": true
+    }
+   ],
+   "outcome": "no change"
+  },
+  {
+   "country": "CY",
+   "date": "2026-12-29",
+   "title": "Cuba rally in Nicosia",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "Κύπρος διαμαρτυρία αμερικανική πρεσβεία Λευκωσία Κούβα 29 Δεκεμβρίου 2026 απεργία Ιανουάριος 2027 ΠΟΕΔ ΟΕΛΜΕΚ",
+     "lang": "el"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.politis.com.cy/politis-news/koinonia/1090664/se-ekseliksi-diamartiria-ekso-apo-tin-amerikaniki-presvia-ghia-tin-epithesi-stin-kouva-vinteo",
+     "ok": true
+    },
+    {
+     "url": "https://news.rik.cy/article/2026/12/29/okhi-ston-polemo-sten-kouba-diamarturia-exo-apo-presbeia-epa/",
+     "ok": true
+    }
+   ],
+   "outcome": "added event"
+  },
+  {
+   "country": "CZ",
+   "date": "2026-12-29",
+   "title": "Cuba protests in Prague, 29 and 30 December",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "demonstrace protest Praha velvyslanectví USA Kuba 29. prosince 2026 stávka leden 2027",
+     "lang": "cs"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.ceskenoviny.cz/zpravy/pred-velvyslanectvim-usa-v-praze-lide-znovu-protestovali-proti-utoku-na-kubu/2921066",
+     "ok": true
+    }
+   ],
+   "outcome": "added event"
+  },
+  {
+   "country": "DK",
+   "date": "2026-12-29",
+   "title": "Cuba protests in Copenhagen and Aarhus",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "demonstration Cuba København Aarhus Odense amerikanske ambassade 29. 30. december 2026 deltagere",
+     "lang": "da"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://arbejderen.dk/udland/solidaritet-med-cuba-i-danmark-og-resten-af-verden/",
+     "ok": true
+    },
+    {
+     "url": "https://cphpost.dk/2026-12-29/news/round-up/protesters-take-to-the-streets-across-europe-over-us-attack-on-cuba/",
+     "ok": true
+    }
+   ],
+   "outcome": "added event; also the GDELT leads for 29 and 30 December"
+  },
+  {
+   "country": "IE",
+   "date": "2026-12-28",
+   "title": "Cuba protest in Dublin: follow-up",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "Ireland protest Cuba Dublin 29 30 31 December 2026 January 2027 national demonstration strike IFA",
+     "lang": "en"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.thejournal.ie/cuba-us-embassy-protest-7270330-Dec2026/",
+     "ok": true
+    }
+   ],
+   "outcome": "no change: nothing newer found"
+  },
+  {
+   "country": "IS",
+   "date": "2026-12-28",
+   "title": "Cuba protest in Reykjavík: follow-up",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "mótmæli verkfall Ísland desember 2026 janúar 2027 Kúba samstöðufundur",
+     "lang": "is"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.mbl.is/frettir/innlent/2026/12/28/folk_er_ad_svelta_tharna/",
+     "ok": false
+    }
+   ],
+   "outcome": "no change: nothing newer found"
+  },
+  {
+   "country": "TR",
+   "date": "2026-12-28",
+   "title": "Cuba protest in Ankara: follow-up",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "eylem protesto grev 29 30 31 Aralık 2026 asgari ücret KESK DİSK genel grev Ocak 2027 gözaltı Küba",
+     "lang": "tr"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.evrensel.net/haber/6015976/ankara-da-abd-nin-saldirisi-buyukelcilik-onunde-protesto-edildi-kuba-halki-kazanacak",
+     "ok": true
+    }
+   ],
+   "outcome": "no change: nothing newer found"
+  },
+  {
+   "country": "NO",
+   "date": "2026-12-28",
+   "title": "Cuba protest in Oslo: follow-up",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "streik private barnehager 4. januar 2027 megling demonstrasjon Oslo 30. desember 2026",
+     "lang": "no"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.nrk.no/artikkel/demonstranter-samles-over-hele-verden-etter-angrepet-pa-cuba-1537100",
+     "ok": true
+    }
+   ],
+   "outcome": "no change"
+  },
+  {
+   "country": "NO",
+   "date": "2027-01-04",
+   "title": "Kindergarten strike widens",
+   "kind": "announced",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "streik private barnehager 4. januar 2027 megling demonstrasjon Oslo 30. desember 2026",
+     "lang": "no"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://kommunikasjon.ntb.no/pressemelding/19188733/partene-i-barnehagestreiken-mottes-streiken-fortsetter?publisherId=8191471",
+     "ok": true
+    }
+   ],
+   "outcome": "nextDate kept; talks of 29 December and mediation on 6 January added"
+  },
+  {
+   "country": "NL",
+   "date": "2027-01-04",
+   "title": "Train cleaners resume strike action",
+   "kind": "announced",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "demonstratie staking 29 30 31 december 2026 januari 2027 Cuba Den Haag Amsterdam schoonmakers FNV landelijke staking",
+     "lang": "nl"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.hartvannederland.nl/infrastructuur/verkeer/artikelen/staking-schoonmakers-ns-vieze-treinen-2027",
+     "ok": true
+    }
+   ],
+   "outcome": "set nextDate"
+  },
+  {
+   "country": "MD",
+   "date": "2026-12-28",
+   "title": "Farmers in Chișinău: follow-up",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "protest fermieri Chișinău 29 30 31 decembrie 2026 grevă ianuarie 2027 Forța Fermierilor",
+     "lang": "ro"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://agrointel.ro/366910/fermierii-din-r-moldova-au-iesit-la-protest-in-fata-guvernului-ce-spune-ministrul-osmochescu-despre-revendicari",
+     "ok": true
+    }
+   ],
+   "outcome": "no change: search found no later protest or date"
+  },
+  {
+   "country": "MK",
+   "date": "2026-12-21",
+   "title": "Culture workers in Skopje (missed by earlier runs)",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "протест штрајк Скопје 29 30 31 декември 2026 јануари 2027 синдикат",
+     "lang": "mk"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://trn.mk/kulturnite-rabotniczi-na-protest-pred-vlada-baraat-pravna-sigurnost-i-nov-kolektiven-dogovor/",
+     "ok": true
+    }
+   ],
+   "outcome": "added event, from a pre-event notice"
+  },
+  {
+   "country": "MK",
+   "date": "2026-12-23",
+   "title": "Usje cement plant blockades, Skopje (missed by earlier runs)",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "протест штрајк Скопје 29 30 31 декември 2026 јануари 2027 синдикат",
+     "lang": "mk"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://trn.mk/2026-godina-na-ulicza-za-shto-protestirashe-makedonija/",
+     "ok": true
+    }
+   ],
+   "outcome": "added event"
+  },
+  {
+   "country": "XK",
+   "date": "2026-12-19",
+   "title": "March against the draft Civil Code (missed by earlier runs)",
+   "kind": "held",
+   "reach": "local",
+   "rule": "local",
+   "searches": [
+    {
+     "q": "protestë grevë Prishtinë Kosovë 29 30 31 dhjetor 2026 janar 2027 sindikata",
+     "lang": "sq"
+    }
+   ],
+   "opened": [
+    {
+     "url": "https://www.arbresh.info/lajmet/sot-protestohet-kunder-projekt-kodit-civil/",
+     "ok": true
+    },
+    {
+     "url": "https://ata.gov.al/2026/12/19/proteste-ne-prishtine-kunder-projektkodit-civil-mandati-juaj-i-perkohshem-kosova-e-perhershme/",
+     "ok": false
+    }
+   ],
+   "outcome": "added event, from a pre-event notice"
+  }
+ ],
+ "gdelt": {
+  "leads": 7,
+  "confirmed": 4,
+  "dismissed": 3,
+  "note": "Real: DK 29 and 30 December (Cuba protests of 29 December), GR 30 December and GB 30 December (reports of the 29 December marches). Dismissed: RS 27 and 28 December (presidential election), IT 30 December (fashion boycott and foreign news). 31 December file not yet available."
+ }
+}

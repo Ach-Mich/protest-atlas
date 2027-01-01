@@ -1,6 +1,6 @@
 {
   "AL": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Albania",
     "events": [
       {
@@ -308,6 +308,39 @@
         ],
         "title": "Anti-government march through Tirana",
         "warn": "Local broadcaster only; no turnout or police release found"
+      },
+      {
+        "arrests": 7,
+        "arrestsNote": "Taken in by police (\"shoqëruar\"); other outlets reported four or 'several' earlier in the night",
+        "cause": "Corruption and living conditions; demand for PM Rama's resignation",
+        "date": "2026-12-31",
+        "deaths": null,
+        "extra": "The gathering on Skanderbeg Square ran past midnight beside the city's celebrations, then moved to the prime minister's office, where fireworks were thrown and police used water cannon. Java News reports six people hurt by pyrotechnics, without saying who they were. No turnout figure.",
+        "form": "street",
+        "minor": true,
+        "off": null,
+        "org": "\"Flamingo\" citizens' movement activists, backed by the opposition Democratic Party",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "local",
+        "src": [
+          [
+            "Top Channel live, 1 Jan 2027",
+            "https://top-channel.tv/2026/12/31/live-incidentet-e-para-ne-protesten-e-nates-se-vitit-te-ri-policia-krijon-kordon-mes-protestuesve-dhe-qytetareve-qe-festojne-shoqerohen-dy-persona/"
+          ],
+          [
+            "Euronews Albania, 1 Jan 2027",
+            "https://euronews.al/tensione-ne-protesten-e-nates-se-vitit-te-ri-ne-tirane-policia-ndan-protestuesit-nga-qytetaret-qe-festojne-raportohen-shoqerime/"
+          ],
+          [
+            "Java News, 1 Jan 2027",
+            "https://javanews.al/pershkallezohet-protesta-para-kryeministrise-fishekzjarre-drejt-godines-policia-nderhyn-me-uje-me-presion/"
+          ]
+        ],
+        "title": "New Year's Eve protest in Tirana",
+        "warn": "Overnight figures from a single outlet; the seven people taken in are quoted from the Tirana police director, and no police release was found"
       }
     ],
     "groups": [
@@ -333,33 +366,7 @@
         "type": "opposition"
       }
     ],
-    "next": "A protest against the government is announced in Tirana for 31 December. Opposition leader Sali Berisha has backed it, while Prime Minister Edi Rama accuses the opposition of wanting to \"burn Tirana\".",
-    "nextDate": "2026-12-31",
-    "nextFor": {
-      "by": "Activists of the \"Flamingo\" citizens' movement, backed by the opposition Democratic Party",
-      "demands": [
-        "Resignation of PM Edi Rama"
-      ],
-      "src": [
-        [
-          "Ma Shqip, 23 Dec 2026",
-          "https://mashqip.com/dita-e-207-te-e-protestes-ne-tirane-qytetaret-nuk-terhiqen-as-gjate-festave/"
-        ],
-        [
-          "Publik, 15 Dec 2026",
-          "https://publik.al/flamingot-njofton-policine-proteste-edhe-naten-e-nderrimit-te-viteve/"
-        ],
-        [
-          "Albeu, 23 Dec 2026",
-          "https://albeu.com/english/day-207-of-protest-outside-the-prime-ministers-office-citizens-demand-ramas-resignation/1152190/"
-        ],
-        [
-          "Top Channel, 28 Dec 2026",
-          "https://top-channel.tv/2026/12/28/duan-te-djegin-tiranen-rama-dhe-berisha-ne-kavaje-perplasen-ne-distance-per-protesten-e-31-dhjetorit-kreu-i-pd-do-marresh-ate-qe-meriton/"
-        ]
-      ]
-    },
-    "nextReach": "local",
+    "next": "No new date announced in our sources yet. Daily gatherings outside the prime minister's office continue.",
     "pressure": {
       "assessedAt": "2026-12-01",
       "crackdown": true,
@@ -398,7 +405,7 @@
       "Jobs",
       "Healthcare"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "story": [
       {
         "big": true,
@@ -452,7 +459,7 @@
         "title": "Opposition storms parliament"
       }
     ],
-    "summary": "Student-led protests since 13 October, joined by the opposition Democratic Party, demand Prime Minister Edi Rama's resignation over corruption, education costs, jobs and healthcare. The Independence Day protest on 28 November left 47 people injured by the Health Ministry's count. Clashes returned on 8 December and again on 19 December, when protesters threw Molotov cocktails at the Socialist Party headquarters and police used tear gas and water cannon. Smaller daily gatherings outside the prime minister's office continue, with 28 December counted as day 212 and a larger protest announced for 31 December.",
+    "summary": "Student-led protests since 13 October, joined by the opposition Democratic Party, demand Prime Minister Edi Rama's resignation over corruption, education costs, jobs and healthcare. The Independence Day protest on 28 November left 47 people injured by the Health Ministry's count. Clashes returned on 8 December and again on 19 December, when protesters threw Molotov cocktails at the Socialist Party headquarters and police used tear gas and water cannon. Smaller daily gatherings outside the prime minister's office continue, with 28 December counted as day 212. On New Year's Eve a protest moved from Skanderbeg Square to the prime minister's office, where police used water cannon.",
     "themes": [
       "governance",
       "education",
@@ -460,10 +467,10 @@
       "services"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-29T06:42:27+01:00"
+    "updatedAt": "2027-01-01T06:41:18+01:00"
   },
   "AT": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Austria",
     "events": [
       {
@@ -628,6 +635,29 @@
       },
       {
         "arrests": null,
+        "cause": "Cuts in the City of Vienna's 2027 budget",
+        "date": "2026-12-15",
+        "deaths": null,
+        "extra": "Thousands of people per ORF; the march ended at City Hall while the council voted on the budget.",
+        "form": "street",
+        "minor": true,
+        "off": null,
+        "org": "SoWi_So, an alliance of cultural and social groups",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "local",
+        "src": [
+          [
+            "ORF Wien, 15 Dec 2026",
+            "https://wien.orf.at/stories/3383869/"
+          ]
+        ],
+        "title": "March in Vienna against cuts to culture and social services"
+      },
+      {
+        "arrests": null,
         "cause": "US military strikes on Cuba on 28 December",
         "date": "2026-12-28",
         "deaths": null,
@@ -700,19 +730,47 @@
       "Military spending",
       "Education"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "summary": "Students and university staff marched in Vienna on 22 October for more university funding, and young people rallied in 14 cities on 20 November against rearmament and for education and social spending; police detained dozens in Vienna. About 2,500 men rallied in Vienna on 28 November against violence towards women. Retail staff held warning strikes in individual stores in early December, before a pay deal on 15 December.",
     "themes": [
       "education",
       "war"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-29T06:42:27+01:00"
+    "updatedAt": "2027-01-01T06:41:18+01:00"
   },
   "BA": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Bosnia & Herzegovina",
-    "events": [],
+    "events": [
+      {
+        "arrests": null,
+        "cause": "Federation government decision to open food shops on the 2 January public holiday",
+        "date": "2026-12-29",
+        "deaths": null,
+        "extra": "No turnout reported. The union has asked the government to revoke the decision and has filed criminal complaints.",
+        "form": "street",
+        "minor": true,
+        "off": null,
+        "org": "Trade and services workers' union (STBiH)",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "local",
+        "src": [
+          [
+            "Anadolu, 29 Dec 2026",
+            "https://www.aa.com.tr/ba/balkan/radnici-trgovina-protestovali-u-sarajevu-zbog-rada-2-januara-profit-ne-smije-biti-preko-le%C4%91a-radnika/4174726"
+          ],
+          [
+            "Al Jazeera Balkans, 29 Dec 2026",
+            "https://balkans.aljazeera.net/news/2026/12/29/u-sarajevu-protest-radnika-u-trgovinama-zbog-odluke-vlade-fbih-da-odobri-rad-2-januara"
+          ]
+        ],
+        "title": "Shop workers protest in Sarajevo over work on 2 January"
+      }
+    ],
     "lastProtest": {
       "date": "2026-02",
       "src": [
@@ -723,36 +781,21 @@
       ],
       "title": "Several days of protests in Sarajevo and other cities after a fatal tram accident"
     },
-    "next": "The trade workers' union has called a protest outside the Federation government building in Sarajevo on 29 December at noon, against letting shops open on the 2 January public holiday.",
-    "nextDate": "2026-12-29",
-    "nextFor": {
-      "by": "Trade and services workers' union of Bosnia and Herzegovina (STBiH)",
-      "demands": [
-        "Keep shops closed on 2 January",
-        "A higher minimum wage"
-      ],
-      "src": [
-        [
-          "Al Jazeera Balkans, 26 Dec 2026",
-          "https://balkans.aljazeera.net/news/balkan/2026/12/26/trgovci-najavili-protest-u-sarajevu-vracanje-na-robovlasnistvo"
-        ]
-      ]
-    },
-    "nextReach": "local",
+    "next": "No date announced yet. The shop workers' union says it will decide on a warning strike right after New Year.",
     "reasons": [
       "Shop work on public holidays",
       "Low wages"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
-    "summary": "Shop workers' union STBiH has called a protest in Sarajevo on 29 December after the Federation government allowed shops to open on 2 January, a public holiday. It also says the planned minimum-wage rise does not keep up with living costs.",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
+    "summary": "Shop workers protested outside the Federation government in Sarajevo on 29 December after it ordered food shops to open on 2 January, a public holiday. Their union STBiH also wants a new collective agreement and says the planned minimum-wage rise does not keep up with living costs.",
     "themes": [
       "wages"
     ],
     "tier": "screen",
-    "updatedAt": "2026-12-29T06:42:27+01:00"
+    "updatedAt": "2027-01-01T06:41:18+01:00"
   },
   "BE": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Belgium",
     "events": [
       {
@@ -1074,7 +1117,7 @@
       "VAT increase",
       "Working time"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "story": [
       {
         "big": true,
@@ -1169,7 +1212,7 @@
     "updatedAt": "2026-12-29T06:42:27+01:00"
   },
   "BG": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Bulgaria",
     "events": [
       {
@@ -1194,27 +1237,46 @@
           ]
         ],
         "title": "Rally outside the Presidency in Sofia"
+      },
+      {
+        "arrests": null,
+        "cause": "Low pay in state institutions and the 2027 budget",
+        "date": "2026-12-01",
+        "deaths": null,
+        "extra": "Seventh state body to join a series of one-hour strikes; the seven together employ about 12,000 people. No figure for how many took part.",
+        "form": "both",
+        "off": null,
+        "org": "Podkrepa union of administrative employees",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "national",
+        "src": [
+          [
+            "Novini247, 1 Dec 2026",
+            "https://novini247.com/novini/slujiteli-na-noi-v-tsyalata-strana-izlyazoha-na-stachka-za-po-visoki-zaplati_11444221.html"
+          ],
+          [
+            "Paragraf.bg (citing BTA), 1 Dec 2026",
+            "https://paragraf.bg/stachka-v-noi-sluzhitelite-iskat-po-350-evro-kam-zaplatite/"
+          ]
+        ],
+        "title": "One-hour warning strike at the National Social Security Institute, with protests in several cities",
+        "warn": "Added late; participation not reported, and we could not open the BTA agency reports from individual cities"
       }
     ],
     "groups": [
       {
         "items": [
-          "Resignation of PM Radev, President Yotova and the defence minister"
+          "€350 a month more in base pay",
+          "Restore extra pay for length of service",
+          "Equal treatment of state employees"
         ],
-        "name": "Former ministers, MPs and public figures",
-        "short": "opposition figures",
-        "since": "20 October",
-        "type": "opposition"
-      },
-      {
-        "items": [
-          "Wages and pensions rising at least as fast as prices",
-          "Minimum wage above the proposed 660 euros"
-        ],
-        "name": "Regressive Bulgaria",
-        "short": "budget protesters",
-        "since": "November 2026",
-        "type": "citizens"
+        "name": "Podkrepa union of administrative employees",
+        "short": "public administration union",
+        "since": "1 December",
+        "type": "unions"
       }
     ],
     "lastProtest": {
@@ -1227,42 +1289,44 @@
       ],
       "title": "Rally outside the Presidency in Sofia"
     },
-    "next": "No new date announced in our sources yet. The 11 November budget protests called by 'Regressive Bulgaria' in seven cities were not reported in the sources we checked.",
+    "next": "No new date announced in our sources yet. The unions warn of longer strikes if pay in state institutions does not rise.",
     "pressure": {
-      "assessedAt": "2026-11-10",
+      "assessedAt": "2027-01-01",
       "crackdown": false,
-      "demand": "resignation",
-      "demandNote": "demand PM Radev and President Yotova resign",
+      "demand": "policy",
+      "demandNote": "higher pay in state institutions in the 2027 budget",
       "opposition": false,
-      "response": "none",
+      "response": "talks",
+      "responseNote": "unions have met the government, but say the talks brought no satisfactory result",
       "src": [
         [
-          "Sofia Globe, 20 Oct 2026",
-          "https://sofiaglobe.com/2026/10/20/large-turnout-in-bulgaria-for-protest-against-foreign-policy-of-radev-and-yotova/"
+          "Novini247, 1 Dec 2026",
+          "https://novini247.com/novini/slujiteli-na-noi-v-tsyalata-strana-izlyazoha-na-stachka-za-po-visoki-zaplati_11444221.html"
         ],
         [
-          "Novinite, Nov 2026",
-          "https://www.novinite.com/articles/241501"
+          "Paragraf.bg (citing BTA), 1 Dec 2026",
+          "https://paragraf.bg/stachka-v-noi-sluzhitelite-iskat-po-350-evro-kam-zaplatite/"
         ]
       ]
     },
     "reasons": [
-      "Foreign policy toward Russia",
-      "2027 budget: wages & pensions"
+      "Low pay in state institutions",
+      "2027 budget: wages & pensions",
+      "Foreign policy toward Russia"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
-    "summary": "A large crowd rallied outside the Presidency in Sofia on 20 October, accusing Prime Minister Roumen Radev and President Iliana Yotova of a soft response to Black Sea ship attacks blamed on Russia.",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
+    "summary": "Staff of the National Social Security Institute held a one-hour warning strike across the country on 1 December, the seventh state body to join a series of stoppages called by the Podkrepa union over low pay and the 2027 budget. Earlier, a large crowd rallied outside the Presidency in Sofia on 20 October over the government's response to Black Sea ship attacks blamed on Russia.",
     "themes": [
-      "war",
-      "governance",
+      "wages",
       "cost",
-      "wages"
+      "war",
+      "governance"
     ],
-    "tier": "screen",
-    "updatedAt": "2026-12-29T06:42:27+01:00"
+    "tier": "watch",
+    "updatedAt": "2027-01-01T06:41:18+01:00"
   },
   "CH": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Switzerland",
     "events": [
       {
@@ -1396,6 +1460,30 @@
         ],
         "title": "Protests in Zurich, Bern and other cities over the US strikes on Cuba",
         "warn": "No common call or turnout figure found, so tagged local"
+      },
+      {
+        "arrests": null,
+        "cause": "US military strikes on Cuba on 28 December",
+        "date": "2026-12-29",
+        "deaths": null,
+        "extra": "200 to 300 people in Lausanne and about 200 in Bern per press reports; police stopped the Bern march near the US embassy.",
+        "form": "street",
+        "minor": true,
+        "off": null,
+        "org": "Organisers not named in our sources",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "local",
+        "src": [
+          [
+            "Radio Central, 29 Dec 2026",
+            "https://www.radiocentral.ch/news/schweiz/hunderte-menschen-an-pro-kuba-kundgebungen-in-lausanne-und-bern-166365148"
+          ]
+        ],
+        "title": "Rallies in Lausanne and Bern over the US strikes on Cuba",
+        "warn": "Press estimates; Bern police gave no figure"
       }
     ],
     "groups": [
@@ -1434,7 +1522,7 @@
       "Education",
       "Climate action"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "summary": "Young people demonstrated in about ten cities on 20 November in a nationwide youth strike against rearmament and austerity, with about 40,000 taking part by the organisers' count; police used rubber bullets in Basel and Zurich. Earlier, climate and pro-Palestinian protests took place in September and October.",
     "themes": [
       "war",
@@ -1443,10 +1531,10 @@
       "rights"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-29T06:42:27+01:00"
+    "updatedAt": "2027-01-01T06:41:18+01:00"
   },
   "CY": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Cyprus",
     "events": [
       {
@@ -1498,6 +1586,33 @@
         ],
         "title": "24-hour strike at Cyprus's ports",
         "warn": "No figure for strikers or the gathering in our sources; no report found on what followed the strike."
+      },
+      {
+        "arrests": null,
+        "cause": "US military strikes on Cuba on 28 December",
+        "date": "2026-12-29",
+        "deaths": null,
+        "extra": "Hundreds of people per the public broadcaster RIK.",
+        "form": "street",
+        "minor": true,
+        "off": null,
+        "org": "Pancyprian Peace Council, with AKEL and other parties taking part",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "local",
+        "src": [
+          [
+            "RIK, 29 Dec 2026",
+            "https://news.rik.cy/article/2026/12/29/okhi-ston-polemo-sten-kouba-diamarturia-exo-apo-presbeia-epa/"
+          ],
+          [
+            "Politis, 29 Dec 2026",
+            "https://www.politis.com.cy/politis-news/koinonia/1090664/se-ekseliksi-diamartiria-ekso-apo-tin-amerikaniki-presvia-ghia-tin-epithesi-stin-kouva-vinteo"
+          ]
+        ],
+        "title": "Rally at the US embassy in Nicosia over the strikes on Cuba"
       }
     ],
     "groups": [
@@ -1522,7 +1637,7 @@
         "type": "professions"
       }
     ],
-    "next": "Teachers' unions POED (primary) and OELMEK (secondary) have called a work stoppage on Wednesday 13 January from 07:30 to 09:00; the technical teachers' union OLTEK is not taking part for now. On 29 December the Pancyprian Peace Council, backed by AKEL, rallies at the US embassy in Nicosia over the US strikes on Cuba.",
+    "next": "Teachers' unions POED (primary) and OELMEK (secondary) have called a work stoppage on Wednesday 13 January from 07:30 to 09:00; the technical teachers' union OLTEK is not taking part for now.",
     "nextDate": "2027-01-13",
     "nextFor": {
       "by": "POED and OELMEK (primary and secondary teachers' unions)",
@@ -1574,17 +1689,17 @@
       "Teacher appointments bill",
       "Job security"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "summary": "Port workers held a 24-hour strike at the island's ports on 18 December over an expired collective agreement and long shifts. Two teachers' unions, POED and OELMEK, have called a short work stoppage for 13 January against a bill on teacher appointments.",
     "themes": [
       "wages",
       "education"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-29T06:42:27+01:00"
+    "updatedAt": "2027-01-01T06:41:18+01:00"
   },
   "CZ": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Czechia",
     "events": [
       {
@@ -1666,6 +1781,29 @@
         ],
         "title": "Milion chvilek rally on Letná plain, Prague",
         "warn": "No official count (police do not publish attendance figures)."
+      },
+      {
+        "arrests": null,
+        "cause": "US military strikes on Cuba on 28 December",
+        "date": "2026-12-29",
+        "deaths": null,
+        "extra": "Dozens of people on 30 December per ČTK; no incidents reported.",
+        "form": "street",
+        "minor": true,
+        "off": null,
+        "org": "Prague communists and the Czech Peace Movement; Initiative Against War on 30 December",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "local",
+        "src": [
+          [
+            "České noviny (ČTK), 30 Dec 2026",
+            "https://www.ceskenoviny.cz/zpravy/pred-velvyslanectvim-usa-v-praze-lide-znovu-protestovali-proti-utoku-na-kubu/2921066"
+          ]
+        ],
+        "title": "Protests at the US embassy in Prague over the strikes on Cuba (29 and 30 December)"
       }
     ],
     "groups": [
@@ -1692,21 +1830,7 @@
         "type": "citizens"
       }
     ],
-    "next": "The Czech Peace Movement has called a protest at the US embassy in Prague on 29 December against the US strikes on Cuba. No new national date for the public media protests.",
-    "nextDate": "2026-12-29",
-    "nextFor": {
-      "by": "Czech Peace Movement",
-      "demands": [
-        "Condemn the US attack on Cuba"
-      ],
-      "src": [
-        [
-          "Britské listy, Dec 2026",
-          "https://blisty.cz/art/138447-protest-pred-velvyslanectvim-usa-proti-agresi-na-kube.html"
-        ]
-      ]
-    },
-    "nextReach": "local",
+    "next": "No new national date for the public media protests announced in our sources yet.",
     "pressure": {
       "assessedAt": "2026-11-17",
       "crackdown": false,
@@ -1726,17 +1850,17 @@
       "Public media independence",
       "Government accountability"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "summary": "Organisers said about 400,000 people rallied on Letná plain in Prague on 15 November, the largest protest yet against the Babiš government's plan to scrap licence fees and fund Czech Television and Radio from the state budget; public media staff had struck on 3 November.",
     "themes": [
       "media",
       "governance"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-29T06:42:27+01:00"
+    "updatedAt": "2027-01-01T06:41:18+01:00"
   },
   "DE": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Germany",
     "events": [
       {
@@ -1940,6 +2064,34 @@
         ],
         "title": "Rallies in many cities against the US strikes on Cuba",
         "warn": "Police figures per city via dpa; no national count. The list of about 30 cities is the organisers' call, not confirmed turnout."
+      },
+      {
+        "arrests": null,
+        "cause": "Social cuts, militarisation and a possible return to conscription",
+        "date": "2026-12-31",
+        "deaths": null,
+        "extra": "Just under 1,000 in Leipzig and about 60 in Münster per police, around 350 in Berlin and hundreds in Hamburg. Mostly peaceful.",
+        "form": "street",
+        "minor": true,
+        "off": null,
+        "org": "Local groups using the \"Gen Z regelt\" name; the national initiative distanced itself",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "local",
+        "src": [
+          [
+            "inFranken (dpa), 31 Dec 2026",
+            "https://www.infranken.de/ueberregional/newsticker-national/panorama/hunderte-bei-jugendprotesten-zu-silvester-art-6422170"
+          ],
+          [
+            "Berliner Zeitung, 31 Dec 2026",
+            "https://www.berliner-zeitung.de/article/gen-z-demo-in-leipzig-knapp-1000-statt-2500-teilnehmer-10749001"
+          ]
+        ],
+        "title": "New Year's Eve youth protests in Leipzig, Hamburg, Berlin and other cities",
+        "warn": "Called locally without a common national organiser, so tagged local; no national count"
       }
     ],
     "groups": [
@@ -1997,28 +2149,24 @@
         "type": "citizens"
       }
     ],
-    "next": "The DGB trade unions have called a national day of action on Saturday 23 January, with demonstrations in Berlin, Munich and Dortmund against cuts to social protection.",
-    "nextDate": "2027-01-23",
+    "next": "The youth initiative \"Gen Z regelt\" has called a nationwide protest day on Saturday 16 January, listing 70 cities. The DGB trade unions hold a national day of action on 23 January, with demonstrations in Berlin, Munich and Dortmund against cuts to social protection.",
+    "nextDate": "2027-01-16",
     "nextFor": {
-      "by": "DGB trade union confederation and its member unions, including IG Metall and ver.di",
+      "by": "\"Gen Z regelt\" youth initiative, with local groups",
       "demands": [
-        "No higher retirement age or pension cuts",
-        "Fair funding of health and care",
-        "Keep the eight-hour day",
-        "Higher taxes on large fortunes"
+        "Investment in education, health and social security",
+        "No conscription",
+        "An affordable life",
+        "Climate action"
       ],
       "src": [
         [
-          "DGB campaign page",
-          "https://www.dgb.de/hartverdient"
+          "Gen Z regelt (call and city list)",
+          "https://genz-regelt.de/en/"
         ],
         [
-          "IG Metall, 9 Dec 2026",
-          "https://www.igmetall.de/politik-und-gesellschaft/sozialpolitik/23-januar-aktionstag-fuer-soziale-politik"
-        ],
-        [
-          "Volksstimme (dpa), 22 Dec 2026",
-          "https://www.volksstimme.de/panorama/gewerkschaften-rufen-zu-sozialprotesten-im-januar-auf-4378040"
+          "inFranken (dpa), 31 Dec 2026",
+          "https://www.infranken.de/ueberregional/newsticker-national/panorama/hunderte-bei-jugendprotesten-zu-silvester-art-6422170"
         ]
       ]
     },
@@ -2056,7 +2204,7 @@
       "Education & cost of living",
       "US strikes on Cuba"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "src": [
       [
         "Der Paritätische, Pflege-Demonstration 11 Nov 2026",
@@ -2099,7 +2247,7 @@
         "title": "Anti-AfD protests in 40+ cities"
       }
     ],
-    "summary": "Tens of thousands protested in more than 40 cities on 12 December after the AfD's Ulrich Siegmund was elected Saxony-Anhalt's minister-president, calling for AfD ban proceedings (about 130,000 by Campact's count; police counted more than 20,000 in Hamburg and about 8,000 in Berlin). Youth-led protests continue against a return of military conscription and for education and affordable living, with a fifth nationwide school strike on 20 November. Trade unions have called a day of action on 23 January against the government's pension, health and labour reforms. On 28 December peace groups rallied in Berlin, Frankfurt, Hamburg and other cities against the US strikes on Cuba.",
+    "summary": "Tens of thousands protested in more than 40 cities on 12 December after the AfD's Ulrich Siegmund was elected Saxony-Anhalt's minister-president, calling for AfD ban proceedings (about 130,000 by Campact's count; police counted more than 20,000 in Hamburg and about 8,000 in Berlin). Youth-led protests continue against a return of military conscription and for education and affordable living, with a fifth nationwide school strike on 20 November. The \"Gen Z regelt\" initiative has called a new protest day for 16 January, and trade unions a day of action on 23 January against the government's pension, health and labour reforms. On 28 December peace groups rallied in Berlin, Frankfurt, Hamburg and other cities against the US strikes on Cuba.",
     "themes": [
       "rights",
       "war",
@@ -2108,10 +2256,10 @@
       "cost"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-29T06:42:27+01:00"
+    "updatedAt": "2027-01-01T06:41:18+01:00"
   },
   "DK": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Denmark",
     "events": [
       {
@@ -2139,6 +2287,30 @@
           ]
         ],
         "title": "Nationwide student strike and march in Copenhagen"
+      },
+      {
+        "arrests": null,
+        "cause": "US military strikes on Cuba on 28 December",
+        "date": "2026-12-29",
+        "deaths": null,
+        "extra": "About 1,500 at the US embassy in Copenhagen and about 250 in Aarhus, per Arbejderen.",
+        "form": "street",
+        "minor": true,
+        "off": null,
+        "org": "\"Stop USA-imperialismen i Latinamerika\"; Danish-Cuban Association in Aarhus",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "local",
+        "src": [
+          [
+            "Arbejderen, 30 Dec 2026",
+            "https://arbejderen.dk/udland/solidaritet-med-cuba-i-danmark-og-resten-af-verden/"
+          ]
+        ],
+        "title": "Protests in Copenhagen and Aarhus over the US strikes on Cuba",
+        "warn": "Turnout from a single left-wing newspaper; no police figure found"
       }
     ],
     "groups": [
@@ -2153,21 +2325,7 @@
         "type": "students"
       }
     ],
-    "next": "Protests against the US strikes on Cuba are called for 29 December at the US embassy in Copenhagen and in Aarhus. No new national date announced.",
-    "nextDate": "2026-12-29",
-    "nextFor": {
-      "by": "\"Stop USA-imperialismen i Latinamerika\" and the Danish-Cuban Association in Aarhus",
-      "demands": [
-        "Stop US military action against Cuba"
-      ],
-      "src": [
-        [
-          "DKP, Dec 2026",
-          "https://www.kommunisterne.dk/ingen-krig-mod-cuba/"
-        ]
-      ]
-    },
-    "nextReach": "local",
+    "next": "No new date announced in our sources yet.",
     "pressure": {
       "assessedAt": "2026-11-08",
       "crackdown": false,
@@ -2186,14 +2344,14 @@
       "Student grant (SU) cuts",
       "Education funding"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "summary": "Students struck and marched to Parliament on 4 November against government plans to cut the SU student grant for students with higher-earning parents, to free money for defence.",
     "themes": [
       "education",
       "austerity"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-29T06:42:27+01:00"
+    "updatedAt": "2027-01-01T06:41:18+01:00"
   },
   "EE": {
     "RS": {
@@ -2224,17 +2382,17 @@
       "tier": "screen",
       "updatedAt": "2026-11-09T08:00:00+01:00"
     },
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Estonia",
     "events": [],
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "ES": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Spain",
     "events": [
       {
@@ -2508,6 +2666,33 @@
         ],
         "title": "Rallies in Madrid, Barcelona and other cities against the US strikes on Cuba",
         "warn": "The list of cities beyond Madrid and Barcelona rests mainly on Izquierda Diario, the paper of a group that took part; no national count."
+      },
+      {
+        "arrests": null,
+        "cause": "Pay and conditions under a sector agreement dating from 2006",
+        "date": "2027-01-01",
+        "deaths": null,
+        "extra": "About 45,000 riders at Glovo, Just Eat and Uber Eats are called out until 09:00 on 2 January. CCOO says several companies warned or penalised riders who struck on 25 December and threatens legal action.",
+        "form": "strike",
+        "off": null,
+        "org": "CCOO, joined by CGT",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "national",
+        "src": [
+          [
+            "Público, 31 Dec 2026",
+            "https://www.publico.es/economia/sindicatos-convocan-repartidores-segundo-dia-huelga-delivery-ano-nuevo.html"
+          ],
+          [
+            "Business People, 31 Dec 2026",
+            "https://business-people.es/empleo/45-000-riders-arrancan-2027-con-una-nueva-huelga/"
+          ]
+        ],
+        "title": "Second day of the nationwide strike by food delivery riders",
+        "warn": "Recorded on the morning of the strike; participation not known yet"
       }
     ],
     "groups": [
@@ -2566,28 +2751,22 @@
         "type": "citizens"
       }
     ],
-    "next": "Delivery riders at Glovo, Just Eat and Uber Eats are called to a second nationwide strike day on 1 January (CCOO, CGT). Seven unions (CCOO, UGT, CGT, USO, SLT, CIG and CST) have called an indefinite national strike of lorry and bus drivers from 15 January over early retirement, still to be ratified by each union.",
-    "nextDate": "2027-01-01",
+    "next": "Seven unions (CCOO, UGT, CGT, USO, SLT, CIG and CST) have called an indefinite national strike of lorry and bus drivers from 15 January over early retirement, still to be ratified by each union.",
+    "nextDate": "2027-01-15",
     "nextFor": {
-      "by": "CCOO and CGT, for riders at Glovo, Just Eat and Uber Eats",
+      "by": "CCOO, UGT, CGT, USO, SLT, CIG and CST (road transport unions)",
       "demands": [
-        "A collective agreement for the delivery sector",
-        "Pay for real kilometres driven",
-        "Night-work and hazard supplements",
-        "No automated penalties"
+        "Early retirement for professional drivers",
+        "Publish the overdue official reports on it"
       ],
       "src": [
         [
-          "Público (EFE), 24 Dec 2026",
-          "https://www.publico.es/economia/repartidores-denuncian-precariedad-huelga-navidad-ano-nuevo.html"
+          "Todo Alicante, 16 Dec 2026",
+          "https://www.todoalicante.es/english/transport-workers-call-christmas-20261216011229-nt.html"
         ],
         [
-          "El Salto, 15 Dec 2026",
-          "https://www.elsaltodiario.com/laboral/navidad-reparto-domicilio-riders-convocan-primera-huelga-legal-del-sector"
-        ],
-        [
-          "Qué!, 15 Dec 2026",
-          "https://www.que.es/2026/12/15/huelga-riders-navidad-glovo-uber/"
+          "elDiario.es, 16 Dec 2026",
+          "https://www.eldiario.es/economia/transportistas-anuncian-huelga-15-enero-retraso-dictamen-jubilacion-anticipada_1_13740789.html"
         ]
       ]
     },
@@ -2641,7 +2820,7 @@
       "Drivers' retirement age",
       "US strikes on Cuba"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "story": [
       {
         "big": false,
@@ -2664,7 +2843,7 @@
         "title": "General strike confirmed ahead of the election"
       }
     ],
-    "summary": "A 24-hour general strike on 11 November, called by CCOO, UGT, smaller unions and tenants' unions over rents and wages, drew 120,000 marchers in Madrid by the official count, 18 days before the 29 November general election. Rail unions struck nationwide on 17 November over safety after the 28 October Urda crash, which killed 69 people. Food delivery riders began a nationwide strike on 25 December, and transport unions have called an indefinite national strike of lorry and bus drivers from 15 January over early retirement. On 28 December groups rallied in Madrid, Barcelona and other cities against the US strikes on Cuba.",
+    "summary": "A 24-hour general strike on 11 November, called by CCOO, UGT, smaller unions and tenants' unions over rents and wages, drew 120,000 marchers in Madrid by the official count, 18 days before the 29 November general election. Rail unions struck nationwide on 17 November over safety after the 28 October Urda crash, which killed 69 people. Food delivery riders struck nationwide on 25 December and were called out again on 1 January, and transport unions have called an indefinite national strike of lorry and bus drivers from 15 January over early retirement. On 28 December groups rallied in Madrid, Barcelona and other cities against the US strikes on Cuba.",
     "themes": [
       "housing",
       "wages",
@@ -2672,10 +2851,10 @@
       "war"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-29T06:42:27+01:00"
+    "updatedAt": "2027-01-01T06:41:18+01:00"
   },
   "FI": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Finland",
     "events": [
       {
@@ -2723,7 +2902,7 @@
     "reasons": [
       "Far right"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "summary": "On Independence Day (6 December) about 3,500 people joined an anti-fascist march in Helsinki, by the police estimate, alongside nationalist marches.",
     "themes": [
       "rights"
@@ -2732,7 +2911,7 @@
     "updatedAt": "2026-12-11T06:48:54+01:00"
   },
   "FR": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "France",
     "events": [
       {
@@ -3344,9 +3523,36 @@
         "short": "left-wing parties",
         "since": "28 December",
         "type": "opposition"
+      },
+      {
+        "items": [
+          "Free up hospital beds so patients can leave emergency departments",
+          "Recruit more dispatch staff and doctors",
+          "Recognise the strain of emergency work"
+        ],
+        "name": "Samu-Urgences de France (emergency doctors' union)",
+        "short": "emergency doctors",
+        "since": "4 January strike call",
+        "type": "professions"
       }
     ],
-    "next": "No new national date announced in our sources yet. UNEF and the Union étudiante called on 7 December for the movement to continue.",
+    "next": "The doctors' union Samu-Urgences de France has called an open-ended national strike in emergency departments and ambulance dispatch centres from Monday 4 January. UNEF and the Union étudiante called on 7 December for the student movement to continue.",
+    "nextDate": "2027-01-04",
+    "nextFor": {
+      "by": "Samu-Urgences de France (emergency doctors' union)",
+      "demands": [
+        "Free up hospital beds so patients can leave emergency departments",
+        "Recruit more dispatch staff and doctors",
+        "Recognise the strain of emergency work"
+      ],
+      "src": [
+        [
+          "franceinfo, 31 Dec 2026",
+          "https://www.franceinfo.fr/sante/hopital/urgences-et-samu/le-syndicat-samu-urgences-de-france-appelle-les-urgentistes-a-la-greve-a-partir-du-4-janvier-pour-obtenir-plus-de-moyens_8351060.html"
+        ]
+      ]
+    },
+    "nextReach": "national",
     "pressure": {
       "assessedAt": "2026-12-22",
       "crackdown": true,
@@ -3408,11 +3614,11 @@
     "reasons": [
       "Education funding & teacher shortages",
       "Cost of living",
-      "Wages & public services",
+      "Wages, hospitals & public services",
       "Violence against women",
       "US strikes on Cuba"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "story": [
       {
         "big": true,
@@ -3551,7 +3757,7 @@
         "title": "Acte IV: turnout falls, arrests continue"
       }
     ],
-    "summary": "Began in September as a high-school protest over teacher shortages and run-down schools, then widened to the cost of living, wages and public services with gilets jaunes and unions. On 19 December, 73,000 people protested against the cost of living by the Interior Ministry's count (100,000 per the Union étudiante) despite bans in many city centres, with 662 arrests. The government announced more grants and university places on 7 December; the student union FAGE then called for an end to the protests, while UNEF and the Union étudiante want them to continue. On 28 December left-wing parties held rallies in several cities against the US strikes on Cuba.",
+    "summary": "Began in September as a high-school protest over teacher shortages and run-down schools, then widened to the cost of living, wages and public services with gilets jaunes and unions. On 19 December, 73,000 people protested against the cost of living by the Interior Ministry's count (100,000 per the Union étudiante) despite bans in many city centres, with 662 arrests. The government announced more grants and university places on 7 December; the student union FAGE then called for an end to the protests, while UNEF and the Union étudiante want them to continue. On 28 December left-wing parties held rallies in several cities against the US strikes on Cuba. Emergency doctors have called an open-ended national strike from 4 January over overcrowded emergency departments.",
     "themes": [
       "education",
       "cost",
@@ -3560,10 +3766,10 @@
       "war"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-29T06:42:27+01:00"
+    "updatedAt": "2027-01-01T06:41:18+01:00"
   },
   "GB": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "United Kingdom",
     "events": [
       {
@@ -3686,6 +3892,34 @@
         ],
         "title": "Emergency protests in several cities against the US strikes on Cuba",
         "warn": "No crowd count; we found reports of the day only for London, Belfast and Derry, the other cities come from the organisers' list."
+      },
+      {
+        "arrests": null,
+        "cause": "US military strikes on Cuba on 28 December",
+        "date": "2026-12-29",
+        "deaths": null,
+        "extra": "More than 200 people at the US consulate in Edinburgh. Rival groups clashed in Glasgow; police made no arrests and are investigating an assault and a hate crime.",
+        "form": "street",
+        "minor": true,
+        "off": null,
+        "org": "Cuba solidarity campaigners (organisers not named in the reports)",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "local",
+        "src": [
+          [
+            "Yahoo News (UK), 30 Dec 2026",
+            "https://www.yahoo.com/news/world/articles/rival-protesters-clash-uk-demonstrations-090413706.html"
+          ],
+          [
+            "STV News, 30 Dec 2026",
+            "https://news.stv.tv/west-central/rival-protesters-clash-during-glasgow-demonstrations-over-cuba-after-trump-airstrikes"
+          ]
+        ],
+        "title": "Further protests in Glasgow and Edinburgh over the US strikes on Cuba",
+        "warn": "Rallies were also called in Birmingham, Leeds, Newcastle and Liverpool, but we found reports only from Scotland, so tagged local"
       }
     ],
     "groups": [
@@ -3735,24 +3969,26 @@
         "type": "citizens"
       }
     ],
-    "next": "More protests against the US strikes on Cuba are called for 29 December in cities including Birmingham, Leeds, Edinburgh, Glasgow, Newcastle and Liverpool. PCS civil servants continue an overtime ban begun on 18 December; no new strike date.",
-    "nextDate": "2026-12-29",
+    "next": "A national protest against the US strikes on Cuba is called for Saturday 2 January outside Downing Street in London, with rallies the same day in Manchester, Coventry, Derby, Plymouth, Swansea and other places. PCS civil servants continue an overtime ban begun on 18 December; no new strike date.",
+    "nextDate": "2027-01-02",
     "nextFor": {
-      "by": "Cuba Solidarity Campaign, with Stop the War Coalition and CND",
+      "by": "Cuba Solidarity Campaign, Stop the War Coalition and CND",
       "demands": [
         "End US military action against Cuba",
-        "UK condemnation of the strikes",
-        "No British support for US operations",
-        "More humanitarian aid for Cuba"
+        "No more US wars under President Trump"
       ],
       "src": [
         [
-          "Cuba Solidarity Campaign, Dec 2026",
+          "Cuba Solidarity Campaign (London, 2 January)",
+          "https://cuba-solidarity.org.uk/events/625/national-protest-hands-off-cuba---saturday-2-january-1-230pm"
+        ],
+        [
+          "Cuba Solidarity Campaign (list of rallies)",
           "https://cuba-solidarity.org.uk/news/article/4758/hands-off-cuba-emergency-protests"
         ],
         [
-          "LBC, 28 Dec 2026",
-          "https://www.lbc.co.uk/article/cuba-protests-uk-trump-usa-5Hjdpys_2/"
+          "Stop the War Coalition (events)",
+          "https://www.stopwar.org.uk/events/"
         ]
       ]
     },
@@ -3783,8 +4019,8 @@
       "Cost of living",
       "US strikes on Cuba"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
-    "summary": "More than 100,000 civil servants in the PCS union were called out on a national strike on 17 December over pay erosion, a minimum of £18 an hour and job security, followed by an overtime ban. On 20 November students walked out of hundreds of schools, colleges and universities against higher defence spending and for education funding, alongside a UCU day of action. On 28 December campaigners held emergency protests in London and other cities against the US strikes on Cuba.",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
+    "summary": "More than 100,000 civil servants in the PCS union were called out on a national strike on 17 December over pay erosion, a minimum of £18 an hour and job security, followed by an overtime ban. On 20 November students walked out of hundreds of schools, colleges and universities against higher defence spending and for education funding, alongside a UCU day of action. On 28 December campaigners held emergency protests in London and other cities against the US strikes on Cuba, and a national protest is called in London for 2 January.",
     "themes": [
       "wages",
       "education",
@@ -3792,10 +4028,10 @@
       "cost"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-29T06:42:27+01:00"
+    "updatedAt": "2027-01-01T06:41:18+01:00"
   },
   "GR": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Greece",
     "events": [
       {
@@ -3985,6 +4221,41 @@
         ],
         "title": "Marches in Athens, Thessaloniki and other cities against the US strikes on Cuba",
         "warn": "Police figure for Athens as quoted by AFP; turnout outside Athens and Thessaloniki not found."
+      },
+      {
+        "arrests": null,
+        "cause": "US military strikes on Cuba on 28 December",
+        "date": "2026-12-29",
+        "deaths": null,
+        "extra": "More than 800 people in Patras per the local outlet Dete. Rallies also in Kozani, Ptolemaida, Kilkis, Kavala, Agrinio, Pyrgos, Kalamata and Argostoli.",
+        "form": "street",
+        "off": null,
+        "org": "Local labour centres and unions, peace committees and KKE organisations",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "national",
+        "src": [
+          [
+            "902.gr (KKE-linked), 29 Dec 2026",
+            "https://902.gr/eidisi/ergatiki-taxi/436070/me-kinitopoiiseis-somateia-kai-foreis-apaitoyn-kato-ta-heria-apo-tin"
+          ],
+          [
+            "Dete.gr, 29 Dec 2026",
+            "https://dete.gr/patra-megali-antapokrisi-sti-sygkentrosi-sybarastasis-pros-tin-kouva-ti-eipe-o-d-marmoutas-ston-max-ichitiko/"
+          ],
+          [
+            "Agrinio News, 29 Dec 2026",
+            "https://www.agrinionews.gr/agrinio-sygkentrosi-allilengyis-tou-ergatikou-kentrou-gia-ton-lao-tis-kouvas/"
+          ],
+          [
+            "ERT, 28 Dec 2026 (call, Thessaloniki)",
+            "https://www.ertnews.gr/roi-idiseon/thessaloniki-sygkentroseis-allileggyis-stin-kouva-simera-kai-ayrio-sto-kentro-tis-polis/"
+          ]
+        ],
+        "title": "Second day of marches over the US strikes on Cuba, in Patras, Thessaloniki and other cities",
+        "warn": "No police count; the list of cities rests mainly on 902.gr, a site linked to the Communist Party"
       }
     ],
     "groups": [
@@ -4056,23 +4327,7 @@
         "type": "opposition"
       }
     ],
-    "next": "More rallies against the US strikes on Cuba are called for 29 December in Thessaloniki, Patras, Kavala, Kalamata, Kozani and other cities. Separately, farmers' blockade committees plan road blockades across the country between 11 and 20 January if their demands are not met.",
-    "nextDate": "2026-12-29",
-    "nextFor": {
-      "by": "EEDYE (peace committee), KKE organisations and local unions",
-      "demands": [
-        "Stop the US attack on Cuba",
-        "Lift the US blockade",
-        "Greek government condemnation, with no involvement"
-      ],
-      "src": [
-        [
-          "EfSyn, 28 Dec 2026",
-          "https://www.efsyn.gr/ellada/1539230/koyva-i-athina-diamartyretai-gia-to-htypima-sygkentrosi-sto-parko-eleytherias-kai-poreia-pros-tin-presveia-ipa/"
-        ]
-      ]
-    },
-    "nextReach": "national",
+    "next": "No new national date announced in our sources yet. Farmers' blockade committees plan road blockades across the country between 11 and 20 January if their demands are not met.",
     "pressure": {
       "assessedAt": "2026-11-27",
       "crackdown": false,
@@ -4102,8 +4357,8 @@
       "Education funding",
       "US strikes on Cuba"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
-    "summary": "Unions, pensioners and mayors protested outside Parliament and in other cities on 15 December as the 2027 budget was voted, with a 3-hour public-sector stoppage across Attica, over taxes, wages, defence spending and public services. Public-sector workers had held a 24-hour nationwide strike on 25 November; students and teachers protested over education funding and rents in October and November. On 28 December left-wing groups marched to the US embassy in Athens and in Thessaloniki against the US strikes on Cuba.",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
+    "summary": "Unions, pensioners and mayors protested outside Parliament and in other cities on 15 December as the 2027 budget was voted, with a 3-hour public-sector stoppage across Attica, over taxes, wages, defence spending and public services. Public-sector workers had held a 24-hour nationwide strike on 25 November; students and teachers protested over education funding and rents in October and November. On 28 and 29 December left-wing groups and local unions marched in Athens, Thessaloniki, Patras and other cities against the US strikes on Cuba.",
     "themes": [
       "wages",
       "cost",
@@ -4112,10 +4367,10 @@
       "war"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-29T06:42:27+01:00"
+    "updatedAt": "2027-01-01T06:41:18+01:00"
   },
   "HR": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Croatia",
     "events": [
       {
@@ -4265,7 +4520,7 @@
       "Education & health",
       "Patient abuse in psychiatric care"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "summary": "Several thousand people rallied in Zagreb and about 1,000 in Rijeka on 21 November over the death of a patient allegedly beaten and smothered by staff at a psychiatric clinic, a day after students boycotted classes in about a dozen cities over living costs, housing and education. A civic initiative has called anti-corruption protests in several cities for 12 December. The civic initiative \"Vrijeme za promjene\" held small anti-corruption protests in four cities on 12 December.",
     "themes": [
       "cost",
@@ -4278,9 +4533,37 @@
     "updatedAt": "2026-12-16T15:15:03+01:00"
   },
   "HU": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Hungary",
-    "events": [],
+    "events": [
+      {
+        "arrests": null,
+        "cause": "State funding for dental practices falling behind family doctors'",
+        "date": "2026-12-29",
+        "deaths": null,
+        "extra": "More than 1,100 dentists backed the action per the organisers; urgent care continued.",
+        "form": "strike",
+        "off": null,
+        "org": "Primary-care dentists (an organisers' group, no union named)",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "national",
+        "src": [
+          [
+            "Index, 30 Dec 2026",
+            "https://index.hu/belfold/2026/12/30/fogorvos-demonstracio-ellatas-problemak-fogaszat-finanszirozas-hegedus-zsolt"
+          ],
+          [
+            "Világgazdaság, Dec 2026",
+            "https://vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/fogorvos-sztrajk-orszagszerte-egeszsegugy-finanszirozas"
+          ]
+        ],
+        "title": "Two-day nationwide stoppage by primary-care dentists (29–30 December)",
+        "warn": "The number is the organisers' support figure; no count of practices that closed was found"
+      }
+    ],
     "groups": [
       {
         "items": [
@@ -4306,49 +4589,39 @@
       "title": "Rally in Budapest against the planned removal of President Sulyok",
       "warn": "Single aggregator source"
     },
-    "next": "Primary-care dentists hold a two-day protest action on 29 and 30 December, backed by more than 1,100 dentists. First announced as a strike, it is now described in the press as a nationwide demonstration; urgent care continues. If nothing changes, they may protest again in spring.",
-    "nextDate": "2026-12-29",
-    "nextFor": {
-      "by": "Primary-care dentists (an organisers' group, no union named)",
-      "demands": [
-        "A real funding increase",
-        "Inflation-linked funding",
-        "Funding closer to family doctors' level",
-        "Regular talks with decision-makers"
-      ],
+    "next": "No new date announced in our sources yet. The dentists have said they may protest again in spring if nothing changes.",
+    "pressure": {
+      "assessedAt": "2027-01-01",
+      "crackdown": false,
+      "demand": "policy",
+      "demandNote": "higher, inflation-linked funding for dental practices",
+      "opposition": false,
+      "response": "talks",
+      "responseNote": "the health minister announced 8.6 billion forints more for dental care in 2027",
       "src": [
         [
-          "Medical Online, 21 Dec 2026",
-          "https://medicalonline.hu/cikk/december_29_tol_ketnapos_sztrajkot_hirdettek_a_fogorvosok"
+          "Index, 30 Dec 2026",
+          "https://index.hu/belfold/2026/12/30/fogorvos-demonstracio-ellatas-problemak-fogaszat-finanszirozas-hegedus-zsolt"
         ],
         [
-          "Economx, 21 Dec 2026",
-          "https://www.economx.hu/belfold/2026/12/21/fogaszat-alapellatas-fogorvosok-sztrajk-miniszter/"
-        ],
-        [
-          "Infostart, 21 Dec 2026",
-          "https://infostart.hu/belfold/2026/12/21/sztrajkot-hirdettek-a-fogorvosok-decemberben"
-        ],
-        [
-          "Magyar Nemzet, Dec 2026",
-          "https://magyarnemzet.hu/belfold/2026/12/orszagos-demonstracioba-kezdenek-a-fogorvosok"
+          "Világgazdaság, Dec 2026",
+          "https://vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/fogorvos-sztrajk-orszagszerte-egeszsegugy-finanszirozas"
         ]
       ]
     },
-    "nextReach": "local",
     "reasons": [
       "Funding gap for dental practices"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
-    "summary": "Primary-care dentists have called a strike on 29 and 30 December because they say state funding for dental practices is falling further behind that of family doctors. The health minister points to extra money for dental care in 2027.",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
+    "summary": "Primary-care dentists across the country limited their work to urgent cases on 29 and 30 December, saying state funding for dental practices is falling further behind that of family doctors. The health minister has announced 8.6 billion forints more for dental care in 2027; the dentists want firm milestones and deadlines.",
     "themes": [
       "services"
     ],
-    "tier": "screen",
-    "updatedAt": "2026-12-29T06:42:27+01:00"
+    "tier": "watch",
+    "updatedAt": "2027-01-01T06:41:18+01:00"
   },
   "IE": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Ireland",
     "events": [
       {
@@ -4473,7 +4746,7 @@
     "reasons": [
       "Public sector pay"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "story": [
       {
         "big": false,
@@ -4507,7 +4780,7 @@
     "updatedAt": "2026-12-29T06:42:27+01:00"
   },
   "IS": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Iceland",
     "events": [
       {
@@ -4543,7 +4816,7 @@
     "reasons": [
       "US strikes on Cuba"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "summary": "The Iceland-Cuba Friendship Association called a protest at the US embassy in Reykjavík on 28 December against the US strikes on Cuba.",
     "themes": [
       "war"
@@ -4552,7 +4825,7 @@
     "updatedAt": "2026-12-29T06:42:27+01:00"
   },
   "IT": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Italy",
     "events": [
       {
@@ -4896,6 +5169,30 @@
         ],
         "title": "Protests in more than a dozen cities against the US strikes on Cuba",
         "warn": "No police count found; the Rome figures differ between sources."
+      },
+      {
+        "arrests": null,
+        "cause": "US military strikes on Cuba on 28 December",
+        "date": "2026-12-29",
+        "deaths": null,
+        "extra": "Hundreds reported; flares and fireworks were set off and police used a water cannon.",
+        "form": "street",
+        "minor": true,
+        "off": null,
+        "org": "Local left-wing social centres and student groups, including Vicenza for Palestine",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "local",
+        "src": [
+          [
+            "Stars and Stripes, 30 Dec 2026",
+            "https://www.stripes.com/branches/army/2026-12-30/vicenza-italy-protest-us-army-base-cuba-strikes-23903285.html"
+          ]
+        ],
+        "title": "March to the US Army base in Vicenza over the strikes on Cuba",
+        "warn": "Turnout from a single outlet"
       }
     ],
     "groups": [
@@ -4949,20 +5246,24 @@
     "next": "A national demonstration against the US strikes on Cuba has been announced in Rome for Saturday 9 January. Rail infrastructure (RFI) maintenance staff are called to strike nationwide on 10 January, air traffic control staff (UILT-UIL) on 15 January, and rail workers (CUB Trasporti, SGB) from the evening of 19 to 20 January.",
     "nextDate": "2027-01-09",
     "nextFor": {
-      "by": "Announced at the end of the 28 December march in Rome; our sources do not name who formally calls it",
-      "demands": [],
+      "by": "Groups behind the 28 December rallies; the USB and COBAS Scuola unions have published the call",
+      "demands": [
+        "Stop US aggression against Cuba",
+        "Defend Cuban sovereignty",
+        "Clear opposition from the Italian government and the EU"
+      ],
       "src": [
+        [
+          "COBAS Scuola, Dec 2026",
+          "https://www.cobas-scuola-pisa.it/no-allaggressione-a-cuba-difendere-la-sovranita-cubana-dallingerenza-usa-9-gennaio-manifestazione-nazionale-a-roma/"
+        ],
+        [
+          "USB",
+          "https://www.usb.it/index.html"
+        ],
         [
           "ANSA, 28 Dec 2026",
           "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/le-piazze-italiane-si-mobilitano-per-cuba.-tensioni-a-firenze-contestata-la-delegazione-pd_21be016d-9556-4165-a012-729748968bf2.html"
-        ],
-        [
-          "Domani, 28 Dec 2026",
-          "https://www.editorialedomani.it/fatti/giu-le-mani-da-cuba-roma-in-piazza-contro-laggressione-di-trump-ks9jjtm8"
-        ],
-        [
-          "AmeVe Blog, Dec 2026",
-          "https://ameve.eu/roma-in-piazza-migliaia-di-persone-contro-laggressione-a-cuba/"
         ]
       ]
     },
@@ -4992,7 +5293,7 @@
       "Violence against women",
       "US strikes on Cuba"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "story": [
       {
         "big": true,
@@ -5019,10 +5320,10 @@
       "rights"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-29T06:42:27+01:00"
+    "updatedAt": "2027-01-01T06:41:18+01:00"
   },
   "LT": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Lithuania",
     "events": [
       {
@@ -5144,7 +5445,7 @@
     "reasons": [
       "Teachers' pay"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "summary": "The LŠDPS teachers' union held an indefinite national strike from 16 November, demanding at least a 10% pay rise from 2027; it ended the strike on 2 December without agreement, with the government keeping its 7.56% offer. Several hundred people rallied by the Seimas on 1 December.",
     "themes": [
       "wages",
@@ -5154,17 +5455,17 @@
     "updatedAt": "2026-12-08T06:46:39+01:00"
   },
   "LV": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Latvia",
     "events": [],
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "MD": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Moldova",
     "events": [
       {
@@ -5201,7 +5502,7 @@
       "Grain imports & falling prices",
       "Diesel excise costs"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "summary": "Farmers protested outside the government in Chișinău on 28 December against the end of import licensing for wheat, corn and sunflower seeds, which they fear will push prices down. The agriculture minister says other support measures will replace it.",
     "themes": [
       "cost"
@@ -5210,7 +5511,7 @@
     "updatedAt": "2026-12-29T06:42:27+01:00"
   },
   "ME": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Montenegro",
     "events": [
       {
@@ -5298,7 +5599,7 @@
       "Firefighters' pay",
       "Lack of support for parents of disabled children"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "summary": "Firefighters from several municipalities blocked a boulevard outside parliament in Podgorica on 21 December over pay. The same day, parents of children with autism protested after a law to support carers was left off parliament's agenda.",
     "themes": [
       "wages",
@@ -5309,7 +5610,7 @@
     "updatedAt": "2026-12-25T06:38:06+01:00"
   },
   "MK": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "North Macedonia",
     "events": [
       {
@@ -5363,22 +5664,69 @@
         ],
         "title": "Union protest over wages in Skopje",
         "warn": "No turnout found; added later, on 29 December"
+      },
+      {
+        "arrests": null,
+        "cause": "Constitutional Court ruling that ends their collective agreement",
+        "date": "2026-12-21",
+        "deaths": null,
+        "form": "street",
+        "minor": true,
+        "off": null,
+        "org": "Culture workers' union SKRM",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "local",
+        "src": [
+          [
+            "TRN, 21 Dec 2026",
+            "https://trn.mk/kulturnite-rabotniczi-na-protest-pred-vlada-baraat-pravna-sigurnost-i-nov-kolektiven-dogovor/"
+          ]
+        ],
+        "title": "Culture workers' protest outside the government in Skopje",
+        "warn": "Source is a pre-event notice; turnout not found"
+      },
+      {
+        "arrests": null,
+        "cause": "Air pollution and a delayed environmental permit",
+        "date": "2026-12-23",
+        "deaths": null,
+        "extra": "No turnout reported.",
+        "form": "street",
+        "minor": true,
+        "off": null,
+        "org": "\"Stop za Usje\" citizens' initiative",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "local",
+        "src": [
+          [
+            "TRN (review of 2026), Dec 2026",
+            "https://trn.mk/2026-godina-na-ulicza-za-shto-protestirashe-makedonija/"
+          ]
+        ],
+        "title": "Blockades at three places in Skopje over the Usje cement plant",
+        "warn": "Single source so far"
       }
     ],
     "next": "No new date announced in our sources yet.",
     "reasons": [
       "Unpaid salaries"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "summary": "Teachers in Debar went on strike in early December over two months of unpaid salaries and lost health insurance.",
     "themes": [
       "wages"
     ],
     "tier": "screen",
-    "updatedAt": "2026-12-29T06:42:27+01:00"
+    "updatedAt": "2027-01-01T06:41:18+01:00"
   },
   "NL": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Netherlands",
     "events": [
       {
@@ -5553,7 +5901,22 @@
         "type": "sector"
       }
     ],
-    "next": "No national date announced in our sources. Striking cleaners say their indefinite strike continues after their 17 December action day in Utrecht; the regional transport strikes stay suspended after the 1 December agreement.",
+    "next": "Striking train cleaners plan to resume action on 4 January after a holiday truce. No national date announced; the regional transport strikes stay suspended after the 1 December agreement.",
+    "nextDate": "2027-01-04",
+    "nextFor": {
+      "by": "FNV, for train cleaners",
+      "demands": [
+        "Higher pay",
+        "No loss of pay when sick"
+      ],
+      "src": [
+        [
+          "Hart van Nederland, Dec 2026",
+          "https://www.hartvannederland.nl/infrastructuur/verkeer/artikelen/staking-schoonmakers-ns-vieze-treinen-2027"
+        ]
+      ]
+    },
+    "nextReach": "local",
     "pressure": {
       "assessedAt": "2026-12-08",
       "crackdown": false,
@@ -5586,17 +5949,17 @@
       "Pay in mental health care",
       "Collective agreements"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "summary": "Mental health care workers held a national action day with work stoppages at more than 200 locations on 10 December over their collective agreement. Earlier, regional bus and train drivers struck nationwide on 23 and 24 November; on 1 December FNV and CNV reached a deal and suspended the December transport strikes pending a member vote. Striking cleaners held an action day in Utrecht on 17 December.",
     "themes": [
       "wages",
       "services"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-18T06:37:15+01:00"
+    "updatedAt": "2027-01-01T06:41:18+01:00"
   },
   "NO": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Norway",
     "events": [
       {
@@ -5686,7 +6049,7 @@
         "type": "unions"
       }
     ],
-    "next": "The private kindergarten strike widens on 4 January, when 216 more staff at 44 kindergartens are due to walk out unless there is a deal; on 21 December the unions put a new pension proposal to the employers. No national date announced.",
+    "next": "The private kindergarten strike widens on 4 January, when 216 more staff at 44 kindergartens are due to walk out unless there is a deal. Talks on 29 December brought no result, and compulsory mediation is set for 6 January. No national date announced.",
     "nextDate": "2027-01-04",
     "nextFor": {
       "by": "Fagforbundet, Utdanningsforbundet and Delta",
@@ -5702,6 +6065,10 @@
         [
           "Fagforbundet via NTB, 21 Dec 2026",
           "https://kommunikasjon.ntb.no/pressemelding/19184895/forslag-til-losning-pa-barnehagestreiken?lang=no"
+        ],
+        [
+          "Fagforbundet via NTB, 29 Dec 2026",
+          "https://kommunikasjon.ntb.no/pressemelding/19188733/partene-i-barnehagestreiken-mottes-streiken-fortsetter?publisherId=8191471"
         ]
       ]
     },
@@ -5728,17 +6095,17 @@
       "Postal service cuts",
       "Jobs"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "summary": "Fagforbundet held its first nationwide political strike on 16 November against 2027 budget cuts that would cut about 2,000 of 3,000 postal delivery jobs, with rallies at 40 locations. Staff at some private kindergartens have been on strike since 8 December over pensions.",
     "themes": [
       "services",
       "wages"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-29T06:42:27+01:00"
+    "updatedAt": "2027-01-01T06:41:18+01:00"
   },
   "PL": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Poland",
     "events": [
       {
@@ -5805,7 +6172,7 @@
     "reasons": [
       "Abortion rights"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "summary": "Thousands of women protested in Warsaw and about 25 other cities on 22 October, the sixth anniversary of the near-total abortion ban, against stalled reforms.",
     "themes": [
       "rights"
@@ -5814,7 +6181,7 @@
     "updatedAt": "2026-12-29T06:42:27+01:00"
   },
   "PT": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Portugal",
     "events": [
       {
@@ -6117,6 +6484,53 @@
         ],
         "title": "Rally at the US embassy in Lisbon over the strikes on Cuba",
         "warn": "Turnout from a single national outlet; Esquerda.net, close to the Left Bloc, reported about 200"
+      },
+      {
+        "arrests": null,
+        "cause": "US military strikes on Cuba on 28 December",
+        "date": "2026-12-30",
+        "deaths": null,
+        "extra": "No turnout given.",
+        "form": "street",
+        "minor": true,
+        "off": null,
+        "org": "CGTP, the Portugal-Cuba Friendship Association and the peace council CPPC",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "local",
+        "src": [
+          [
+            "CGTP, 30 Dec 2026",
+            "https://cgtp.pt/informacao/comunicacao-sindical/23035-protesto-fim-a-agressao-dos-eua-a-cuba-cuba-tem-o-direito-a-viver-em-paz"
+          ]
+        ],
+        "title": "Protests in Lisbon and Porto over the US strikes on Cuba",
+        "warn": "Organisers' account only"
+      },
+      {
+        "arrests": null,
+        "cause": "Pay, working hours and family time in large retail",
+        "date": "2026-12-31",
+        "deaths": null,
+        "extra": "Called at companies belonging to the employers' association APED.",
+        "form": "strike",
+        "off": null,
+        "org": "SITESE (commerce, offices and services union)",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "national",
+        "src": [
+          [
+            "SITESE, 15 Dec 2026",
+            "https://sitese.pt/2026/12/15/sitese-declara-greve-nas-empresas-de-distribuicao-a-24-e-31-de-dezembro/"
+          ]
+        ],
+        "title": "Second 24-hour strike at retail chains, on New Year's Eve",
+        "warn": "Source is a pre-event notice; turnout not found"
       }
     ],
     "groups": [
@@ -6201,27 +6615,7 @@
         "type": "sector"
       }
     ],
-    "next": "The SITESE union has called a second 24-hour strike on 31 December at supermarket and retail chains belonging to the employers' association APED. Casa para Viver says it will return to the streets in early 2027 if the government does not respond. On 30 December the CGTP and peace groups rally at the US embassy in Lisbon over the strikes on Cuba.",
-    "nextDate": "2026-12-31",
-    "nextFor": {
-      "by": "SITESE (commerce, offices and services union)",
-      "demands": [
-        "Higher wages",
-        "Better working conditions",
-        "Better balance between work and family life"
-      ],
-      "src": [
-        [
-          "Jornal Económico, 18 Dec 2026",
-          "https://jornaleconomico.sapo.pt/noticias/sitese-convoca-greve-no-comercio-escritorios-e-servicos-para-24-e-31-de-dezembro/"
-        ],
-        [
-          "SITESE, 15 Dec 2026",
-          "https://sitese.pt/2026/12/15/sitese-declara-greve-nas-empresas-de-distribuicao-a-24-e-31-de-dezembro/"
-        ]
-      ]
-    },
-    "nextReach": "national",
+    "next": "No new date announced in our sources yet. Casa para Viver says it will return to the streets in early 2027 if the government does not respond.",
     "pressure": {
       "assessedAt": "2026-12-16",
       "crackdown": true,
@@ -6256,7 +6650,7 @@
       "Housing",
       "Working hours in retail"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "story": [
       {
         "big": true,
@@ -6309,7 +6703,7 @@
         "title": "Encampments cleared; November dates set"
       }
     ],
-    "summary": "Housing movements held a national day of action in 18 cities on 12 December against high rents, the new rental law and housing cuts in the 2027 budget, after a first one on 14 November. Unions protested the 2027 budget over pay, pensions and public services, with public administration, train drivers' and health strikes in late November. Shop workers struck nationwide on 24 December over hours and pay, with a second strike called for 31 December.",
+    "summary": "Housing movements held a national day of action in 18 cities on 12 December against high rents, the new rental law and housing cuts in the 2027 budget, after a first one on 14 November. Unions protested the 2027 budget over pay, pensions and public services, with public administration, train drivers' and health strikes in late November. Shop workers struck nationwide on 24 December over hours and pay, with a second strike called on 31 December; no participation figure has been found.",
     "themes": [
       "wages",
       "services",
@@ -6317,10 +6711,10 @@
       "housing"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-29T06:42:27+01:00"
+    "updatedAt": "2027-01-01T06:41:18+01:00"
   },
   "RO": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Romania",
     "events": [
       {
@@ -6389,6 +6783,29 @@
         ],
         "title": "Road workers protest at the Finance Ministry in Bucharest",
         "warn": "Crowd estimates differ between press sources; no official count"
+      },
+      {
+        "arrests": null,
+        "cause": "Pay not indexed to inflation at the state road company CNAIR",
+        "date": "2026-12-29",
+        "deaths": null,
+        "form": "street",
+        "minor": true,
+        "off": null,
+        "org": "Sindicatul Drumarilor \"Elie Radu\" (road workers' union, BNS)",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "local",
+        "src": [
+          [
+            "DC Business, 29 Dec 2026",
+            "https://dcbusiness.ro/banii-exista-dar-salariile-raman-inghetate-drumarii-merg-astazi-la-guvern_704292.html"
+          ]
+        ],
+        "title": "Road workers' protest outside the government in Bucharest",
+        "warn": "Source is a pre-event notice; turnout not found"
       }
     ],
     "groups": [
@@ -6414,28 +6831,9 @@
       "title": "Health and social-care workers protested in Bucharest over a draft salary law",
       "warn": "Single aggregator source"
     },
-    "next": "The road workers' union has called a \"National Day of Protest\" on 30 December, with pickets at the government, the Transport Ministry, prefectures and CNAIR's regional offices, after further pickets on 29 December. It says it is also considering a strike.",
-    "nextDate": "2026-12-30",
-    "nextFor": {
-      "by": "Road workers' union \"Elie Radu\" (BNS)",
-      "demands": [
-        "Index wages to inflation",
-        "A government decision releasing the funds"
-      ],
-      "src": [
-        [
-          "Mediafax (calendar of protests), 22 Dec 2026",
-          "https://www.mediafax.ro/social/drumarii-protesteaza-in-bucuresti-si-in-tara-cu-trei-zile-inainte-de-craciun-salarii-decente-pentru-drumuri-sigure-23864173"
-        ],
-        [
-          "Ora de Sibiu (Agerpres), 28 Dec 2026",
-          "https://www.oradesibiu.ro/2026/12/28/drumarii-au-iesit-din-nou-in-strada-ameninta-ca-nu-vor-mai-interveni-la-deszapeziri-sau-accidente/"
-        ]
-      ]
-    },
-    "nextReach": "national",
+    "next": "No new date announced in our sources yet. The road workers' dispute led to a signed pay deal on 30 December.",
     "pressure": {
-      "assessedAt": "2026-12-29",
+      "assessedAt": "2027-01-01",
       "crackdown": false,
       "demand": "policy",
       "demandNote": "inflation indexation of road workers' pay",
@@ -6443,7 +6841,7 @@
       "fragilityNote": "minority government relying on a temporary truce with centre-right parties",
       "opposition": false,
       "response": "talks",
-      "responseNote": "the transport minister backs a 7.3% indexation; the union is waiting for a government decision and the Finance Ministry's approval",
+      "responseNote": "a 7.3% indexation of base pay was signed on 30 December, an exception to the public pay freeze",
       "src": [
         [
           "Stiripesurse (ministry statement), 22 Dec 2026",
@@ -6460,23 +6858,31 @@
         [
           "Ora de Sibiu (Agerpres), 28 Dec 2026",
           "https://www.oradesibiu.ro/2026/12/28/drumarii-au-iesit-din-nou-in-strada-ameninta-ca-nu-vor-mai-interveni-la-deszapeziri-sau-accidente/"
+        ],
+        [
+          "Stiripesurse, 30 Dec 2026",
+          "https://www.stiripesurse.ro/drumarii-au-castigat-lupta-pentru-salarii-dupa-zile-de-proteste-cnair-a-semnat-indexarea-cu-730_3948170"
+        ],
+        [
+          "Economedia, 30 Dec 2026",
+          "https://economedia.ro/primele-exceptii-de-la-inghetari-salariile-de-baza-ale-angajatilor-cnair-vor-fi-indexate-cu-inflatia-dupa-protestele-din-ultimele-zile.html"
         ]
       ]
     },
     "reasons": [
       "Road workers' pay eroded by inflation"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
-    "summary": "Road workers at the state company CNAIR picketed ministries and prefectures on 22 December and the Finance Ministry in Bucharest on 28 December, saying their pay has not kept up with inflation for two years. The transport minister has backed a 7.3% indexation, but the union says it will continue until the government adopts the decision that funds it.",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
+    "summary": "Road workers at the state company CNAIR won a 7.3% pay indexation, signed on 30 December, after picketing ministries and prefectures on 22 December and the Finance Ministry in Bucharest on 28 December. They had said their pay had not kept up with inflation for two years. We found no report that the national protest day planned for 30 December took place.",
     "themes": [
       "wages",
       "cost"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-29T06:42:27+01:00"
+    "updatedAt": "2027-01-01T06:41:18+01:00"
   },
   "RS": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Serbia",
     "events": [],
     "lastProtest": {
@@ -6491,7 +6897,7 @@
     },
     "next": "No new date announced in our sources yet.",
     "reasons": [],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "src": [
       [
         "CNN, 25 Oct 2026",
@@ -6504,7 +6910,7 @@
     "updatedAt": "2026-11-09T08:00:00+01:00"
   },
   "SE": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Sweden",
     "events": [
       {
@@ -6574,21 +6980,22 @@
         "type": "citizens"
       }
     ],
-    "next": "The Swedish-Cuban Association has called a rally in Uppsala on 29 December and another in Gothenburg on 30 December; a rally in Falun on 30 December is provisional.",
-    "nextDate": "2026-12-29",
+    "next": "The Swedish-Cuban Association lists rallies on Saturday 2 January in Stockholm, Jönköping, Eskilstuna, Lund, Norrköping and Sundsvall, after one in Trollhättan on 1 January.",
+    "nextDate": "2027-01-02",
     "nextFor": {
       "by": "Swedish-Cuban Association",
       "demands": [
-        "End the US attack on Cuba"
+        "End the US attack on Cuba",
+        "Respect international law"
       ],
       "src": [
         [
-          "Swedish-Cuban Association (list of rallies), 28 Dec 2026",
+          "Swedish-Cuban Association (list of rallies)",
           "https://svensk-kubanska.se/svensk-kubanska-foreningen/demonstrera-mot-usas-attack-mot-kuba/"
         ]
       ]
     },
-    "nextReach": "local",
+    "nextReach": "national",
     "pressure": {
       "assessedAt": "2026-12-29",
       "crackdown": false,
@@ -6610,16 +7017,16 @@
     "reasons": [
       "US strikes on Cuba"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
-    "summary": "The Swedish-Cuban Association held demonstrations in several cities on 28 December against the US strikes on Cuba and the long-running US blockade. Turnout was modest where reported, with about 200 people in Malmö. More rallies are called for 29 and 30 December.",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
+    "summary": "The Swedish-Cuban Association held demonstrations in several cities on 28 December against the US strikes on Cuba and the long-running US blockade. Turnout was modest where reported, with about 200 people in Malmö. More rallies are called in six cities for 2 January.",
     "themes": [
       "war"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-29T06:42:27+01:00"
+    "updatedAt": "2027-01-01T06:41:18+01:00"
   },
   "SI": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Slovenia",
     "events": [],
     "lastProtest": {
@@ -6634,13 +7041,13 @@
       "warn": "Single source (Wikipedia list)"
     },
     "next": "No new date announced in our sources yet.",
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "summary": "",
     "tier": "screen",
     "updatedAt": "2026-11-07T22:50:00+01:00"
   },
   "SK": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Slovakia",
     "events": [
       {
@@ -6708,7 +7115,7 @@
       "Ties with Russia",
       "Rule of law & freedoms"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "summary": "Opposition parties led by Progressive Slovakia rallied on 17 November, the Velvet Revolution anniversary, in Bratislava and dozens of other towns against the Fico government, angered by the foreign minister's trip to Moscow to renew economic ties and by what they call curbs on freedoms.",
     "themes": [
       "governance",
@@ -6718,7 +7125,7 @@
     "updatedAt": "2026-11-20T06:49:10+01:00"
   },
   "TR": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Türkiye",
     "events": [
       {
@@ -6841,14 +7248,14 @@
       "title": "Protest at the US embassy in Ankara over the strikes on Cuba",
       "warn": "Single left-leaning source"
     },
-    "next": "No new date announced in our sources yet. The KESK confederation has called on unions to organise a general strike over the minimum wage, without setting a date.",
+    "next": "No date announced in our sources yet. The KESK confederation has asked all union confederations to meet from 4 January, when inflation data set public pay rises, and proposes joint stoppages and a warning strike in the first half of January.",
     "reasons": [
       "Poverty",
       "Wages",
       "Taxes & budget",
       "Corruption"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "summary": "Unions rallied in Ankara on 12 December against the 2027 budget and for fair taxes, decent wages and pensions, after an Istanbul rally on 29 November against poverty and corruption. On 23 December, DİSK unions protested in Istanbul against the new minimum wage. On 28 December left-wing parties protested at the US embassy in Ankara against the US strikes on Cuba.",
     "themes": [
       "cost",
@@ -6857,10 +7264,10 @@
       "governance"
     ],
     "tier": "screen",
-    "updatedAt": "2026-12-29T06:42:27+01:00"
+    "updatedAt": "2027-01-01T06:41:18+01:00"
   },
   "UA": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Ukraine",
     "events": [
       {
@@ -6924,7 +7331,7 @@
       "Winter heating and power preparations in Kyiv",
       "Accountability of city leadership"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "summary": "Hundreds rallied in Kyiv on 17 October demanding Mayor Vitali Klitschko resign over the city's winter preparations. Protest takes place under martial law.",
     "themes": [
       "services",
@@ -6934,7 +7341,7 @@
     "updatedAt": "2026-12-29T06:42:27+01:00"
   },
   "XK": {
-    "checkedAt": "2026-12-29T06:42:27+01:00",
+    "checkedAt": "2027-01-01T06:41:18+01:00",
     "country": "Kosovo",
     "events": [
       {
@@ -6988,6 +7395,29 @@
         ],
         "title": "March in Pristina in support of a detained KLA veterans' leader",
         "warn": "No report of turnout found after the march."
+      },
+      {
+        "arrests": null,
+        "cause": "Draft Civil Code provisions that, the organisers say, would allow same-sex unions",
+        "date": "2026-12-19",
+        "deaths": null,
+        "form": "street",
+        "minor": true,
+        "off": null,
+        "org": "Organisers not named in our source",
+        "orgc": null,
+        "paris": null,
+        "policeInj": null,
+        "protInj": null,
+        "reach": "local",
+        "src": [
+          [
+            "Arbresh.info, 19 Dec 2026",
+            "https://www.arbresh.info/lajmet/sot-protestohet-kunder-projekt-kodit-civil/"
+          ]
+        ],
+        "title": "March in Pristina against the draft Civil Code",
+        "warn": "Source is a pre-event notice; turnout not found"
       }
     ],
     "groups": [],
@@ -6995,12 +7425,12 @@
     "reasons": [
       "Kosovo Specialist Chambers' war-crimes cases"
     ],
-    "screenedAt": "2026-12-29T06:42:27+01:00",
+    "screenedAt": "2027-01-01T06:41:18+01:00",
     "summary": "War veterans' groups marched in Pristina on 7 December against the Specialist Chambers' arrest of a former KLA veterans' leader, with the opposition PDK and AAK backing the march. Earlier, protesters clashed with police in Pristina on 5 October.",
     "themes": [
       "governance"
     ],
     "tier": "watch",
-    "updatedAt": "2026-12-11T06:48:54+01:00"
+    "updatedAt": "2027-01-01T06:41:18+01:00"
   }
 }
